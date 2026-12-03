@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:28:18.298544+08:00",
+  "updated": "2026-12-03T14:28:41.588420+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,10 +11,10 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 2,
-      "core": 1,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "36氪",
@@ -36,11 +36,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 19,
-      "candidates": 8,
-      "core": 0,
+      "entries": 18,
+      "candidates": 13,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "钛媒体",
@@ -49,7 +49,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 16,
+      "entries": 17,
       "candidates": 2,
       "core": 0,
       "periphery": 0,
@@ -62,11 +62,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 16,
+      "entries": 17,
       "candidates": 2,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "InfoQ",
@@ -76,7 +76,7 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 0,
+      "candidates": 1,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 58,
-      "candidates": 19,
-      "core": 1,
+      "entries": 60,
+      "candidates": 17,
+      "core": 2,
       "periphery": 0,
-      "new": 1
+      "new": 2
     },
     {
       "name": "中国机器人网",
@@ -103,9 +103,9 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 52,
-      "periphery": 5,
-      "new": 23
+      "core": 53,
+      "periphery": 4,
+      "new": 20
     },
     {
       "name": "甲子光年",
@@ -115,8 +115,8 @@
       "attempts": 1,
       "error": "",
       "entries": 34,
-      "candidates": 13,
-      "core": 9,
+      "candidates": 11,
+      "core": 7,
       "periphery": 0,
       "new": 0
     },
@@ -128,10 +128,10 @@
       "attempts": 1,
       "error": "",
       "entries": 22,
-      "candidates": 21,
-      "core": 11,
-      "periphery": 0,
-      "new": 10
+      "candidates": 22,
+      "core": 9,
+      "periphery": 1,
+      "new": 9
     },
     {
       "name": "新战略移动机器人",
@@ -153,11 +153,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 26,
-      "candidates": 25,
-      "core": 8,
+      "entries": 25,
+      "candidates": 24,
+      "core": 7,
       "periphery": 8,
-      "new": 3
+      "new": 2
     },
     {
       "name": "The Robot Report",
@@ -193,9 +193,9 @@
       "error": "",
       "entries": 15,
       "candidates": 9,
-      "core": 4,
+      "core": 0,
       "periphery": 2,
-      "new": 6
+      "new": 1
     },
     {
       "name": "NVIDIA Robotics",
@@ -208,7 +208,7 @@
       "candidates": 15,
       "core": 11,
       "periphery": 1,
-      "new": 3
+      "new": 1
     },
     {
       "name": "IEEE Spectrum Robotics",
@@ -221,7 +221,7 @@
       "candidates": 30,
       "core": 24,
       "periphery": 5,
-      "new": 1
+      "new": 0
     },
     {
       "name": "RoboHub",
@@ -234,23 +234,23 @@
       "candidates": 68,
       "core": 20,
       "periphery": 8,
-      "new": 2
+      "new": 1
     }
   ],
   "weekly_report": {
     "start": "11-30",
     "end": "12-06",
-    "generated_at": "2026-12-02T09:28:18.449166+08:00",
+    "generated_at": "2026-12-03T14:28:41.645270+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，奕境汽车官方今日宣布，与宇树科技正式成为战略合作伙伴；11 月 29 日，据财联社援引知情人士消息称，奕境汽车将与宇树科技展开战略合作，双方最快周一完成签约。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，奕境汽车官方今日宣布，与宇树科技正式成为战略合作伙伴；11月30日，奕境汽车与宇树科技在2026年四川省机器人产业发展大会上签署战略合作协议，奕境品牌总经理曾清林代表奕境汽车签约。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
           "https://www.ithome.com/1/034/397.htm",
-          "https://www.robot-china.com/news/202611/30/97600.html",
-          "https://www.robot-china.com/news/202612/01/97626.html"
+          "https://www.robot-china.com/news/202612/01/97626.html",
+          "https://robot.ofweek.com/2026-12/ART-898890-12003-30714412.html"
         ]
       },
       {
@@ -264,11 +264,11 @@
       },
       {
         "label": "资本更看重可定义场景和能力补齐",
-        "text": "融资和并购信号需要和用途一起看，11月访谈称小店接近200套，8月公开报道写累计交付近20台，口径尚未；行业大事件 1、首届世界机器人登泰山大赛开赛 2日，首届CMG世界机器人登泰山大赛在山东泰安举行。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "text": "融资和并购信号需要和用途一起看，11月访谈称小店接近200套，8月公开报道写累计交付近20台，口径尚未；12月初，具身智能赛道年末最大的一笔私募融资落在了智元机器人账上。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-898890-12003-30714373.html",
-          "https://robot.ofweek.com/2026-12/ART-8321206-8440-30714394.html",
-          "https://www.robot-china.com/news/202612/02/97638.html"
+          "https://robot.ofweek.com/2026-12/ART-898890-12005-30714809.html",
+          "https://www.robot-china.com/news/202612/02/97642.html"
         ]
       }
     ],
@@ -277,6 +277,27 @@
         "category": "技术突破",
         "summary": "技术侧主线集中在世界模型、VLA、触觉感知和真机评测，判断标准正在从概念发布转向真实任务中的数据闭环和成功率。",
         "items": [
+          {
+            "date": "12-02",
+            "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+            "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+            "company": "其他",
+            "source_name": "雷峰网"
+          },
+          {
+            "date": "12-02",
+            "title": "高交会又出狠角色？具微科技亮出工业具身智能的差异化底牌",
+            "url": "https://www.robot-china.com/news/202612/02/97650.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌",
+            "url": "https://www.robot-china.com/news/202612/02/97640.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-01",
             "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
@@ -304,13 +325,6 @@
             "url": "https://www.robot-china.com/news/202611/30/97607.html",
             "company": "其他",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网",
-            "url": "https://www.ithome.com/1/034/730.htm",
-            "company": "其他",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -318,6 +332,13 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-03",
+            "title": "机器人也会转笔：银河通用发布 RoboPSer 技术，宣称攻克世界级难题",
+            "url": "https://www.ithome.com/1/036/116.htm",
+            "company": "银河通用",
+            "source_name": "IT之家"
+          },
           {
             "date": "12-01",
             "title": "“铁甲”时代：小鹏为人形机器人量产做准备",
@@ -380,48 +401,6 @@
             "url": "https://robot.ofweek.com/2026-12/ART-8321206-8480-30714391.html",
             "company": "其他",
             "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "优必选发布全新一代人形机器人Walker S3：连干8小时、30秒换电",
-            "url": "https://www.robot-china.com/news/202611/30/97602.html",
-            "company": "优必选",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "宇树V3.0遥操发布：机器人涨停潮背后的“印钞机”",
-            "url": "https://robot.ofweek.com/2026-11/ART-8321206-12001-30714135.html",
-            "company": "宇树科技",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "云深处携两大新品首次亮相高交会 展现具身智能全栈实力",
-            "url": "https://www.robot-china.com/news/202611/30/97614.html",
-            "company": "云深处",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会",
-            "url": "https://www.robot-china.com/news/202611/30/97615.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "具身智能落地提速 炬坤机器人携灵巧手全栈方案亮相高交会",
-            "url": "https://www.robot-china.com/news/202611/30/97610.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会，家庭陪伴机器人M1成现场“孩子王”",
-            "url": "https://robot.ofweek.com/2026-11/ART-898890-8460-30714271.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -429,6 +408,13 @@
         "category": "商业订单",
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
+          {
+            "date": "12-02",
+            "title": "中国石化机器人“适配+”能力出众，带来具身智能落地新解",
+            "url": "https://www.robot-china.com/news/202612/02/97649.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-01",
             "title": "让AGI走进真实世界：逐际动力以全栈能力与技能飞轮加速场景落地",
@@ -450,11 +436,46 @@
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
           {
+            "date": "12-03",
+            "title": "智元估值600亿：囤最厚的粮，缓最急的钟",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714809.html",
+            "company": "智元机器人",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-03",
+            "title": "智元估值破600亿：行业融资缩水67%，它凭什么逆势涨价？",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714769.html",
+            "company": "智元机器人",
+            "source_name": "OFweek机器人"
+          },
+          {
             "date": "12-02",
             "title": "VLAI Robotics未来动力连续完成三轮融资",
             "url": "https://www.robot-china.com/news/202612/02/97638.html",
             "company": "行业",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "消息称智元已完成新一轮融资，估值超600亿元",
+            "url": "https://www.robot-china.com/news/202612/02/97642.html",
+            "company": "智元机器人",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "智元又融资了，估值从500亿到600亿只用一个半月，估值为什么还在涨",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-12001-30714709.html",
+            "company": "智元机器人",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-02",
+            "title": "特斯拉拟收购德国EMAG：全球机器人行业面临大洗牌",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30714632.html",
+            "company": "特斯拉",
+            "source_name": "OFweek机器人"
           },
           {
             "date": "12-01",
@@ -469,13 +490,6 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30714373.html",
             "company": "行业",
             "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "融资缩水近7成，具身智能何以挺过寒冬？",
-            "url": "https://robot.ofweek.com/2026-11/ART-898890-8420-30714263.html",
-            "company": "行业",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -484,10 +498,45 @@
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
           {
+            "date": "12-03",
+            "title": "马斯克最新播客放话：对Optimus机器人来说，我们就是神",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714771.html",
+            "company": "特斯拉",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-03",
+            "title": "宇树王兴兴最新判断：机器人进家庭，算力才是卡脖子点",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714770.html",
+            "company": "宇树科技",
+            "source_name": "OFweek机器人"
+          },
+          {
             "date": "12-02",
             "title": "无条件获批！中石油不当甲方，和宇树合开一家“进装置”的机器人公司",
             "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30714557.html",
             "company": "宇树科技",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-02",
+            "title": "36岁王兴兴获任杭州新企联会长，宇树科技推进机器人创新",
+            "url": "https://www.robot-china.com/news/202612/02/97646.html",
+            "company": "宇树科技",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员",
+            "url": "https://www.robot-china.com/news/202612/02/97639.html",
+            "company": "宇树科技",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "智元灵犀 X2 FCC 拆解（上）：39 公斤人形机器人",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30714671.html",
+            "company": "智元机器人",
             "source_name": "OFweek机器人"
           },
           {
@@ -552,55 +601,6 @@
             "url": "https://www.robot-china.com/news/202611/30/97604.html",
             "company": "其他",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "穿戏服、甩水袖惊艳四方 宇树机器人杀进美国达人秀总决赛",
-            "url": "https://www.robot-china.com/news/202611/30/97601.html",
-            "company": "宇树科技",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
-            "url": "https://www.robot-china.com/news/202611/30/97600.html",
-            "company": "宇树科技",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "四十余股涨停，宇树科技封板：人形机器人在交易什么？",
-            "url": "https://robot.ofweek.com/2026-11/ART-898890-12001-30714169.html",
-            "company": "宇树科技",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "拿下德国精工底盘：特斯拉为Optimus机器人死磕工业母机",
-            "url": "https://robot.ofweek.com/2026-11/ART-898890-8420-30714132.html",
-            "company": "特斯拉",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "市值蒸发170亿，29亿定增卡壳，给智元代工的宁波华翔能否靠机器人翻盘？",
-            "url": "https://robot.ofweek.com/2026-11/ART-898890-12003-30714055.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "三星首款人形机器人曝光：灵巧手复用折叠屏铰链工艺",
-            "url": "https://www.tmtpost.com/8222781.html",
-            "company": "其他",
-            "source_name": "钛媒体"
-          },
-          {
-            "date": "11-30",
-            "title": "宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求",
-            "url": "https://www.ithome.com/1/034/724.htm",
-            "company": "宇树科技",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -613,6 +613,27 @@
             "title": "钛虎机器人轻量化关节模组 Lite-1 系列上市：5种规格覆盖40-80mm",
             "url": "https://www.robot-china.com/news/202612/02/97635.html",
             "company": "行业",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
+            "url": "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+            "company": "其他",
+            "source_name": "雷峰网"
+          },
+          {
+            "date": "12-02",
+            "title": "物理AI进入实体产业 英伟达发布机器人模型与安全芯片",
+            "url": "https://www.robot-china.com/news/202612/02/97643.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-02",
+            "title": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星",
+            "url": "https://www.robot-china.com/news/202612/02/97641.html",
+            "company": "其他",
             "source_name": "中国机器人网"
           },
           {
@@ -635,33 +656,57 @@
             "url": "https://roboticsandautomationnews.com/2026/12/01/sensory-robotics-partners-with-turul-robotics-to-bring-fenceless-safety-to-robotic-machining/107904/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "11-30",
-            "title": "何小鹏谈机器人 IRON：等下个季度或下两个季度，要把全身的触觉打通",
-            "url": "https://www.robot-china.com/news/202611/30/97603.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "11-30",
-            "title": "港股\"全球智能充电第一股\"，拿下2亿元充电机器人订单！",
-            "url": "https://robot.ofweek.com/2026-11/ART-8321206-8120-30714042.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "11-30",
-            "title": "机器人视觉旧产线接入TSN，原有PLC和机器人控制器能保留吗？",
-            "url": "http://www.gongkong.com/news/202611/455195.html",
-            "company": "其他",
-            "source_name": "中国工控网机器人"
           }
         ]
       }
     ]
   },
   "items": [
+    {
+      "date": "12-03",
+      "company": "银河通用",
+      "title": "机器人也会转笔：银河通用发布 RoboPSer 技术，宣称攻克世界级难题",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 3 日消息，银河通用机器人今日发布最新灵巧操作技术 RoboPSer， 让机器人不仅学会了转笔，还能在多种转笔动作之间切换 ，以高动态、连续流畅的方式完成操作。 在 RoboPSer 加持下，机器人已经实现了十项不同的转笔任务，涵盖多种经典转笔风格及其变体。在六项动态转笔任务中，笔轴角速度达到 266°/s - 558°/s，较此前相关研…",
+      "url": "https://www.ithome.com/1/036/116.htm"
+    },
+    {
+      "date": "12-03",
+      "company": "智元机器人",
+      "title": "智元估值600亿：囤最厚的粮，缓最急的钟",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "12月初，具身智能赛道年末最大的一笔私募融资落在了智元机器人账上。 据《财经》报道，智元近期完成新一轮数十亿元融资，最新投后估值跨过600亿元人民币门槛。这轮资方阵容横跨了国家级基金、头部券商与实业巨",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714809.html"
+    },
+    {
+      "date": "12-03",
+      "company": "特斯拉",
+      "title": "马斯克最新播客放话：对Optimus机器人来说，我们就是神",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "摘要：马斯克在神学播客里放话：“对Optimus来说，我们就是神。”在资本市场为量产欢呼的节点，这番话看似跑题，实则是老马最擅长的预期管理。神性叙事能拔高估值，但工厂的流水线只认安全认证和良率。 全文",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714771.html"
+    },
+    {
+      "date": "12-03",
+      "company": "宇树科技",
+      "title": "宇树王兴兴最新判断：机器人进家庭，算力才是卡脖子点",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "摘要：宇树科技王兴兴最新判断：家庭机器人将成为下一站，而制约其落地的关键卡点在于模型泛化、算力与数据。当行业还在卷工业场景，宇树把目光投向门槛极高但天花板更大的C端，背后是具身智能正从“硬件红利”向“",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714770.html"
+    },
+    {
+      "date": "12-03",
+      "company": "智元机器人",
+      "title": "智元估值破600亿：行业融资缩水67%，它凭什么逆势涨价？",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "摘要：行业融资总额缩水近七成，智元却在一个月内把估值从500亿推上600亿。资本不是在为“机器人概念”买单，而是在为那9700台出货量和近20亿营收做定向定价。出清期里，钱开始只认“确定性”。 全文约",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714769.html"
+    },
     {
       "date": "12-02",
       "company": "行业",
@@ -688,6 +733,123 @@
       "category": "行业动态",
       "summary": "中石油与宇树合营获批，央企开放油田场景，具身智能从演示转向真实工况验货。 预见能源获悉，11月30日，市场监管总局公布新一批无条件批准经营者集中案件，中国石油集团昆仑制造与宇树科技等新设合营企业案列在 工业机器人",
       "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30714557.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "source_name": "雷峰网",
+      "category": "技术突破",
+      "summary": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨 齐铖湧 编辑丨岑 峰 半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。 同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2…",
+      "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
+      "source_name": "雷峰网",
+      "category": "泛具身产业链",
+      "summary": "2025 年 2 月，沈俊潇飞抵旧金山。下了飞机就开始见投资人，短短两周，他拿到多家一线美元基金的意向，最终却出人意料地婉拒了大基金，选了专注种子轮的机构，迅速敲定 800 万美元融资，正式成立了 Memories.ai。 这种反常与果断，几乎贯穿了他近几年的每一次关键抉择。 2022 年初，经剑桥导师——欧洲 HCI+AR 交互领军者 Per Ola Kr…",
+      "url": "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "高交会又出狠角色？具微科技亮出工业具身智能的差异化底牌",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "在本届高交会现场，具微科技新一代轮式四足机器人MOVENEW P3S公开亮相。整机静态极限负载达600公斤，首次将液冷热管理作为整机架构引入具身本体，并在同一核心平台上实现防爆、防磁、防水、防冻“四防”定制化改造，推动工业四足机器人由单一巡检设备向全场景重载特种作业平台拓展。P3S的技术亮点在于将工业现场相互制约的工程条件纳入统一设计框架，在轮足融合形态、关…",
+      "url": "https://www.robot-china.com/news/202612/02/97650.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "中国石化机器人“适配+”能力出众，带来具身智能落地新解",
+      "source_name": "中国机器人网",
+      "category": "商业订单",
+      "summary": "具身智能行业发展至落地应用阶段，始终存在着关于落地模式的两种声音：一方支持通用大模型，旨在提升泛化能力；另一方坚持垂直定制路线，意在专属开发保障作业精准能力。但真实产业场景复杂，通用方案适配性不足，定制方案复用性弱。尤其在化工实验室领域体现的更为明显：仪器异构、流程非标、精度要求严苛，同时合规要求高，既考验机器人的柔性泛化能力，也要求作业的精准稳定。这也意味…",
+      "url": "https://www.robot-china.com/news/202612/02/97649.html"
+    },
+    {
+      "date": "12-02",
+      "company": "宇树科技",
+      "title": "36岁王兴兴获任杭州新企联会长，宇树科技推进机器人创新",
+      "source_name": "中国机器人网",
+      "category": "行业动态",
+      "summary": "11月23日，一则消息显示，宇树科技董事长兼CEO王兴兴担任杭州市新企联会长。就在同一天，他以这一新身份出现在2026年APEC峰会上并发言。消息传出后，网络讨论升温，不少网友对这位年轻科创领军者表达敬佩。新企联并不是普通社交平台，其成员包括杭州顶尖的新生代创业者、海外归国科研创业者和优秀企业二代。严格的筛选标准和较高的入会门槛，使会长一职带有明显的引领意味…",
+      "url": "https://www.robot-china.com/news/202612/02/97646.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "物理AI进入实体产业 英伟达发布机器人模型与安全芯片",
+      "source_name": "中国机器人网",
+      "category": "泛具身产业链",
+      "summary": "12月2日消息，在美国东部时间12月1日于华盛顿特区举行的GTC大会上，英伟达物理人工智能仿真副总裁雷夫·勒巴雷迪安谈到，前几轮技术变革更多集中在数字化领域，而接下来的方向将走向物理世界。他提到，超级智能需要能源支撑，大规模生产同样依赖完备基础设施。过去一年，美国相关基础设施投资超过6000亿美元，按现汇率约合4.01万亿元人民币，约等于2025年美国GDP…",
+      "url": "https://www.robot-china.com/news/202612/02/97643.html"
+    },
+    {
+      "date": "12-02",
+      "company": "智元机器人",
+      "title": "消息称智元已完成新一轮融资，估值超600亿元",
+      "source_name": "中国机器人网",
+      "category": "资本动态",
+      "summary": "C114讯 12月1日消息（岳明）据《财经》报道，近期国内头部通用具身智能机器人企业智元已完成新一轮融资，规模约为数十亿元，该公司最新估值已超过600亿元。资料显示，智元于2023年2月在上海成立，法定代表人、董事会主席兼CEO为邓泰华，联合创始人、总裁兼CTO是前华为“天才少年”彭志辉。公司定位为以具身智为核心技术方向的通用AI机器人公司，围绕机器人本体…",
+      "url": "https://www.robot-china.com/news/202612/02/97642.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星",
+      "source_name": "中国机器人网",
+      "category": "泛具身产业链",
+      "summary": "STARFISH利用受热收缩、冷却恢复的热响应金属线来移动其柔性触手，无需电机。南加州大学（USC）的研究人员正在开发一种星形软体机器人，旨在探索崎岖的小行星表面，并有望协助航天器维护。这种名为STARFISH的仿生机器人利用柔性肢体抓握岩石、穿越裂隙，并收集有关地外地形信息。这项技术最终可能帮助科学家探测小行星上的冰、矿物以及有关太阳系形成的地质线索。目前…",
+      "url": "https://www.robot-china.com/news/202612/02/97641.html"
+    },
+    {
+      "date": "12-02",
+      "company": "其他",
+      "title": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "2026 年12 月 1 日上午，北京首家具身智能机器人应用技术员（人形机器人）职业能力培训中心签约暨揭牌仪式，在北京市石景山区的北京深度觉醒科技有限公司举行。这是北京首个开展具身智能机器人应用技术员（人形机器人）职业能力系统化培训与考评的培训中心，标志着具身智能新职业的国家级人才培养通道正式落地北京。 据了解，培训中心依托乐聚的Roban、Kuavo等机器…",
+      "url": "https://www.robot-china.com/news/202612/02/97640.html"
+    },
+    {
+      "date": "12-02",
+      "company": "宇树科技",
+      "title": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员",
+      "source_name": "中国机器人网",
+      "category": "行业动态",
+      "summary": "近日，宇树科技旗下的人形机器人出现在韩国首尔乐天世界塔购物中心的地下停车场，承担车辆引导工作，为商业服务智能化带来了新的尝试。据了解，此次试点项目于11月30日启动，计划持续至12月18日。与以往的舞台表演和互动展示不同，机器人此次需要面对真实的交通环境，协助维持停车场秩序，接受实际工作场景的考验。在工作过程中，机器人借助安装在停车场顶部的摄像头以及人工智能…",
+      "url": "https://www.robot-china.com/news/202612/02/97639.html"
+    },
+    {
+      "date": "12-02",
+      "company": "智元机器人",
+      "title": "智元又融资了，估值从500亿到600亿只用一个半月，估值为什么还在涨",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "12月1日，一条融资消息把具身智能圈再次点热：据《科创板日报》等媒体报道，智元近期完成新一轮数十亿元融资，估值超600亿元。距离上一轮融资“10月中旬约15亿元、估值约500亿元”，刚刚一个半月时间",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12001-30714709.html"
+    },
+    {
+      "date": "12-02",
+      "company": "智元机器人",
+      "title": "智元灵犀 X2 FCC 拆解（上）：39 公斤人形机器人",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "宇树 R1 的 FCC 档案里有 2.4GHz 的发射功率，能数出四颗天线位；智元灵犀 X2 的档案里，一个 dBm 都没有。这台 39 公斤的人形机器人只做了一次整机电磁兼容测试。 宇树 R1 的档",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30714671.html"
+    },
+    {
+      "date": "12-02",
+      "company": "特斯拉",
+      "title": "特斯拉拟收购德国EMAG：全球机器人行业面临大洗牌",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "今天的宇树、智元和特斯拉，既可能成为完整机器人平台的建设者，也可能成为未来产业生态中的重要硬件入口。而谁能够真正掌握机器人的大脑，谁能够建立数据飞轮，谁能够把制造成本降下来，仍然是一个开放的问题。特斯",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30714632.html"
     },
     {
       "date": "12-01",
@@ -949,168 +1111,6 @@
       "category": "行业动态",
       "summary": "人形机器人生态大会，前身为中国人形机器人生态大会，原英文名称为Humanoid Robot Ecosystem Conference，简称为 CHREC。自2027 第四届起品牌升级，英文简称更新为 HREC，HREC 与CHREC 为同一大会，并非两个独立活动。本次品牌名称与简称调整，是品牌发展迈向全球化、扩容升级的重要一步：去掉地域限定标识，进一步强化国…",
       "url": "https://www.robot-china.com/news/202611/30/97604.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "何小鹏谈机器人 IRON：等下个季度或下两个季度，要把全身的触觉打通",
-      "source_name": "中国机器人网",
-      "category": "泛具身产业链",
-      "summary": "2026 广州车展正式开幕。车展期间，小鹏集团董事长、CEO 何小鹏与小鹏机器人 IRON 共同巡展。在与新浪科技等媒体对话时，谈及机器人 IRON，他透露，目前已经打通了整体的视觉和听觉，“但这个季度还没打通触觉，等下个季度或者下两个季度，我们要把全身的触觉打通。”另外，他还表示：“对于今天的这个产品，它肯定还处于 20-30 分的水平，但等到下两个季度…",
-      "url": "https://www.robot-china.com/news/202611/30/97603.html"
-    },
-    {
-      "date": "11-30",
-      "company": "优必选",
-      "title": "优必选发布全新一代人形机器人Walker S3：连干8小时、30秒换电",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "11月29日消息，优必选发布新一代工业人形机器人WalkerS3，升级轻量化机身、运动控制、视觉感知和续航系统。官方公布，其单次作业时间可达8小时，支持30秒双电池热插拔补能。WalkerS3身高174厘米，体重59.3公斤。根据官方对比数据，重量降低14.29%，采用航空级轻量化材料，精简核心零部件，线束数量减少66%，螺丝数量减少50%。运动方面，新机拥…",
-      "url": "https://www.robot-china.com/news/202611/30/97602.html"
-    },
-    {
-      "date": "11-30",
-      "company": "宇树科技",
-      "title": "穿戏服、甩水袖惊艳四方 宇树机器人杀进美国达人秀总决赛",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "在第21季《美国达人秀》中，宇树科技携手成都厚米丝舞团、舞者吴宇飞（FlyingBug）登上总决赛舞台，这是该节目开播21季以来首支晋级总决赛的中国团队，也是宇树人形机器人首次站上这一舞台。在初赛阶段，宇树机器人凭借整齐划一的舞蹈动作和灵活的身体控制能力，获得四位评委全票通过，节目官方视频播放量随后突破600万。四分之一决赛中，团队将中国功夫与街舞相结合，机…",
-      "url": "https://www.robot-china.com/news/202611/30/97601.html"
-    },
-    {
-      "date": "11-30",
-      "company": "宇树科技",
-      "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "11 月 29 日，据财联社援引知情人士消息称，奕境汽车将与宇树科技展开战略合作，双方最快周一完成签约。据悉，合作内容覆盖“研产供销服”全生态链条，将分阶段落地终端场景融合、产品研发共创、智慧工厂改造三个板块。宇树机器人将进驻奕境门店展厅，在门店场景下承担迎宾、导购、互动陪伴等职能，并同步定制开发专属导购功能模块；产品研发共创，双方研发团队将围绕汽车与机器人…",
-      "url": "https://www.robot-china.com/news/202611/30/97600.html"
-    },
-    {
-      "date": "11-30",
-      "company": "宇树科技",
-      "title": "四十余股涨停，宇树科技封板：人形机器人在交易什么？",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "今天A股最热闹的板块，人形机器人算一个。宇树科技20cm涨停，上纬新材、维宏股份、胜蓝股份、鸿富瀚……四十多只股票跟着封板。盘面红得发烫。 你肯定想问：这波到底在涨什么？纯炒概念，还是产业真到了某个节 人形机器人",
-      "url": "https://robot.ofweek.com/2026-11/ART-898890-12001-30714169.html"
-    },
-    {
-      "date": "11-30",
-      "company": "宇树科技",
-      "title": "宇树V3.0遥操发布：机器人涨停潮背后的“印钞机”",
-      "source_name": "OFweek机器人",
-      "category": "产品量产",
-      "summary": "摘要：宇树科技发布V3.0守护遥操系统，99.8%同步率、80ms延迟，直接带飞机器人板块。这不只是一次技术炫技，更戳破了行业隐秘的痛点：在全自主还干不好活的当下，顶配的“人在回路”才是收割真实场景与",
-      "url": "https://robot.ofweek.com/2026-11/ART-8321206-12001-30714135.html"
-    },
-    {
-      "date": "11-30",
-      "company": "特斯拉",
-      "title": "拿下德国精工底盘：特斯拉为Optimus机器人死磕工业母机",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "摘要：特斯拉在德国机床巨头EMAG总部成立新公司，传闻220名核心员工转入。表面看是海外供应链扩张，实质是重仓工业母机。当国内还在卷BOM成本，特斯拉已为Optimus锁定精密制造的最底层。 全文约7",
-      "url": "https://robot.ofweek.com/2026-11/ART-898890-8420-30714132.html"
-    },
-    {
-      "date": "11-30",
-      "company": "智元机器人",
-      "title": "市值蒸发170亿，29亿定增卡壳，给智元代工的宁波华翔能否靠机器人翻盘？",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "出品 | 子弹财经 作者 | 马琼 编辑 | 王亚静 美编 | 倩倩 审核 | 颂文 11月24日，宁波华翔举行战略发布暨智能产业主题沙龙，会上宣布：预计2026年制造人形机器人约5000台、一体化关",
-      "url": "https://robot.ofweek.com/2026-11/ART-898890-12003-30714055.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "港股\"全球智能充电第一股\"，拿下2亿元充电机器人订单！",
-      "source_name": "OFweek机器人",
-      "category": "泛具身产业链",
-      "summary": "近日，港股\"全球智能充电第一股\"挚达科技宣布，与国内领先汽车集团旗下两家成员公司订立开发协议。 根据开发协议，该公司获该汽车集团定点为其一款新能源车型的充电 机器人 供应商，将为该车型开发并供应自动充电机器人作为其充电桩包，用量为每车一台。 该项目于2026年至2030年的预计销售总金额约为人民币2亿元（不含增值税），并于2026年第四季度开始量产交付。 这…",
-      "url": "https://robot.ofweek.com/2026-11/ART-8321206-8120-30714042.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "机器人视觉旧产线接入TSN，原有PLC和机器人控制器能保留吗？",
-      "source_name": "中国工控网机器人",
-      "category": "泛具身产业链",
-      "summary": "原有 PLC 和机器人控制器有机会保留。 如果改造目标是改善工位上联或汇聚段的传输，且原有控制回路已经满足生产节拍，可以先保留控制设备，把试点限定在指定网络段。如果目标是让视觉判定结果从工控机发出后，在规定时间内被 PLC 或机器人控制器接收并使用，就要把发送端、沿途设备、接收端和程序处理时间一并纳入评估。 标签： PLC <a href=\"//tags.g…",
-      "url": "http://www.gongkong.com/news/202611/455195.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "三星首款人形机器人曝光：灵巧手复用折叠屏铰链工艺",
-      "source_name": "钛媒体",
-      "category": "行业动态",
-      "summary": "三星亮首款自研人形机器人原型，拟2027CES公开",
-      "url": "https://www.tmtpost.com/8222781.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "逐际动力创始人张巍：具身智能像 2000 年门户网站时代的互联网",
-      "source_name": "IT之家",
-      "category": "技术突破",
-      "summary": "IT之家 11 月 30 日消息，据腾讯科技报道，逐际动力今日在深圳举办 LIMX DAY 2026 发布会，逐际动力创始人张巍发表主题演讲。 张巍认为，机器人不能简单类比为智能汽车。机器人面对的是更加复杂的物理世界，需要服务千行百业，适应各种不同场景。它天然不可能由一家企业通吃。 如果一定要寻找参照， 他认为今天的具身智能更像 2000 年前后的互联网产业…",
-      "url": "https://www.ithome.com/1/034/730.htm"
-    },
-    {
-      "date": "11-30",
-      "company": "宇树科技",
-      "title": "宇树王兴兴：AI 越强数据和算力越关键，大规模提升芯片产能是产业发展的迫切需求",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 11 月 30 日消息，据财联社今天报道，宇树科技董事长、创始人兼 CEO 王兴兴在第九届中国企业论坛上表示， 随着 AI 能力不断增强 ， 未来最重要的是数据和算力 。 王兴兴认为，未来几十年，算力上下游产业链将成为前景最好的产业，涵盖半导体、算力公司以及机器人终端算力应用等领域。针对行业现状，王兴兴表示，当前芯片产能远远不够，未来芯片产能需求将…",
-      "url": "https://www.ithome.com/1/034/724.htm"
-    },
-    {
-      "date": "11-30",
-      "company": "云深处",
-      "title": "云深处携两大新品首次亮相高交会 展现具身智能全栈实力",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "11月26日，第二十八届中国国际高新技术成果交易会（高交会）在深圳开幕。被誉为“中国科技第一展”的高交会，本届吸引了全球120余个国家和地区的5000余家科创主体参与，是海内外观察中国科创能力、把握全球产业变革方向的重要窗口。作为全球具身智能行业引领者，云深处科技首次亮相高交会便成为本届展会备受关注的企业之一。展会现场，云深处科技不仅展示了全新推出的绝影X5…",
-      "url": "https://www.robot-china.com/news/202611/30/97614.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "11月26日至28日，第二十八届中国国际高新技术成果交易会在深圳国际会展中心（宝安）举行，作为促进高新技术成果产业化和全球科技合作的重要平台，本届高交会吸引了来自120多个国家和地区的逾5000家参展商及逾45万名专业观众。作为全球最先率领人形机器人进入真实家庭场景的品牌，元点机器人携儿童成长陪伴型M1机器人、迪士尼IP国内独家合作款元点机器人瓦力复刻款、元…",
-      "url": "https://www.robot-china.com/news/202611/30/97615.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "具身智能落地提速 炬坤机器人携灵巧手全栈方案亮相高交会",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "第二十八届中国国际高新技术成果交易会（高交会）近日在深圳落幕。本届展会汇聚超5000家科技企业，集中展示人工智能、具身智能、高端装备制造等领域前沿成果，其中灵巧手作为人形机器人与工业自动化的核心执行端，成为产业链关注度最高的赛道之一。展会上，脱胎于浙江大学机器人抓取实验室（Grasp Lab）的杭州炬坤机器人有限公司，首次展出灵巧手全谱系产品，发布了空间解耦…",
-      "url": "https://www.robot-china.com/news/202611/30/97610.html"
-    },
-    {
-      "date": "11-30",
-      "company": "其他",
-      "title": "大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会，家庭陪伴机器人M1成现场“孩子王”",
-      "source_name": "OFweek机器人",
-      "category": "产品量产",
-      "summary": "11月26日至28日，第二十八届中国国际高新技术成果交易会在深圳国际会展中心（宝安）举行，作为促进高新技术成果产业化和全球科技合作的重要平台，本届高交会吸引了来自120多个国家和地区的逾5000家参展",
-      "url": "https://robot.ofweek.com/2026-11/ART-898890-8460-30714271.html"
-    },
-    {
-      "date": "11-30",
-      "company": "行业",
-      "title": "融资缩水近7成，具身智能何以挺过寒冬？",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "从融资935亿到公司破产，具身智能的「冰火一年」 文/VR陀螺 小鱼 上半年，机器人还是一级市场最炙手可热的投资标的之一。 资金争相涌入，抢项目、抬估值，明星创业公司估值水涨船高，半年融三轮已不算新鲜",
-      "url": "https://robot.ofweek.com/2026-11/ART-898890-8420-30714263.html"
     }
   ]
 }
