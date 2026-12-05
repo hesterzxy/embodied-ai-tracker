@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:26:33.545799+08:00",
+  "updated": "2026-12-05T14:26:03.286293+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 2,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 0
     },
     {
       "name": "36氪",
@@ -49,8 +49,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 2,
+      "entries": 16,
+      "candidates": 3,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
+      "entries": 58,
       "candidates": 18,
-      "core": 2,
+      "core": 0,
       "periphery": 0,
-      "new": 2
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -195,7 +195,7 @@
       "candidates": 12,
       "core": 5,
       "periphery": 4,
-      "new": 8
+      "new": 6
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,7 +240,7 @@
   "weekly_report": {
     "start": "11-30",
     "end": "12-06",
-    "generated_at": "2026-12-05T04:26:33.701906+08:00",
+    "generated_at": "2026-12-05T14:26:03.354398+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
