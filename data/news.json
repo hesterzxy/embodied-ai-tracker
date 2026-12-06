@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:11:50.379536+08:00",
+  "updated": "2026-12-07T04:00:15.178916+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -50,8 +50,8 @@
       "attempts": 1,
       "error": "",
       "entries": 18,
-      "candidates": 3,
-      "core": 2,
+      "candidates": 1,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -62,7 +62,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
+      "entries": 16,
       "candidates": 0,
       "core": 0,
       "periphery": 0,
@@ -79,7 +79,7 @@
       "candidates": 1,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "IT之家",
@@ -89,10 +89,10 @@
       "attempts": 1,
       "error": "",
       "entries": 58,
-      "candidates": 17,
-      "core": 0,
+      "candidates": 16,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -149,15 +149,14 @@
     {
       "name": "中国工控网机器人",
       "type": "html",
-      "fetched": true,
-      "parsed": true,
-      "attempts": 1,
-      "error": "",
-      "entries": 25,
-      "candidates": 24,
-      "core": 8,
-      "periphery": 7,
-      "new": 4
+      "fetched": false,
+      "attempts": 3,
+      "error": "URLError: <urlopen error timed out>",
+      "entries": 0,
+      "candidates": 0,
+      "core": 0,
+      "periphery": 0,
+      "new": 0
     },
     {
       "name": "The Robot Report",
@@ -192,8 +191,8 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 10,
-      "core": 5,
+      "candidates": 9,
+      "core": 4,
       "periphery": 1,
       "new": 5
     },
@@ -237,430 +236,7 @@
       "new": 1
     }
   ],
-  "weekly_report": {
-    "start": "11-30",
-    "end": "12-06",
-    "generated_at": "2026-12-06T14:11:50.506172+08:00",
-    "mode": "local",
-    "item_count": 50,
-    "insights": [
-      {
-        "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，围绕 VLA 与 WAM 谁将主导未来，业内观点分化明显；5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
-        "evidence_urls": [
-          "https://www.robot-china.com/news/202612/03/97661.html",
-          "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
-          "https://www.robot-china.com/news/202612/04/97664.html"
-        ]
-      },
-      {
-        "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；正是源于破壳首款基础模型 Poke-Au。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
-        "evidence_urls": [
-          "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
-          "https://www.qbitai.com/2026/12/514914.html",
-          "https://www.robot-china.com/news/202612/04/97664.html"
-        ]
-      },
-      {
-        "label": "资本更看重可定义场景和能力补齐",
-        "text": "融资和并购信号需要和用途一起看，苏州乐享智能科技有限公司（简称：乐享科技）今日官宣，已于今年9月完成数亿元 Pre-A+ 轮融资，创业一年半以来连续完成五轮融资，累计融资金额突破10亿元；过去5年，公司累计融资约6000万欧元，折合人民币近5亿元，但最终只卖出了50台机器人。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
-        "evidence_urls": [
-          "https://robot.ofweek.com/2026-12/ART-898890-8120-30714896.html",
-          "https://www.robot-china.com/news/202612/04/97674.html",
-          "https://robot.ofweek.com/2026-12/ART-898890-12005-30714809.html"
-        ]
-      }
-    ],
-    "groups": [
-      {
-        "category": "技术突破",
-        "summary": "技术更新指向全身协同和通用操作，行业仍在从演示能力向可复现实测能力过渡。",
-        "items": [
-          {
-            "date": "12-04",
-            "title": "理想汽车 CEO 李想：汽车行业将走向理性化整合，具身智能形成规模化经济价值至少还需五年",
-            "url": "https://www.ithome.com/1/036/897.htm",
-            "company": "其他",
-            "source_name": "IT之家"
-          },
-          {
-            "date": "12-04",
-            "title": "正式接受公开市场价值检验，港股“工业具身智能第一股”，来了",
-            "url": "https://www.robot-china.com/news/202612/04/97671.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-04",
-            "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-            "url": "https://www.qbitai.com/2026/12/514914.html",
-            "company": "其他",
-            "source_name": "量子位"
-          },
-          {
-            "date": "12-02",
-            "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
-            "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
-            "company": "其他",
-            "source_name": "雷峰网"
-          },
-          {
-            "date": "12-02",
-            "title": "高交会又出狠角色？具微科技亮出工业具身智能的差异化底牌",
-            "url": "https://www.robot-china.com/news/202612/02/97650.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-02",
-            "title": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌",
-            "url": "https://www.robot-china.com/news/202612/02/97640.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          }
-        ]
-      },
-      {
-        "category": "产品量产",
-        "summary": "产品动态偏早期发布，仍需继续跟踪交付规模和客户复购。",
-        "items": [
-          {
-            "date": "12-06",
-            "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
-            "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
-            "company": "其他",
-            "source_name": "InfoQ"
-          },
-          {
-            "date": "12-06",
-            "title": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
-            "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-04",
-            "title": "英伟达GR00T 2新版本发布 机器人看5次示范成功率95%",
-            "url": "https://www.robot-china.com/news/202612/04/97668.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-04",
-            "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-            "url": "https://www.qbitai.com/2026/12/514888.html",
-            "company": "其他",
-            "source_name": "量子位"
-          },
-          {
-            "date": "12-04",
-            "title": "Omron launches new generation of LD Series autonomous mobile robots",
-            "url": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-03",
-            "title": "机器人也会转笔：银河通用发布 RoboPSer 技术，宣称攻克世界级难题",
-            "url": "https://www.ithome.com/1/036/116.htm",
-            "company": "银河通用",
-            "source_name": "IT之家"
-          },
-          {
-            "date": "12-03",
-            "title": "视频首曝光！仿生机器人新卷王发布首款角色「灵汐Lyra S1」",
-            "url": "https://www.robot-china.com/news/202612/03/97662.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-03",
-            "title": "Gravity 重磅新突破：Foresight 可插拔模块发布，让 VLA “练”出“物理前瞻”",
-            "url": "https://www.robot-china.com/news/202612/03/97661.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-03",
-            "title": "MassRobotics opens applications for 2027 Physical AI Fellowship",
-            "url": "https://roboticsandautomationnews.com/2026/12/03/massrobotics-opens-applications-for-2027-physical-ai-fellowship/108006/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-03",
-            "title": "PIA Automation and Siemens test humanoid robot on live production line",
-            "url": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          }
-        ]
-      },
-      {
-        "category": "商业订单",
-        "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
-        "items": [
-          {
-            "date": "12-05",
-            "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
-            "url": "https://www.tmtpost.com/8229966.html",
-            "company": "其他",
-            "source_name": "钛媒体"
-          },
-          {
-            "date": "12-04",
-            "title": "北京：加快具身智能商业落地，打造国家级人形机器人数据训练场和具身数据开源平台",
-            "url": "https://www.robot-china.com/news/202612/04/97667.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-03",
-            "title": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
-            "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/",
-            "company": "Agility Robotics",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-02",
-            "title": "中国石化机器人“适配+”能力出众，带来具身智能落地新解",
-            "url": "https://www.robot-china.com/news/202612/02/97649.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          }
-        ]
-      },
-      {
-        "category": "资本动态",
-        "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
-        "items": [
-          {
-            "date": "12-04",
-            "title": "又一家机器人公司倒下！融资近5亿元 只卖出50台小狐狸",
-            "url": "https://www.robot-china.com/news/202612/04/97674.html",
-            "company": "行业",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-03",
-            "title": "智元估值600亿：囤最厚的粮，缓最急的钟",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714809.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-03",
-            "title": "智元估值破600亿：行业融资缩水67%，它凭什么逆势涨价？",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714769.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-03",
-            "title": "乐享科技官宣完成数亿元Pre-A+轮融资，长线技术布局+真实产品交付，加速人形机器人实际场景落地应用",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30714896.html",
-            "company": "行业",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-03",
-            "title": "Applied Impact Robotics raises $5 million to commercialize oil tank inspection robot",
-            "url": "https://roboticsandautomationnews.com/2026/12/03/applied-impact-robotics-raises-5-million-to-commercialize-oil-tank-inspection-robot/108019/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-03",
-            "title": "Cenotian raises $48 million to finance industrial robotics and automation projects",
-            "url": "https://roboticsandautomationnews.com/2026/12/03/cenotian-raises-48-million-to-finance-industrial-robotics-and-automation-projects/107994/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-02",
-            "title": "VLAI Robotics未来动力连续完成三轮融资",
-            "url": "https://www.robot-china.com/news/202612/02/97638.html",
-            "company": "行业",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-02",
-            "title": "消息称智元已完成新一轮融资，估值超600亿元",
-            "url": "https://www.robot-china.com/news/202612/02/97642.html",
-            "company": "智元机器人",
-            "source_name": "中国机器人网"
-          }
-        ]
-      },
-      {
-        "category": "行业动态",
-        "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
-        "items": [
-          {
-            "date": "12-05",
-            "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-            "url": "https://www.qbitai.com/2026/12/515122.html",
-            "company": "其他",
-            "source_name": "量子位"
-          },
-          {
-            "date": "12-05",
-            "title": "人形机器人正在逃离替代窄门",
-            "url": "https://www.tmtpost.com/8229920.html",
-            "company": "其他",
-            "source_name": "钛媒体"
-          },
-          {
-            "date": "12-05",
-            "title": "特斯拉：Terafab 芯片超级工厂有望成为地球上最大的建筑",
-            "url": "https://www.ithome.com/1/037/499.htm",
-            "company": "特斯拉",
-            "source_name": "IT之家"
-          },
-          {
-            "date": "12-04",
-            "title": "冰川无人区，首个四足机器人上岗",
-            "url": "https://www.robot-china.com/news/202612/04/97663.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-04",
-            "title": "从RV减速机到双执行器：艾迪精密卡位人形机器人“关节”的底气与机遇",
-            "url": "https://www.robot-china.com/news/202612/04/97664.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-04",
-            "title": "人形机器人拟迎“强制国标”，给软陪伴套上硬约束",
-            "url": "https://www.robot-china.com/news/202612/04/97666.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-04",
-            "title": "马斯克：特斯拉 Optimus 人形机器人预计 2027 年 Q4 规模化生产",
-            "url": "https://www.robot-china.com/news/202612/04/97665.html",
-            "company": "特斯拉",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-04",
-            "title": "Unbox Robotics partners with Budde Group to expand warehouse automation in Europe",
-            "url": "https://roboticsandautomationnews.com/2026/12/04/unbox-robotics-partners-with-budde-group-to-expand-warehouse-automation-in-europe/108031/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-04",
-            "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-            "url": "https://www.ithome.com/1/037/311.htm",
-            "company": "其他",
-            "source_name": "IT之家"
-          },
-          {
-            "date": "12-03",
-            "title": "马斯克最新播客放话：对Optimus机器人来说，我们就是神",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714771.html",
-            "company": "特斯拉",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-03",
-            "title": "宇树王兴兴最新判断：机器人进家庭，算力才是卡脖子点",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714770.html",
-            "company": "宇树科技",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-03",
-            "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-            "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-            "company": "Agility Robotics",
-            "source_name": "The Robot Report"
-          },
-          {
-            "date": "12-02",
-            "title": "无条件获批！中石油不当甲方，和宇树合开一家“进装置”的机器人公司",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30714557.html",
-            "company": "宇树科技",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-02",
-            "title": "36岁王兴兴获任杭州新企联会长，宇树科技推进机器人创新",
-            "url": "https://www.robot-china.com/news/202612/02/97646.html",
-            "company": "宇树科技",
-            "source_name": "中国机器人网"
-          }
-        ]
-      },
-      {
-        "category": "泛具身产业链",
-        "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
-        "items": [
-          {
-            "date": "12-04",
-            "title": "国华智能关节模组跌破千元：机器人量产拐点到了？",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321201-8500-30714973.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-04",
-            "title": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
-            "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-03",
-            "title": "约5亿美金！「康耐视」收购机器人深度相机公司",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30714890.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-03",
-            "title": "SICK sensors help AND&OR develop scalable mobile robotics solutions",
-            "url": "https://roboticsandautomationnews.com/2026/12/03/sick-sensors-help-andor-develop-scalable-mobile-robotics-solutions/107997/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-02",
-            "title": "钛虎机器人轻量化关节模组 Lite-1 系列上市：5种规格覆盖40-80mm",
-            "url": "https://www.robot-china.com/news/202612/02/97635.html",
-            "company": "行业",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-02",
-            "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
-            "url": "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
-            "company": "其他",
-            "source_name": "雷峰网"
-          },
-          {
-            "date": "12-02",
-            "title": "物理AI进入实体产业 英伟达发布机器人模型与安全芯片",
-            "url": "https://www.robot-china.com/news/202612/02/97643.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-02",
-            "title": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星",
-            "url": "https://www.robot-china.com/news/202612/02/97641.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          }
-        ]
-      }
-    ]
-  },
+  "weekly_report": {},
   "items": [
     {
       "date": "12-06",
@@ -679,6 +255,33 @@
       "category": "产品量产",
       "summary": "Chinese robotics company EagleSight Dynamics (ESD) has launched Eagle X, a ready-to-fly robotic ornithopter that mimics the flapping and gliding motion of birds, on crowdfunding pl…",
       "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121/"
+    },
+    {
+      "date": "12-06",
+      "company": "其他",
+      "title": "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 6 日消息，12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。 据官方介绍，继广州车展集体「上岗」后，小鹏高阶通用人形机器人 IRON 在司庆现场承担迎宾、讲解与交流等任务，并以「小鹏员工」的身份登台分享成长经历。面对大型活动中密集的人流、多样化的服务需…",
+      "url": "https://www.ithome.com/1/037/777.htm"
+    },
+    {
+      "date": "12-06",
+      "company": "其他",
+      "title": "Danish startup ARLOG develops AI picking robots for AutoStore warehouses",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Danish robotics startup ARLOG has developed an AI-powered picking robot for automated warehouses, with the aim of making robotic piece picking more affordable for businesses operat…",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/danish-startup-arlog-develops-ai-picking-robots-for-autostore-warehouses/108176/"
+    },
+    {
+      "date": "12-06",
+      "company": "其他",
+      "title": "Mitsubishi Electric to launch building-robot integration service across Asian markets",
+      "source_name": "Robotics & Automation News",
+      "category": "泛具身产业链",
+      "summary": "Mitsubishi Electric Building Solutions (MEBS) has announced plans to launch a new Building-Robot Integration Service in Malaysia, Singapore, Thailand and Taiwan in April 2027, enab…",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/mitsubishi-electric-to-launch-building-robot-integration-service-across-asian-markets/108168/"
     },
     {
       "date": "12-05",
@@ -1084,33 +687,6 @@
       "category": "泛具身产业链",
       "summary": "12月2日消息，在美国东部时间12月1日于华盛顿特区举行的GTC大会上，英伟达物理人工智能仿真副总裁雷夫·勒巴雷迪安谈到，前几轮技术变革更多集中在数字化领域，而接下来的方向将走向物理世界。他提到，超级智能需要能源支撑，大规模生产同样依赖完备基础设施。过去一年，美国相关基础设施投资超过6000亿美元，按现汇率约合4.01万亿元人民币，约等于2025年美国GDP…",
       "url": "https://www.robot-china.com/news/202612/02/97643.html"
-    },
-    {
-      "date": "12-02",
-      "company": "智元机器人",
-      "title": "消息称智元已完成新一轮融资，估值超600亿元",
-      "source_name": "中国机器人网",
-      "category": "资本动态",
-      "summary": "C114讯 12月1日消息（岳明）据《财经》报道，近期国内头部通用具身智能机器人企业智元已完成新一轮融资，规模约为数十亿元，该公司最新估值已超过600亿元。资料显示，智元于2023年2月在上海成立，法定代表人、董事会主席兼CEO为邓泰华，联合创始人、总裁兼CTO是前华为“天才少年”彭志辉。公司定位为以具身智为核心技术方向的通用AI机器人公司，围绕机器人本体…",
-      "url": "https://www.robot-china.com/news/202612/02/97642.html"
-    },
-    {
-      "date": "12-02",
-      "company": "其他",
-      "title": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星",
-      "source_name": "中国机器人网",
-      "category": "泛具身产业链",
-      "summary": "STARFISH利用受热收缩、冷却恢复的热响应金属线来移动其柔性触手，无需电机。南加州大学（USC）的研究人员正在开发一种星形软体机器人，旨在探索崎岖的小行星表面，并有望协助航天器维护。这种名为STARFISH的仿生机器人利用柔性肢体抓握岩石、穿越裂隙，并收集有关地外地形信息。这项技术最终可能帮助科学家探测小行星上的冰、矿物以及有关太阳系形成的地质线索。目前…",
-      "url": "https://www.robot-china.com/news/202612/02/97641.html"
-    },
-    {
-      "date": "12-02",
-      "company": "其他",
-      "title": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "2026 年12 月 1 日上午，北京首家具身智能机器人应用技术员（人形机器人）职业能力培训中心签约暨揭牌仪式，在北京市石景山区的北京深度觉醒科技有限公司举行。这是北京首个开展具身智能机器人应用技术员（人形机器人）职业能力系统化培训与考评的培训中心，标志着具身智能新职业的国家级人才培养通道正式落地北京。 据了解，培训中心依托乐聚的Roban、Kuavo等机器…",
-      "url": "https://www.robot-china.com/news/202612/02/97640.html"
     }
   ]
 }
