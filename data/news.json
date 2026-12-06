@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:59:28.806226+08:00",
+  "updated": "2026-12-06T14:11:50.379536+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 2,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "36氪",
@@ -49,11 +49,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 16,
-      "candidates": 4,
-      "core": 3,
+      "entries": 18,
+      "candidates": 3,
+      "core": 2,
       "periphery": 0,
-      "new": 3
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -77,9 +77,9 @@
       "error": "",
       "entries": 20,
       "candidates": 1,
-      "core": 0,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "IT之家",
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
-      "candidates": 13,
-      "core": 1,
+      "entries": 58,
+      "candidates": 17,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -129,9 +129,9 @@
       "error": "",
       "entries": 22,
       "candidates": 22,
-      "core": 5,
+      "core": 4,
       "periphery": 0,
-      "new": 4
+      "new": 3
     },
     {
       "name": "新战略移动机器人",
@@ -192,10 +192,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 12,
+      "candidates": 10,
       "core": 5,
-      "periphery": 4,
-      "new": 6
+      "periphery": 1,
+      "new": 5
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,17 +240,17 @@
   "weekly_report": {
     "start": "11-30",
     "end": "12-06",
-    "generated_at": "2026-12-06T03:59:28.872661+08:00",
+    "generated_at": "2026-12-06T14:11:50.506172+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，围绕 VLA 与 WAM 谁将主导未来，业内观点分化明显；据报道，近日，智元机器人完成新一轮数十亿元融资，最新估值超过600亿元。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，围绕 VLA 与 WAM 谁将主导未来，业内观点分化明显；5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
           "https://www.robot-china.com/news/202612/03/97661.html",
-          "https://www.robot-china.com/news/202612/04/97664.html",
-          "https://www.qbitai.com/2026/12/514914.html"
+          "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+          "https://www.robot-china.com/news/202612/04/97664.html"
         ]
       },
       {
@@ -325,6 +325,20 @@
         "category": "产品量产",
         "summary": "产品动态偏早期发布，仍需继续跟踪交付规模和客户复购。",
         "items": [
+          {
+            "date": "12-06",
+            "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+            "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+            "company": "其他",
+            "source_name": "InfoQ"
+          },
+          {
+            "date": "12-06",
+            "title": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+            "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
           {
             "date": "12-04",
             "title": "英伟达GR00T 2新版本发布 机器人看5次示范成功率95%",
@@ -476,13 +490,6 @@
             "url": "https://www.robot-china.com/news/202612/02/97642.html",
             "company": "智元机器人",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-02",
-            "title": "智元又融资了，估值从500亿到600亿只用一个半月，估值为什么还在涨",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-12001-30714709.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -587,13 +594,6 @@
             "url": "https://www.robot-china.com/news/202612/02/97646.html",
             "company": "宇树科技",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-02",
-            "title": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员",
-            "url": "https://www.robot-china.com/news/202612/02/97639.html",
-            "company": "宇树科技",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -662,6 +662,24 @@
     ]
   },
   "items": [
+    {
+      "date": "12-06",
+      "company": "其他",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "source_name": "InfoQ",
+      "category": "产品量产",
+      "summary": "谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article"
+    },
+    {
+      "date": "12-06",
+      "company": "其他",
+      "title": "EagleSight Dynamics launches bird-inspired flying robot on Kickstarter",
+      "source_name": "Robotics & Automation News",
+      "category": "产品量产",
+      "summary": "Chinese robotics company EagleSight Dynamics (ESD) has launched Eagle X, a ready-to-fly robotic ornithopter that mimics the flapping and gliding motion of birds, on crowdfunding pl…",
+      "url": "https://roboticsandautomationnews.com/2026/12/06/eaglesight-dynamics-launches-bird-inspired-flying-robot-on-kickstarter/108121/"
+    },
     {
       "date": "12-05",
       "company": "其他",
@@ -1093,24 +1111,6 @@
       "category": "技术突破",
       "summary": "2026 年12 月 1 日上午，北京首家具身智能机器人应用技术员（人形机器人）职业能力培训中心签约暨揭牌仪式，在北京市石景山区的北京深度觉醒科技有限公司举行。这是北京首个开展具身智能机器人应用技术员（人形机器人）职业能力系统化培训与考评的培训中心，标志着具身智能新职业的国家级人才培养通道正式落地北京。 据了解，培训中心依托乐聚的Roban、Kuavo等机器…",
       "url": "https://www.robot-china.com/news/202612/02/97640.html"
-    },
-    {
-      "date": "12-02",
-      "company": "宇树科技",
-      "title": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "近日，宇树科技旗下的人形机器人出现在韩国首尔乐天世界塔购物中心的地下停车场，承担车辆引导工作，为商业服务智能化带来了新的尝试。据了解，此次试点项目于11月30日启动，计划持续至12月18日。与以往的舞台表演和互动展示不同，机器人此次需要面对真实的交通环境，协助维持停车场秩序，接受实际工作场景的考验。在工作过程中，机器人借助安装在停车场顶部的摄像头以及人工智能…",
-      "url": "https://www.robot-china.com/news/202612/02/97639.html"
-    },
-    {
-      "date": "12-02",
-      "company": "智元机器人",
-      "title": "智元又融资了，估值从500亿到600亿只用一个半月，估值为什么还在涨",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "12月1日，一条融资消息把具身智能圈再次点热：据《科创板日报》等媒体报道，智元近期完成新一轮数十亿元融资，估值超600亿元。距离上一轮融资“10月中旬约15亿元、估值约500亿元”，刚刚一个半月时间",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-12001-30714709.html"
     }
   ]
 }
