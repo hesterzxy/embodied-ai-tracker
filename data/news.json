@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:28:24.192855+08:00",
+  "updated": "2026-12-09T01:48:23.003245+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,10 +11,10 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 0,
-      "core": 0,
+      "candidates": 2,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "36氪",
@@ -37,10 +37,10 @@
       "attempts": 1,
       "error": "",
       "entries": 19,
-      "candidates": 14,
-      "core": 1,
+      "candidates": 10,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "钛媒体",
@@ -49,11 +49,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 14,
-      "candidates": 1,
-      "core": 1,
+      "entries": 17,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -62,7 +62,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 15,
+      "entries": 16,
       "candidates": 2,
       "core": 0,
       "periphery": 0,
@@ -76,7 +76,7 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 1,
+      "candidates": 0,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -88,8 +88,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 58,
-      "candidates": 14,
+      "entries": 59,
+      "candidates": 12,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -103,8 +103,8 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 48,
-      "periphery": 6,
+      "core": 51,
+      "periphery": 8,
       "new": 18
     },
     {
@@ -115,7 +115,7 @@
       "attempts": 1,
       "error": "",
       "entries": 34,
-      "candidates": 10,
+      "candidates": 11,
       "core": 6,
       "periphery": 0,
       "new": 0
@@ -129,9 +129,9 @@
       "error": "",
       "entries": 22,
       "candidates": 21,
-      "core": 3,
+      "core": 8,
       "periphery": 1,
-      "new": 4
+      "new": 9
     },
     {
       "name": "新战略移动机器人",
@@ -153,11 +153,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 28,
-      "candidates": 26,
-      "core": 11,
+      "entries": 27,
+      "candidates": 25,
+      "core": 10,
       "periphery": 5,
-      "new": 3
+      "new": 2
     },
     {
       "name": "The Robot Report",
@@ -170,7 +170,7 @@
       "candidates": 15,
       "core": 7,
       "periphery": 2,
-      "new": 7
+      "new": 5
     },
     {
       "name": "TechCrunch Robotics",
@@ -192,9 +192,9 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 6,
+      "candidates": 7,
       "core": 2,
-      "periphery": 0,
+      "periphery": 1,
       "new": 2
     },
     {
@@ -208,7 +208,7 @@
       "candidates": 15,
       "core": 11,
       "periphery": 1,
-      "new": 3
+      "new": 1
     },
     {
       "name": "IEEE Spectrum Robotics",
@@ -219,7 +219,7 @@
       "error": "",
       "entries": 30,
       "candidates": 30,
-      "core": 25,
+      "core": 24,
       "periphery": 4,
       "new": 2
     },
@@ -234,23 +234,23 @@
       "candidates": 69,
       "core": 20,
       "periphery": 8,
-      "new": 2
+      "new": 0
     }
   ],
   "weekly_report": {
     "start": "12-07",
     "end": "12-13",
-    "generated_at": "2026-12-08T09:28:24.319367+08:00",
+    "generated_at": "2026-12-09T01:48:23.134509+08:00",
     "mode": "local",
-    "item_count": 19,
+    "item_count": 30,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑；华睿重磅推出5000KG潜伏举升型AMR，以电动双顶升机构、多层安全避障、自研模块化电控等核心技术，为重型物料搬运提供更稳定、更安全、更智能的解决方案。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，蜀山经开区发布消息称，双方已完成正式签约，订单预计；今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
+          "https://robot.ofweek.com/2026-12/ART-8321202-8120-30715433.html",
           "https://www.ithome.com/1/037/926.htm",
-          "http://www.gongkong.com/news/202612/455483.html",
-          "https://www.robot-china.com/news/202612/08/97695.html"
+          "http://www.gongkong.com/news/202612/455483.html"
         ]
       },
       {
@@ -264,8 +264,10 @@
       },
       {
         "label": "资本更看重可定义场景和能力补齐",
-        "text": "融资和并购信号需要和用途一起看，广州天河发布消息称，近日，位于广棠科创城总部科技产业组团、天河智慧城核心区南部区域的小鹏科技园二期正式开工建设。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "text": "融资和并购信号需要和用途一起看，4升，这是AgXeed在2025年5月完成的一次自主犁耕测试；12月2日，法国机器人公司Enchanted Tools宣布进入司法清算程序。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
         "evidence_urls": [
+          "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715637.html",
+          "https://robot.ofweek.com/2026-12/ART-898890-12005-30715484.html",
           "https://robot.ofweek.com/2026-12/ART-898890-8120-30715146.html"
         ]
       }
@@ -310,6 +312,27 @@
             "source_name": "中国机器人网"
           },
           {
+            "date": "12-08",
+            "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+            "url": "https://www.ithome.com/1/038/935.htm",
+            "company": "优必选",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-08",
+            "title": "中国唯一360度关节、肢体、躯干全向回转全尺寸人形机器人发布！身高2.05米、自重100公斤……",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30715636.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-08",
+            "title": "材料赋能 智造未来 | 中化国际发布机器人材料综合解决方案",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30715530.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
             "date": "12-07",
             "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
             "url": "https://www.ithome.com/1/037/926.htm",
@@ -340,9 +363,43 @@
         ]
       },
       {
+        "category": "商业订单",
+        "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
+        "items": [
+          {
+            "date": "12-08",
+            "title": "安徽一工业机器人制造商，拿下超千万订单！",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321202-8120-30715433.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-08",
+            "title": "Hai Robotics doubles contracted HaiClimber robots to more than 20,000",
+            "url": "https://roboticsandautomationnews.com/2026/12/08/hai-robotics-doubles-contracted-haiclimber-robots-to-more-than-20000/108290/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          }
+        ]
+      },
+      {
         "category": "资本动态",
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
+          {
+            "date": "12-08",
+            "title": "可超过12万小时自主作业！农业机器人公司获2000万欧元融资",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715637.html",
+            "company": "行业",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-08",
+            "title": "又一家机器人公司倒下：融资5亿，只卖出50台",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715484.html",
+            "company": "行业",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-07",
             "title": "总投资10亿！小鹏又一项目开工，加码机器人",
@@ -363,6 +420,20 @@
         "category": "行业动态",
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
+          {
+            "date": "12-08",
+            "title": "芯明Eris模组：专为灵巧手掌心等狭小空间而生",
+            "url": "https://www.robot-china.com/news/202612/08/97699.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-08",
+            "title": "刚刚，「智元」首批精灵G2机器人在芯片封测龙头企业「华天科技」实现并线！",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715638.html",
+            "company": "智元机器人",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-07",
             "title": "宇树机器人走进奥迪工厂：机器人离“像工人一样干活”，还差几道坎？",
@@ -410,6 +481,20 @@
             "url": "https://www.robot-china.com/news/202612/08/97691.html",
             "company": "其他",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-08",
+            "title": "机器人整机卖不动，退回做关节模组：订单反而排到了明年",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30715462.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-08",
+            "title": "KiriSense develops predictive tactile intelligence for robots",
+            "url": "https://roboticsandautomationnews.com/2026/12/08/kirisense-develops-predictive-tactile-intelligence-for-robots/108275/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-07",
@@ -463,6 +548,105 @@
       "category": "泛具身产业链",
       "summary": "12月7日，地瓜机器人CEO王丛在DDC 2026开发者大会上公布最新业务进展及产品规划。据其透露，截至目前地瓜机器人芯片累计出货量突破1000万颗，覆盖下游机器人品类超过100种，生态开发者数量达25万人以上。 据CNMO科技了解，过去一年，地瓜机器人业务规模实现快速增长，与去年同期相比，公司芯片出货量增长180%，客户数量增长200%，营收和出货量均实现…",
       "url": "https://www.robot-china.com/news/202612/08/97691.html"
+    },
+    {
+      "date": "12-08",
+      "company": "优必选",
+      "title": "天翼电信终端公司联合优必选发布人形机器人营业员“小优”，计划向全国数万家电信营业厅拓展",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 8 日消息，据优必选官方消息，天翼电信终端公司近日联合优必选，在 2026 数智科技生态大会发布超仿生人形机器人营业员“小优”， 计划逐步向全国数万家电信营业厅网点拓展 。 IT之家了解到，“小优”基于优必选超仿生人形机器人 U1 Pro 打造，围绕电信营业厅迎宾引流、咨询分流、业务引导和品牌展示等需求，可在入口承担迎宾接待与智能导览，主…",
+      "url": "https://www.ithome.com/1/038/935.htm"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "芯明Eris模组：专为灵巧手掌心等狭小空间而生",
+      "source_name": "中国机器人网",
+      "category": "行业动态",
+      "summary": "前不久，芯明刚发布了首款双模式视觉 AI 模组 Mercury，一套硬件覆盖 0.3 米到 10 米全量程。不到一个月，这家公司又推出 Eris 模组——整机只有一枚硬币的大小，光学外露不到 25px²，专门装进灵巧手掌心等狭小空间。芯明的定位是物理 AI 的端侧空间感知与理解核心层，业务覆盖芯片、模组、算法与解决方案四段：自研空间智能芯片，把实时 3D 立…",
+      "url": "https://www.robot-china.com/news/202612/08/97699.html"
+    },
+    {
+      "date": "12-08",
+      "company": "智元机器人",
+      "title": "刚刚，「智元」首批精灵G2机器人在芯片封测龙头企业「华天科技」实现并线！",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "具身涌现获悉，12月8日，智元首批精灵G2机器人在华天科技南京工厂的芯片测试产线并线，承担料盘上料、空盘补给和已测料盘下料。往常这类消息的主角是机器人本体，这次露出的却是一整套嵌进原有系统的方案。 具 工业机器人",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715638.html"
+    },
+    {
+      "date": "12-08",
+      "company": "行业",
+      "title": "可超过12万小时自主作业！农业机器人公司获2000万欧元融资",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "在英国北约克郡的一片田里，一台没有驾驶室的机器连续工作24小时，犁完约21公顷土地，耕深稳定在23厘米，每公顷耗油18.4升，这是AgXeed在2025年5月完成的一次自主犁耕测试。 12月7日，这家",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715637.html"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "中国唯一360度关节、肢体、躯干全向回转全尺寸人形机器人发布！身高2.05米、自重100公斤……",
+      "source_name": "OFweek机器人",
+      "category": "产品量产",
+      "summary": "具身涌现获悉，12月7日，成都人形机器人创新中心发布面向工业和工程场景的全尺寸人形机器人鸿鹄贰号，它是全球最高的全尺寸双足人形机器人整机，拥有2.05米身高、74个自由度、0.005牛感应精度、每平方",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30715636.html"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "材料赋能 智造未来 | 中化国际发布机器人材料综合解决方案",
+      "source_name": "OFweek机器人",
+      "category": "产品量产",
+      "summary": "12月4日，化工新材料央企中化国际（600500.SH）携手深圳市优必选科技股份有限公司（以下简称“优必选科技”），在旗下南通生产基地举办“材料赋能 智造未来”机器人材料解决方案主题发布会。中化国际发",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30715530.html"
+    },
+    {
+      "date": "12-08",
+      "company": "行业",
+      "title": "又一家机器人公司倒下：融资5亿，只卖出50台",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "作者 | 铅笔道 松格 编辑 | 铅笔道 黄小贵 图片｜Enchanted Tools官网 又一家明星机器人公司倒下了。 12月2日，法国机器人公司Enchanted Tools宣布进入司法清算程序",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715484.html"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "机器人整机卖不动，退回做关节模组：订单反而排到了明年",
+      "source_name": "OFweek机器人",
+      "category": "泛具身产业链",
+      "summary": "摘要：应用场景不多，机器人整机卖不动，钛虎厂长兰怀东选择从本体“退”回关节模组，订单反而排到了明年年中。一台机器人至少30个模组、成本占一半，这个“退一步”的账本，比任何宏观判断都更直接地说明了洗牌期",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30715462.html"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "安徽一工业机器人制造商，拿下超千万订单！",
+      "source_name": "OFweek机器人",
+      "category": "商业订单",
+      "summary": "近日，安徽新境界智能科技有限公司（简称“新境界”）成功中标合肥江淮铸造有限责任公司G2604项目清理打磨专机，中标金额为人民币1497万元（含税）。 蜀山经开区发布消息称，双方已完成正式签约，订单预计",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8120-30715433.html"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "Hai Robotics doubles contracted HaiClimber robots to more than 20,000",
+      "source_name": "Robotics & Automation News",
+      "category": "商业订单",
+      "summary": "Hai Robotics has secured contracts for more than 20,000 HaiClimber warehouse robots worldwide, doubling its August 2026 milestone in just months.",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/hai-robotics-doubles-contracted-haiclimber-robots-to-more-than-20000/108290/"
+    },
+    {
+      "date": "12-08",
+      "company": "其他",
+      "title": "KiriSense develops predictive tactile intelligence for robots",
+      "source_name": "Robotics & Automation News",
+      "category": "泛具身产业链",
+      "summary": "KiriSense develops predictive tactile sensing technology using optical sensors and machine learning to help robots anticipate changes in grip and contact.",
+      "url": "https://roboticsandautomationnews.com/2026/12/08/kirisense-develops-predictive-tactile-intelligence-for-robots/108275/"
     },
     {
       "date": "12-07",
@@ -787,105 +971,6 @@
       "category": "技术突破",
       "summary": "10月底，破壳机器人（PokeBot）发布 RoboAPI ，一个面向真实物理世界、可公开访问、开箱即用的具身API，得到了来自开发者和行业的良好反馈。 近期，多家具身智能公司相继推出API服务，形成一波行业风潮。 据破壳官方披露， RoboAPI上线一个月，获得全球 超过330万次 动作调用。它展现的零样本泛化能力，正是源于破壳首款基础模型 Poke-Au…",
       "url": "https://www.qbitai.com/2026/12/514914.html"
-    },
-    {
-      "date": "12-04",
-      "company": "其他",
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "source_name": "量子位",
-      "category": "产品量产",
-      "summary": "让具身智能体（智能机器人）在开放环境中围绕外部任务与内在需求连续自主运行，需要兼顾持续感知、认知能力、响应速度与计算成本。 为此，腾讯Robotics X、福田实验室与混元团队联合发布 Hy-Embodied-Apexio-1.0 （简称Apexio，即Always-on Perceptual Embodied X-agent for Interactive…",
-      "url": "https://www.qbitai.com/2026/12/514888.html"
-    },
-    {
-      "date": "12-04",
-      "company": "其他",
-      "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。 经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入 AI、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。 其中部分基础款产品通常内置语音模块，可进行 AI 聊天，但对话…",
-      "url": "https://www.ithome.com/1/037/311.htm"
-    },
-    {
-      "date": "12-04",
-      "company": "行业",
-      "title": "又一家机器人公司倒下！融资近5亿元 只卖出50台小狐狸",
-      "source_name": "中国机器人网",
-      "category": "资本动态",
-      "summary": "又一家明星机器人创业公司倒下了！曾参与研发全球知名商用机器人Pepper的团队，再次创业后仍未能摆脱商业化困境。法国机器人公司Enchanted Tools近日宣布进入司法清算程序，正在紧急寻找买家。据媒体报道，Enchanted Tools进入司法清算程序。过去5年，公司累计融资约6000万欧元，折合人民币近5亿元，但最终只卖出了50台机器人，距离10万台…",
-      "url": "https://www.robot-china.com/news/202612/04/97674.html"
-    },
-    {
-      "date": "12-04",
-      "company": "其他",
-      "title": "Flexoo secures €2.4 million to advance tactile intelligence for robots",
-      "source_name": "Robotics & Automation News",
-      "category": "泛具身产业链",
-      "summary": "German sensing technology company Flexoo has secured approximately €2.4 million in non-dilutive financing after being selected for Stage 1 of Sprind’s Next Frontier Robotics Challe…",
-      "url": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/"
-    },
-    {
-      "date": "12-04",
-      "company": "其他",
-      "title": "Omron launches new generation of LD Series autonomous mobile robots",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "Omron Robotics has opened orders for its next-generation LD-150 and LD-300 autonomous mobile robots (AMRs), offering increased payload capacities, compact designs, fast wireless ch…",
-      "url": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/"
-    },
-    {
-      "date": "12-03",
-      "company": "银河通用",
-      "title": "机器人也会转笔：银河通用发布 RoboPSer 技术，宣称攻克世界级难题",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 3 日消息，银河通用机器人今日发布最新灵巧操作技术 RoboPSer， 让机器人不仅学会了转笔，还能在多种转笔动作之间切换 ，以高动态、连续流畅的方式完成操作。 在 RoboPSer 加持下，机器人已经实现了十项不同的转笔任务，涵盖多种经典转笔风格及其变体。在六项动态转笔任务中，笔轴角速度达到 266°/s - 558°/s，较此前相关研…",
-      "url": "https://www.ithome.com/1/036/116.htm"
-    },
-    {
-      "date": "12-03",
-      "company": "智元机器人",
-      "title": "智元估值600亿：囤最厚的粮，缓最急的钟",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "12月初，具身智能赛道年末最大的一笔私募融资落在了智元机器人账上。 据《财经》报道，智元近期完成新一轮数十亿元融资，最新投后估值跨过600亿元人民币门槛。这轮资方阵容横跨了国家级基金、头部券商与实业巨",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714809.html"
-    },
-    {
-      "date": "12-03",
-      "company": "特斯拉",
-      "title": "马斯克最新播客放话：对Optimus机器人来说，我们就是神",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "摘要：马斯克在神学播客里放话：“对Optimus来说，我们就是神。”在资本市场为量产欢呼的节点，这番话看似跑题，实则是老马最擅长的预期管理。神性叙事能拔高估值，但工厂的流水线只认安全认证和良率。 全文",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714771.html"
-    },
-    {
-      "date": "12-03",
-      "company": "宇树科技",
-      "title": "宇树王兴兴最新判断：机器人进家庭，算力才是卡脖子点",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "摘要：宇树科技王兴兴最新判断：家庭机器人将成为下一站，而制约其落地的关键卡点在于模型泛化、算力与数据。当行业还在卷工业场景，宇树把目光投向门槛极高但天花板更大的C端，背后是具身智能正从“硬件红利”向“",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8470-30714770.html"
-    },
-    {
-      "date": "12-03",
-      "company": "智元机器人",
-      "title": "智元估值破600亿：行业融资缩水67%，它凭什么逆势涨价？",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "摘要：行业融资总额缩水近七成，智元却在一个月内把估值从500亿推上600亿。资本不是在为“机器人概念”买单，而是在为那9700台出货量和近20亿营收做定向定价。出清期里，钱开始只认“确定性”。 全文约",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30714769.html"
-    },
-    {
-      "date": "12-03",
-      "company": "其他",
-      "title": "视频首曝光！仿生机器人新卷王发布首款角色「灵汐Lyra S1」",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "在大多数关于未来的叙事里，机器人总是显得有些疏离——忙着奔跑、搬运，或是用冰冷的屏幕传递数据。但如果把镜头放慢，让它静静停在一场雷雨将至的午后光影里，你会发现，真正让人感到轻松的科技，往往不需要太多宏大的修辞。一张能够自然回应、没有机械局促感的仿生面孔，本身就足够说明一切。近日，聚焦仿生面部交互的灵颜科技正式发布全新概念 TVC，旗下星辰系列首款产品灵汐Ly…",
-      "url": "https://www.robot-china.com/news/202612/03/97662.html"
     }
   ]
 }
