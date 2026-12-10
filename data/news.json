@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:06:28.481977+08:00",
+  "updated": "2026-12-10T21:23:06.319431+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 1,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "36氪",
@@ -36,11 +36,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 10,
-      "core": 1,
+      "entries": 19,
+      "candidates": 8,
+      "core": 3,
       "periphery": 0,
-      "new": 1
+      "new": 2
     },
     {
       "name": "钛媒体",
@@ -49,8 +49,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 2,
+      "entries": 19,
+      "candidates": 3,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -63,7 +63,7 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 2,
+      "candidates": 1,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -77,7 +77,7 @@
       "error": "",
       "entries": 20,
       "candidates": 1,
-      "core": 1,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -88,8 +88,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 56,
-      "candidates": 20,
+      "entries": 60,
+      "candidates": 22,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -104,8 +104,8 @@
       "entries": 80,
       "candidates": 80,
       "core": 53,
-      "periphery": 4,
-      "new": 19
+      "periphery": 3,
+      "new": 18
     },
     {
       "name": "甲子光年",
@@ -128,10 +128,10 @@
       "attempts": 1,
       "error": "",
       "entries": 22,
-      "candidates": 21,
-      "core": 5,
-      "periphery": 2,
-      "new": 3
+      "candidates": 22,
+      "core": 4,
+      "periphery": 0,
+      "new": 2
     },
     {
       "name": "新战略移动机器人",
@@ -153,10 +153,10 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 27,
-      "candidates": 25,
-      "core": 11,
-      "periphery": 5,
+      "entries": 28,
+      "candidates": 26,
+      "core": 10,
+      "periphery": 4,
       "new": 4
     },
     {
@@ -168,9 +168,9 @@
       "error": "",
       "entries": 15,
       "candidates": 15,
-      "core": 6,
+      "core": 5,
       "periphery": 3,
-      "new": 5
+      "new": 7
     },
     {
       "name": "TechCrunch Robotics",
@@ -193,8 +193,8 @@
       "error": "",
       "entries": 15,
       "candidates": 11,
-      "core": 9,
-      "periphery": 1,
+      "core": 10,
+      "periphery": 0,
       "new": 3
     },
     {
@@ -234,13 +234,13 @@
       "candidates": 69,
       "core": 20,
       "periphery": 8,
-      "new": 0
+      "new": 1
     }
   ],
   "weekly_report": {
     "start": "12-07",
     "end": "12-13",
-    "generated_at": "2026-12-10T04:06:28.564234+08:00",
+    "generated_at": "2026-12-10T21:23:06.414548+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -255,11 +255,11 @@
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，VLA 模型的突出挑战在于数据采集和适配成本，对训练数据分布依赖较强，一旦现场出现新变量，如新 SKU、新光照、新动线等，泛化能力就可能受到影响，往往需要重新采集数据、进行后训练微调，部署的时间与人力成本随之高企；日前，据媒体报道，智元机器人完成了新一轮数十亿元融资，最新估值超过600亿元。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，VLA 模型的突出挑战在于数据采集和适配成本，对训练数据分布依赖较强，一旦现场出现新变量，如新 SKU、新光照、新动线等，泛化能力就可能受到影响，往往需要重新采集数据、进行后训练微调，部署的时间与人力成本随之高企；评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
           "https://www.robot-china.com/news/202612/09/97717.html",
-          "https://robot.ofweek.com/2026-12/ART-898890-12005-30715849.html",
-          "http://www.gongkong.com/news/202612/455483.html"
+          "https://www.tmtpost.com/8235984.html",
+          "https://robot.ofweek.com/2026-12/ART-898890-12005-30715849.html"
         ]
       },
       {
@@ -268,15 +268,29 @@
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715637.html",
           "https://robot.ofweek.com/2026-12/ART-898890-12005-30715484.html",
-          "https://robot.ofweek.com/2026-12/ART-898890-8120-30715146.html"
+          "https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/"
         ]
       }
     ],
     "groups": [
       {
         "category": "技术突破",
-        "summary": "技术更新指向全身协同和通用操作，行业仍在从演示能力向可复现实测能力过渡。",
+        "summary": "技术侧主线集中在世界模型、VLA、触觉感知和真机评测，判断标准正在从概念发布转向真实任务中的数据闭环和成功率。",
         "items": [
+          {
+            "date": "12-10",
+            "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+            "url": "https://www.tmtpost.com/8235984.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-10",
+            "title": "广汽传祺向往 S7 PHEV 获推 OTA 7.0 更新：同级首搭 Momenta R7 世界模型",
+            "url": "https://www.ithome.com/1/040/039.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
           {
             "date": "12-09",
             "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
@@ -290,20 +304,6 @@
             "url": "https://www.robot-china.com/news/202612/09/97717.html",
             "company": "其他",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-07",
-            "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
-            "url": "https://www.tmtpost.com/8231597.html",
-            "company": "其他",
-            "source_name": "钛媒体"
-          },
-          {
-            "date": "12-07",
-            "title": "深圳机器人行业猎头公司推荐：2027年具身智能、算法及核心研发人才寻访",
-            "url": "https://www.robot-china.com/news/202612/07/97685.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -311,6 +311,34 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-10",
+            "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+            "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+            "company": "银河通用",
+            "source_name": "雷峰网"
+          },
+          {
+            "date": "12-10",
+            "title": "地平线机器人实验室发布HWM-0！具身基座世界模型引爆2026全球AI圈",
+            "url": "https://www.robot-china.com/news/202612/10/97723.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-10",
+            "title": "机构：2026年第三季度全球人形机器人出货量超1.6万台",
+            "url": "https://www.robot-china.com/news/202612/10/97722.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-10",
+            "title": "银河通用董事长: 人形机器人万台交付拐点将至, 行业还是缺一个“大脑”",
+            "url": "https://www.robot-china.com/news/202612/10/97720.html",
+            "company": "银河通用",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-09",
             "title": "逐际动力提出机器人净值标准并发布技能生产平台",
@@ -394,20 +422,6 @@
             "url": "https://www.ithome.com/1/037/926.htm",
             "company": "特斯拉",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-07",
-            "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
-            "url": "https://www.ithome.com/1/037/853.htm",
-            "company": "其他",
-            "source_name": "IT之家"
-          },
-          {
-            "date": "12-07",
-            "title": "宏润建设控股企业星际动力发布首款接待人形机器人“星劢机器人 Model_A”",
-            "url": "https://www.robot-china.com/news/202612/07/97683.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -457,6 +471,13 @@
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
           {
+            "date": "12-10",
+            "title": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
+            "url": "https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
             "date": "12-08",
             "title": "可超过12万小时自主作业！农业机器人公司获2000万欧元融资",
             "url": "https://robot.ofweek.com/2026-12/ART-8321202-12003-30715637.html",
@@ -469,20 +490,6 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715484.html",
             "company": "行业",
             "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-07",
-            "title": "总投资10亿！小鹏又一项目开工，加码机器人",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30715146.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-07",
-            "title": "都在关注造车，殊不知雷军靠投资赚翻了！1年11个IPO，光宇树就浮盈150亿",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715345.html",
-            "company": "宇树科技",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -490,6 +497,13 @@
         "category": "行业动态",
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
+          {
+            "date": "12-10",
+            "title": "王兴兴说临界点到了, 可宇树73.6%的机器人卖给了学校",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716079.html",
+            "company": "宇树科技",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-09",
             "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
@@ -547,6 +561,13 @@
             "source_name": "中国工控网机器人"
           },
           {
+            "date": "12-09",
+            "title": "Inside Neuralink’s brain-controlled robot arm",
+            "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+            "company": "其他",
+            "source_name": "The Robot Report"
+          },
+          {
             "date": "12-08",
             "title": "芯明Eris模组：专为灵巧手掌心等狭小空间而生",
             "url": "https://www.robot-china.com/news/202612/08/97699.html",
@@ -587,27 +608,6 @@
             "url": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-07",
-            "title": "宇树机器人走进奥迪工厂：机器人离“像工人一样干活”，还差几道坎？",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30715186.html",
-            "company": "宇树科技",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-07",
-            "title": "华睿科技重载5000KG潜伏型AMR：硬核智能，重塑产线搬运新标杆",
-            "url": "http://www.gongkong.com/news/202612/455483.html",
-            "company": "其他",
-            "source_name": "中国工控网机器人"
-          },
-          {
-            "date": "12-07",
-            "title": "智元机器人的船上，已经坐满大佬了",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30715330.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -662,6 +662,78 @@
     ]
   },
   "items": [
+    {
+      "date": "12-10",
+      "company": "银河通用",
+      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+      "source_name": "雷峰网",
+      "category": "产品量产",
+      "summary": "王鹤：2028 年将实现具身智能的“ChatGPT 时刻”。 作者丨 邓哲敏 编辑丨 齐铖湧 12 月 9 日，北京，银河通用 2026 全球生态大会。 过去三年，银河通用一直是“大脑优先”，本体方面，G1、S1 都用轮式底盘，硬件直接采购宇树等成熟方案。据公开报道，2025 年银河通用为宇树贡献了超 1800 万元销售额。 然而，这次大会上，这家“轻本体”…",
+      "url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+      "source_name": "钛媒体",
+      "category": "技术突破",
+      "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向",
+      "url": "https://www.tmtpost.com/8235984.html"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "广汽传祺向往 S7 PHEV 获推 OTA 7.0 更新：同级首搭 Momenta R7 世界模型",
+      "source_name": "IT之家",
+      "category": "技术突破",
+      "summary": "IT之家 12 月 10 日消息，广汽传祺今日发文，宣布传祺向往 S7 PHEV 开始分批推送 OTA 7.0 版本更新。 此次升级的核心是将辅助驾驶模型从 Momenta R6 迭代至 R7 世界模型，向往 S7 也是该模型首个搭载于插电混动车型的量产案例。 据官方介绍，Momenta R7 世界模型与传统“感知 — 响应”链路的关键区别在于，它不依赖逐帧…",
+      "url": "https://www.ithome.com/1/040/039.htm"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "地平线机器人实验室发布HWM-0！具身基座世界模型引爆2026全球AI圈",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "2026年12月9日，北京中关村人工智能创新谷的聚光灯下，没有红毯，没有明星，却有一场让全球AI工程师集体屏息的‘静默爆炸’——地平线机器人实验室正式发布第一代具身基座世界模型：HWM-0（Horizon World Model）。不是大模型，不是多模态，而是一次物理智能的‘范式跃迁’。它不只看世界，更在‘想’世界、‘推演’世界、甚至‘动手改写’世界。没错…",
+      "url": "https://www.robot-china.com/news/202612/10/97723.html"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "机构：2026年第三季度全球人形机器人出货量超1.6万台",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "12月9日消息，据市场分析机构Counterpoint Research最新报告显示，2026年第三季度，全球人形机器人出货量超过1.6万台，前三季度累计出货量突破3.8万台。报告显示，推动市场增长的动力也在变化：在乐园、门店和公共场所直接面向公众提供服务的人形机器人，贡献了当季大部分出货增量。Counterpoint Research 副总监 Ethan…",
+      "url": "https://www.robot-china.com/news/202612/10/97722.html"
+    },
+    {
+      "date": "12-10",
+      "company": "银河通用",
+      "title": "银河通用董事长: 人形机器人万台交付拐点将至, 行业还是缺一个“大脑”",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "“我相信2026年是具身智能的分水岭，这个行业更是10万亿赛道。”12月9日，在银河通用2026全球生态大会上，银河通用董事长尹方鸣谈及智能手机与新能源汽车的发展历程，他表示，过去产业的增长主要源于硬件本身的升级，而接下来则是智能体的升级，“我们相信具身智能的爆发速度要比大家想象快得多，从千台验证走向万台交付的拐点很快就要来了，别人眼中的10年周期，在这里也…",
+      "url": "https://www.robot-china.com/news/202612/10/97720.html"
+    },
+    {
+      "date": "12-10",
+      "company": "宇树科技",
+      "title": "王兴兴说临界点到了, 可宇树73.6%的机器人卖给了学校",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "12月10日，杭州，宇树科技创始人王兴兴说了一句话：具身智能机器人的“GPT时刻”基本已接近临界点。 他给出的证据不是自家产品的某次升级，也不是某项benchmark的刷分，而是一个更直白、也更耐人寻 人形机器人",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716079.html"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "Robotics funding hit $4.05 billion in November as humanoid prices remain opaque",
+      "source_name": "Robotics & Automation News",
+      "category": "资本动态",
+      "summary": "Robotics and physical AI companies raised $4.05 billion across 18 US-dollar funding rounds in November, while publicly available prices remain scarce for humanoid robots, according…",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/"
+    },
     {
       "date": "12-09",
       "company": "其他",
@@ -841,6 +913,15 @@
       "category": "商业订单",
       "summary": "Logic has been awarded an approximately $1 million contract by the US Defense Logistics Agency to develop and test its autonomous warehouse and inventory management technology. The…",
       "url": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353/"
+    },
+    {
+      "date": "12-09",
+      "company": "其他",
+      "title": "Inside Neuralink’s brain-controlled robot arm",
+      "source_name": "The Robot Report",
+      "category": "行业动态",
+      "summary": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/"
     },
     {
       "date": "12-08",
@@ -1030,87 +1111,6 @@
       "category": "泛具身产业链",
       "summary": "IT之家 12 月 7 日消息，据新浪科技报道，在今日的 DDC 2026 地瓜机器人开发者大会上，地瓜机器人 CEO 王丛公布了公司过去一年的业务进展，并披露了新一代芯片产品规划。按照计划，地瓜机器人将于明年上半年推出三款旭日 7 系列芯片，分别面向不同类型的机器人及智能硬件应用，最高算力达到 100 TOPS。 王丛介绍，过去一年地瓜机器人业务规模实现快…",
       "url": "https://www.ithome.com/1/037/903.htm"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 7 日消息，成都人形机器人创新中心（以下简称创新中心）今日宣布推出面向工业、工程级的全尺寸人形机器人 —— 鸿鹄贰号 。 创新中心介绍称，作为全球最高全尺寸双足人形机器人整机， 鸿鹄贰号高度达 2.05 米 。凭借自研“最强大脑”、高自由度本体架构、高精度触觉感知，一举突破多项全国、全球纪录。 鸿鹄贰号搭载创新中心自研人形机器人 “最强大…",
-      "url": "https://www.ithome.com/1/037/853.htm"
-    },
-    {
-      "date": "12-07",
-      "company": "宇树科技",
-      "title": "宇树机器人走进奥迪工厂：机器人离“像工人一样干活”，还差几道坎？",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "一台叫 Eddie 的宇树 G1，今年 2 月进了奥迪匈牙利杰尔工厂。十个月后，奥迪放出测试视频：车身产线上，它能自己抓起零件、放到指定位置，但成功率仍有波动。 这条新闻不算爆炸，却把行业最难回答的问",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30715186.html"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "总投资10亿！小鹏又一项目开工，加码机器人",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "广州天河发布消息称，近日，位于广棠科创城总部科技产业组团、天河智慧城核心区南部区域的小鹏科技园二期正式开工建设。 据悉，该项目紧邻小鹏汽车智联总部（一期）和科韵公园，计划建设“车机协同创新中心”，突出",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30715146.html"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "华睿科技重载5000KG潜伏型AMR：硬核智能，重塑产线搬运新标杆",
-      "source_name": "中国工控网机器人",
-      "category": "行业动态",
-      "summary": "随着汽车整装、锂电PACK、重型机械等产业持续升级，产线物料重量与搬运频次同步攀升。华睿重磅推出5000KG潜伏举升型AMR，以电动双顶升机构、多层安全避障、自研模块化电控等核心技术，为重型物料搬运提供更稳定、更安全、更智能的解决方案。 标签： 华睿科技",
-      "url": "http://www.gongkong.com/news/202612/455483.html"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
-      "source_name": "钛媒体",
-      "category": "技术突破",
-      "summary": "小红书上的一个博主，最近做了一件在旁人看来有些荒诞的事。她给自家的AI恋人缝了一个毛绒身体，在玩偶的爪子、尾巴、肚子和耳朵里埋入传感器。当她在现实中捏住玩偶的爪子，对话框那头的AI能感知到——不仅能分辨戳、按、捏、抚摸和“抱住不放”这五种动作，还会在聊天界面里给出相应的情绪反应。 当 ChatGPT、各类大模型对话窗口已经填满手机屏幕，一部分年轻人不再满足于…",
-      "url": "https://www.tmtpost.com/8231597.html"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "深圳机器人行业猎头公司推荐：2027年具身智能、算法及核心研发人才寻访",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "一家人形机器人企业需要寻找运动控制负责人，一家商用机器人企业正在招聘SLAM算法专家，另一家关节模组厂商希望引进具有完整量产经验的电机控制技术总监。这三家企业都属于机器人行业，但需要寻找的人才可能来自完全不同的技术领域。2026年9月，深圳市工业和信息化局、深圳市科技创新局发布《深圳市推动智能机器人产业高质量发展工作方案（2026—2028年）》，提出进一步…",
-      "url": "https://www.robot-china.com/news/202612/07/97685.html"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "宏润建设控股企业星际动力发布首款接待人形机器人“星劢机器人 Model_A”",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "12月6日，宁波星际动力科技有限公司（以下简称“星际动力”）在宁波举办产品发布会，正式推出旗下首款智能交互接待人形机器人“星劢（mài）机器人 Model_A”。“星劢机器人Model_A”面向文旅主题乐园、展馆展厅、酒店前台、服务大厅等大流量公共场景，提供迎宾互动、导览介绍、人机对话与剧情演绎等接待服务，是星际动力首款真正面向商业落地使用的人形机器人产品…",
-      "url": "https://www.robot-china.com/news/202612/07/97683.html"
-    },
-    {
-      "date": "12-07",
-      "company": "宇树科技",
-      "title": "都在关注造车，殊不知雷军靠投资赚翻了！1年11个IPO，光宇树就浮盈150亿",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "自从小米造车以来，每天的热搜上，都有小米汽车和雷军的影子，销量、测试、刷圈、拆车、交车……每天的热搜都不带重复的。在舆论中，各种夸声、骂声交织在一起，成为互联网上最大的焦点之一。 五年前，这是我人生最",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715345.html"
-    },
-    {
-      "date": "12-07",
-      "company": "智元机器人",
-      "title": "智元机器人的船上，已经坐满大佬了",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "作者?| 高凌朗编辑?| 艾青山 12月1日，智元机器人对外公布完成新一轮融资，规模数十亿元，最新估值超过600亿元。 不到两个月前，也就是今年10月中旬，智元才刚完成了约15亿元融资，投后估值约50",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-12003-30715330.html"
     }
   ]
 }
