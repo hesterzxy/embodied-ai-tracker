@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:23:06.319431+08:00",
+  "updated": "2026-12-11T17:00:02.699033+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,10 +11,10 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 1,
-      "core": 1,
+      "candidates": 3,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "36氪",
@@ -36,8 +36,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 19,
-      "candidates": 8,
+      "entries": 18,
+      "candidates": 11,
       "core": 3,
       "periphery": 0,
       "new": 2
@@ -49,8 +49,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 19,
-      "candidates": 3,
+      "entries": 17,
+      "candidates": 1,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -62,8 +62,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 1,
+      "entries": 18,
+      "candidates": 2,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -76,7 +76,7 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 1,
+      "candidates": 0,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -88,8 +88,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
-      "candidates": 22,
+      "entries": 59,
+      "candidates": 15,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -103,9 +103,9 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 53,
-      "periphery": 3,
-      "new": 18
+      "core": 49,
+      "periphery": 4,
+      "new": 12
     },
     {
       "name": "甲子光年",
@@ -115,7 +115,7 @@
       "attempts": 1,
       "error": "",
       "entries": 34,
-      "candidates": 11,
+      "candidates": 10,
       "core": 6,
       "periphery": 0,
       "new": 0
@@ -123,15 +123,14 @@
     {
       "name": "OFweek机器人",
       "type": "html",
-      "fetched": true,
-      "parsed": true,
-      "attempts": 1,
-      "error": "",
-      "entries": 22,
-      "candidates": 22,
-      "core": 4,
+      "fetched": false,
+      "attempts": 3,
+      "error": "HTTPError: HTTP Error 502: Bad Gateway",
+      "entries": 0,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
-      "new": 2
+      "new": 0
     },
     {
       "name": "新战略移动机器人",
@@ -153,24 +152,23 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 28,
-      "candidates": 26,
-      "core": 10,
-      "periphery": 4,
+      "entries": 24,
+      "candidates": 22,
+      "core": 7,
+      "periphery": 1,
       "new": 4
     },
     {
       "name": "The Robot Report",
       "type": "rss",
-      "fetched": true,
-      "parsed": true,
-      "attempts": 1,
-      "error": "",
-      "entries": 15,
-      "candidates": 15,
-      "core": 5,
-      "periphery": 3,
-      "new": 7
+      "fetched": false,
+      "attempts": 3,
+      "error": "HTTPError: HTTP Error 403: Forbidden",
+      "entries": 0,
+      "candidates": 0,
+      "core": 0,
+      "periphery": 0,
+      "new": 0
     },
     {
       "name": "TechCrunch Robotics",
@@ -192,10 +190,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 11,
-      "core": 10,
-      "periphery": 0,
-      "new": 3
+      "candidates": 12,
+      "core": 6,
+      "periphery": 3,
+      "new": 9
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,17 +238,17 @@
   "weekly_report": {
     "start": "12-07",
     "end": "12-13",
-    "generated_at": "2026-12-10T21:23:06.414548+08:00",
+    "generated_at": "2026-12-11T17:00:02.835917+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，蜀山经开区发布消息称，双方已完成正式签约，订单预计；今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，蜀山经开区发布消息称，双方已完成正式签约，订单预计；国家统计局数据显示，2025 年我国工业机器人产量达 77.。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-8321202-8120-30715433.html",
-          "https://www.ithome.com/1/037/926.htm",
-          "https://www.robot-china.com/news/202612/09/97716.html"
+          "https://www.robot-china.com/news/202612/09/97716.html",
+          "https://www.robot-china.com/news/202612/09/97717.html"
         ]
       },
       {
@@ -290,6 +288,13 @@
             "url": "https://www.ithome.com/1/040/039.htm",
             "company": "其他",
             "source_name": "IT之家"
+          },
+          {
+            "date": "12-10",
+            "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+            "url": "https://www.qbitai.com/2026/12/516244.html",
+            "company": "其他",
+            "source_name": "量子位"
           },
           {
             "date": "12-09",
@@ -338,6 +343,20 @@
             "url": "https://www.robot-china.com/news/202612/10/97720.html",
             "company": "银河通用",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-10",
+            "title": "Motional’s Las Vegas robotaxi launch puts driverless economics to the test",
+            "url": "https://roboticsandautomationnews.com/2026/12/10/motionals-las-vegas-robotaxi-launch-puts-driverless-economics-to-the-test/108466/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-10",
+            "title": "InDro Robotics and ENVO to unveil modular robotic utility vehicle at CES 2027",
+            "url": "https://roboticsandautomationnews.com/2026/12/10/indro-robotics-and-envo-to-unveil-modular-robotic-utility-vehicle-at-ces-2027/108437/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-09",
@@ -408,20 +427,6 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30715530.html",
             "company": "其他",
             "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-08",
-            "title": "THG Fulfil ships 7.3 million units during peak week with fleet of 738 warehouse robots",
-            "url": "https://roboticsandautomationnews.com/2026/12/08/thg-fulfil-ships-7-3-million-units-during-peak-week-with-fleet-of-738-warehouse-robots/108308/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-07",
-            "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
-            "url": "https://www.ithome.com/1/037/926.htm",
-            "company": "特斯拉",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -498,11 +503,25 @@
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
           {
+            "date": "12-11",
+            "title": "SK 会长崔泰源：AI 智能体、人形机器人将重塑存储芯片的使用方式",
+            "url": "https://www.ithome.com/1/040/497.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
             "date": "12-10",
             "title": "王兴兴说临界点到了, 可宇树73.6%的机器人卖给了学校",
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30716079.html",
             "company": "宇树科技",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-10",
+            "title": "Noble Machines opens pre-orders for Moby industrial humanoid robot",
+            "url": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-09",
@@ -587,27 +606,6 @@
             "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-08",
-            "title": "COSYS explores humanoid robots for internal parcel distribution",
-            "url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-08",
-            "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI",
-            "url": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-08",
-            "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027",
-            "url": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -615,6 +613,13 @@
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
+          {
+            "date": "12-10",
+            "title": "Why robot companies are auditing their legal identifiers before cross-border deals",
+            "url": "https://roboticsandautomationnews.com/2026/12/10/why-robot-companies-are-auditing-their-legal-identifiers-before-cross-border-deals/108400/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
           {
             "date": "12-09",
             "title": "AMD收购机器人仿真公司，全面对标英伟达！",
@@ -649,19 +654,21 @@
             "url": "https://roboticsandautomationnews.com/2026/12/08/kirisense-develops-predictive-tactile-intelligence-for-robots/108275/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-07",
-            "title": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片",
-            "url": "https://www.ithome.com/1/037/903.htm",
-            "company": "其他",
-            "source_name": "IT之家"
           }
         ]
       }
     ]
   },
   "items": [
+    {
+      "date": "12-11",
+      "company": "其他",
+      "title": "SK 会长崔泰源：AI 智能体、人形机器人将重塑存储芯片的使用方式",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 11 日消息，据路透社报道，在今天（11 日）与韩国央行行长申铉松讨论时，SK 集团会长崔泰源提出观点称，AI 智能体和人形机器人的兴起将 从根本上改变存储芯片的使用方式 ，市场对存储芯片的需求也势必保持强劲。 而在 11 月 15 日，崔泰源曾表态，希望打破现有框架， 将 SK 集团所有子公司蜕变为 AI 企业 。他认为 SK 集团应将…",
+      "url": "https://www.ithome.com/1/040/497.htm"
+    },
     {
       "date": "12-10",
       "company": "银河通用",
@@ -733,6 +740,51 @@
       "category": "资本动态",
       "summary": "Robotics and physical AI companies raised $4.05 billion across 18 US-dollar funding rounds in November, while publicly available prices remain scarce for humanoid robots, according…",
       "url": "https://roboticsandautomationnews.com/2026/12/10/robotics-funding-hit-4-05-billion-in-november-as-humanoid-prices-remain-opaque/108386/"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "source_name": "量子位",
+      "category": "技术突破",
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "url": "https://www.qbitai.com/2026/12/516244.html"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "Motional’s Las Vegas robotaxi launch puts driverless economics to the test",
+      "source_name": "Robotics & Automation News",
+      "category": "产品量产",
+      "summary": "Motional’s launch of a fully driverless commercial robotaxi service in Las Vegas represents an important test of the economic viability of autonomous transportation rather than the…",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/motionals-las-vegas-robotaxi-launch-puts-driverless-economics-to-the-test/108466/"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "Noble Machines opens pre-orders for Moby industrial humanoid robot",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Noble Machines has unveiled the next generation of its Moby general-purpose industrial robot, opening early-access pre-orders ahead of planned customer shipments in the second quar…",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/noble-machines-opens-pre-orders-for-moby-industrial-humanoid-robot/108438/"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "InDro Robotics and ENVO to unveil modular robotic utility vehicle at CES 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "产品量产",
+      "summary": "Canadian technology companies InDro Robotics and ENVO Drive Systems are developing a modular autonomous ground vehicle for applications ranging from emergency response and agricult…",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/indro-robotics-and-envo-to-unveil-modular-robotic-utility-vehicle-at-ces-2027/108437/"
+    },
+    {
+      "date": "12-10",
+      "company": "其他",
+      "title": "Why robot companies are auditing their legal identifiers before cross-border deals",
+      "source_name": "Robotics & Automation News",
+      "category": "泛具身产业链",
+      "summary": "Two days before a pilot contract was due to be signed, a procurement team on the other side of the world asked for a 20-character code. Nobody in the room knew who was supposed to…",
+      "url": "https://roboticsandautomationnews.com/2026/12/10/why-robot-companies-are-auditing-their-legal-identifiers-before-cross-border-deals/108400/"
     },
     {
       "date": "12-09",
@@ -1057,60 +1109,6 @@
       "category": "行业动态",
       "summary": "UK buyers of two humanoid robot models face substantially higher advertised prices than their US counterparts, according to a comparison by Jaemi Robot Guide. The guide compared re…",
       "url": "https://roboticsandautomationnews.com/2026/12/08/humanoid-robot-prices-up-to-78-percent-higher-in-uk-than-us-survey-finds/108328/"
-    },
-    {
-      "date": "12-08",
-      "company": "其他",
-      "title": "COSYS explores humanoid robots for internal parcel distribution",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Intralogistics software provider COSYS says digital parcel management could help businesses prepare for the use of humanoid robots in internal mail distribution. The company identi…",
-      "url": "https://roboticsandautomationnews.com/2026/12/08/cosys-explores-humanoid-robots-for-internal-parcel-distribution/108325/"
-    },
-    {
-      "date": "12-08",
-      "company": "其他",
-      "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Oxford-based autonomous vehicle technology developer Oxa has launched NexSys, a physical AI platform for industrial mobile autonomy, with its first autonomous terminal tractor mode…",
-      "url": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320/"
-    },
-    {
-      "date": "12-08",
-      "company": "其他",
-      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "By Will Healy III, director of product and industry marketing, Teradyne Robotics Manufacturers enter 2027 with demanding production goals but also more advanced technology choices…",
-      "url": "https://roboticsandautomationnews.com/2026/12/08/beyond-the-humanoid-hype-five-ways-physical-ai-will-reshape-the-factory-floor-in-2027/108312/"
-    },
-    {
-      "date": "12-08",
-      "company": "其他",
-      "title": "THG Fulfil ships 7.3 million units during peak week with fleet of 738 warehouse robots",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "THG Fulfil shipped more than 7.3 million units across its UK and US warehouse network between November 25 and December 2, supported by a fleet of 738 AutoStore robots. The ecommerc…",
-      "url": "https://roboticsandautomationnews.com/2026/12/08/thg-fulfil-ships-7-3-million-units-during-peak-week-with-fleet-of-738-warehouse-robots/108308/"
-    },
-    {
-      "date": "12-07",
-      "company": "特斯拉",
-      "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 7 日消息，据央视新闻报道，今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑。今年 7 月，特斯拉全球整车累计交付量突破 1000 万辆，其中近一半车辆来自上海超级工厂。 IT之家注意到，从 2019 年 1 月开工建设至今，特斯拉上海超级工厂已成为特斯拉全球生产和出口体系中的重要基地。在本土供应链…",
-      "url": "https://www.ithome.com/1/037/926.htm"
-    },
-    {
-      "date": "12-07",
-      "company": "其他",
-      "title": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片",
-      "source_name": "IT之家",
-      "category": "泛具身产业链",
-      "summary": "IT之家 12 月 7 日消息，据新浪科技报道，在今日的 DDC 2026 地瓜机器人开发者大会上，地瓜机器人 CEO 王丛公布了公司过去一年的业务进展，并披露了新一代芯片产品规划。按照计划，地瓜机器人将于明年上半年推出三款旭日 7 系列芯片，分别面向不同类型的机器人及智能硬件应用，最高算力达到 100 TOPS。 王丛介绍，过去一年地瓜机器人业务规模实现快…",
-      "url": "https://www.ithome.com/1/037/903.htm"
     }
   ]
 }
