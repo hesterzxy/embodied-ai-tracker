@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:43:34.918876+08:00",
+  "updated": "2026-12-13T20:02:31.908789+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -36,11 +36,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 15,
+      "entries": 13,
       "candidates": 9,
-      "core": 1,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "钛媒体",
@@ -49,11 +49,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
-      "candidates": 3,
-      "core": 2,
+      "entries": 16,
+      "candidates": 1,
+      "core": 0,
       "periphery": 0,
-      "new": 2
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -89,10 +89,10 @@
       "attempts": 1,
       "error": "",
       "entries": 60,
-      "candidates": 19,
-      "core": 1,
+      "candidates": 14,
+      "core": 3,
       "periphery": 0,
-      "new": 1
+      "new": 3
     },
     {
       "name": "中国机器人网",
@@ -131,7 +131,7 @@
       "candidates": 22,
       "core": 4,
       "periphery": 1,
-      "new": 0
+      "new": 1
     },
     {
       "name": "新战略移动机器人",
@@ -157,7 +157,7 @@
       "candidates": 22,
       "core": 7,
       "periphery": 1,
-      "new": 4
+      "new": 5
     },
     {
       "name": "The Robot Report",
@@ -195,7 +195,7 @@
       "candidates": 13,
       "core": 7,
       "periphery": 1,
-      "new": 5
+      "new": 4
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,26 +240,26 @@
   "weekly_report": {
     "start": "12-07",
     "end": "12-13",
-    "generated_at": "2026-12-13T05:43:35.013203+08:00",
+    "generated_at": "2026-12-13T20:02:32.026514+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，国家统计局数据显示，2025 年我国工业机器人产量达 77.；VLA 模型的突出挑战在于数据采集和适配成本，对训练数据分布依赖较强，一旦现场出现新变量，如新 SKU、新光照、新动线等，泛化能力就可能受到影响，往往需要重新采集数据、进行后训练微调，部署的时间与人力成本随之高企。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破；国家统计局数据显示，2025 年我国工业机器人产量达 77.。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
+          "https://www.ithome.com/1/041/190.htm",
           "https://www.robot-china.com/news/202612/09/97716.html",
-          "https://www.robot-china.com/news/202612/09/97717.html",
-          "https://www.robot-china.com/news/202612/10/97722.html"
+          "https://www.robot-china.com/news/202612/09/97717.html"
         ]
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，VLA 模型的突出挑战在于数据采集和适配成本，对训练数据分布依赖较强，一旦现场出现新变量，如新 SKU、新光照、新动线等，泛化能力就可能受到影响，往往需要重新采集数据、进行后训练微调，部署的时间与人力成本随之高企；评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破；VLA 模型的突出挑战在于数据采集和适配成本，对训练数据分布依赖较强，一旦现场出现新变量，如新 SKU、新光照、新动线等，泛化能力就可能受到影响，往往需要重新采集数据、进行后训练微调，部署的时间与人力成本随之高企。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
+          "https://www.ithome.com/1/041/190.htm",
           "https://www.robot-china.com/news/202612/09/97717.html",
-          "https://www.tmtpost.com/8235984.html",
-          "https://robot.ofweek.com/2026-12/ART-898890-12005-30715849.html"
+          "https://www.tmtpost.com/8235984.html"
         ]
       },
       {
@@ -277,6 +277,13 @@
         "category": "技术突破",
         "summary": "技术侧主线集中在世界模型、VLA、触觉感知和真机评测，判断标准正在从概念发布转向真实任务中的数据闭环和成功率。",
         "items": [
+          {
+            "date": "12-13",
+            "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+            "url": "https://www.ithome.com/1/041/190.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
           {
             "date": "12-12",
             "title": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
@@ -512,6 +519,20 @@
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
           {
+            "date": "12-13",
+            "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+            "url": "https://www.ithome.com/1/041/194.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-13",
+            "title": "SpaceX合并告吹, 特斯拉Optimus机器人的供应链难题并未翻篇",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321206-8420-30716305.html",
+            "company": "特斯拉",
+            "source_name": "OFweek机器人"
+          },
+          {
             "date": "12-12",
             "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
             "url": "https://www.tmtpost.com/8238044.html",
@@ -601,27 +622,6 @@
             "url": "https://www.tmtpost.com/8232719.html",
             "company": "其他",
             "source_name": "钛媒体"
-          },
-          {
-            "date": "12-09",
-            "title": "智元机器人的增长飞轮，何时变成商业闭环？",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715849.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-09",
-            "title": "全球人形机器人TOP5出炉：智元第一、宇树紧追",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30715795.html",
-            "company": "智元机器人",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-09",
-            "title": "优必选+中国电信：机器人营业员只是第一步，十万台目标才是野心",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321203-8420-30715756.html",
-            "company": "优必选",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -662,6 +662,33 @@
     ]
   },
   "items": [
+    {
+      "date": "12-13",
+      "company": "其他",
+      "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 13 日消息，LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解决方案，旨在“重新定义未来移动出行体验”。 IT之家从官方新闻稿获悉，这款机器人显示屏能够呈现自然、接近人类的外观以及逼…",
+      "url": "https://www.ithome.com/1/041/194.htm"
+    },
+    {
+      "date": "12-13",
+      "company": "其他",
+      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+      "source_name": "IT之家",
+      "category": "技术突破",
+      "summary": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。 IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨…",
+      "url": "https://www.ithome.com/1/041/190.htm"
+    },
+    {
+      "date": "12-13",
+      "company": "特斯拉",
+      "title": "SpaceX合并告吹, 特斯拉Optimus机器人的供应链难题并未翻篇",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "摘要：SpaceX与特斯拉合并谈崩，直接原因是估值分歧。短期看，Optimus的T链中国供应商解除了被军工业务连带剥离的警报。但长期看，只要两者受同一实控人控制，地缘政治审视与制造效率需求的结构性矛盾 其它 | <div",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321206-8420-30716305.html"
+    },
     {
       "date": "12-12",
       "company": "其他",
@@ -1084,33 +1111,6 @@
       "category": "商业订单",
       "summary": "2027慕尼黑上海机器人及自动化技术展览会（automatica Shanghai 2027）招展持续火热！首批重磅展商阵容新鲜出炉。当下具身智能加速从实验室走向实体产线，柔性制造成为新能源、电子等行业升级刚需。国家统计局数据显示，2025 年我国工业机器人产量达 77.3 万套，同比增长 28.0%。协作机器人赛道保持高增长，国产核心零部件持续突破，成为制…",
       "url": "https://www.robot-china.com/news/202612/09/97716.html"
-    },
-    {
-      "date": "12-09",
-      "company": "智元机器人",
-      "title": "智元机器人的增长飞轮，何时变成商业闭环？",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "智元机器人再次加快了融资步伐。 日前，据媒体报道，智元机器人完成了新一轮数十亿元融资，最新估值超过600亿元。一个多月前，智元刚被报道完成约15亿元融资，当时估值约500亿元。 连续融资发生在智元推进",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30715849.html"
-    },
-    {
-      "date": "12-09",
-      "company": "智元机器人",
-      "title": "全球人形机器人TOP5出炉：智元第一、宇树紧追",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "快科技12月9日消息，Counterpoint Research公布2026年第3季度全球人形机器人出货数据：单季出货超过1.6万台，前三季度累计突破3.8万台，服务和导览场景贡献了当季大部分出货增量",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30715795.html"
-    },
-    {
-      "date": "12-09",
-      "company": "优必选",
-      "title": "优必选+中国电信：机器人营业员只是第一步，十万台目标才是野心",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "12月4日，广州琶洲，2026数智科技生态大会现场。 一个名叫“小优”的超仿生人形机器人成了全场最火的“打卡点”。三天展期，她接待了约600人次观众，完成业务咨询、手机咨询、故障报修登记等有效互动约2",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321203-8420-30715756.html"
     }
   ]
 }
