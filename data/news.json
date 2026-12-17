@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:51:22.490740+08:00",
+  "updated": "2026-12-17T12:56:27.142136+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -37,26 +37,13 @@
       "attempts": 1,
       "error": "",
       "entries": 19,
-      "candidates": 13,
+      "candidates": 12,
       "core": 5,
       "periphery": 0,
       "new": 1
     },
     {
       "name": "钛媒体",
-      "type": "rss",
-      "fetched": true,
-      "parsed": true,
-      "attempts": 2,
-      "error": "",
-      "entries": 17,
-      "candidates": 0,
-      "core": 0,
-      "periphery": 0,
-      "new": 0
-    },
-    {
-      "name": "爱范儿",
       "type": "rss",
       "fetched": true,
       "parsed": true,
@@ -69,6 +56,19 @@
       "new": 0
     },
     {
+      "name": "爱范儿",
+      "type": "rss",
+      "fetched": true,
+      "parsed": true,
+      "attempts": 1,
+      "error": "",
+      "entries": 17,
+      "candidates": 1,
+      "core": 1,
+      "periphery": 0,
+      "new": 1
+    },
+    {
       "name": "InfoQ",
       "type": "rss",
       "fetched": true,
@@ -76,8 +76,8 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 1,
-      "core": 1,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 59,
-      "candidates": 18,
-      "core": 1,
+      "entries": 60,
+      "candidates": 23,
+      "core": 5,
       "periphery": 0,
-      "new": 0
+      "new": 5
     },
     {
       "name": "中国机器人网",
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 3,
-      "new": 15
+      "new": 16
     },
     {
       "name": "甲子光年",
@@ -128,8 +128,8 @@
       "attempts": 1,
       "error": "",
       "entries": 21,
-      "candidates": 20,
-      "core": 7,
+      "candidates": 21,
+      "core": 6,
       "periphery": 0,
       "new": 4
     },
@@ -168,9 +168,9 @@
       "error": "",
       "entries": 15,
       "candidates": 15,
-      "core": 5,
-      "periphery": 2,
-      "new": 4
+      "core": 6,
+      "periphery": 1,
+      "new": 5
     },
     {
       "name": "TechCrunch Robotics",
@@ -195,7 +195,7 @@
       "candidates": 13,
       "core": 5,
       "periphery": 4,
-      "new": 9
+      "new": 3
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,7 +240,7 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-17T07:51:22.617624+08:00",
+    "generated_at": "2026-12-17T12:56:27.208048+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -264,11 +264,11 @@
       },
       {
         "label": "资本更看重可定义场景和能力补齐",
-        "text": "融资和并购信号需要和用途一起看，从1万小时到100万小时的“数据军备竞赛”，正捧出新的独角兽；海康机器人原本打算从60亿元募资款里，拿出约27亿元建两座基地。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "text": "融资和并购信号需要和用途一起看，近日，据多家媒体报道称，德国AI厂商Black Forest Labs已成功收购瑞士机器人创企Mimic，金额多达9位数；从1万小时到100万小时的“数据军备竞赛”，正捧出新的独角兽。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
         "evidence_urls": [
+          "https://robot.ofweek.com/2026-12/ART-898890-8120-30717135.html",
           "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
-          "https://robot.ofweek.com/2026-12/ART-8321202-12003-30716771.html",
-          "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/"
+          "https://www.ithome.com/1/043/295.htm"
         ]
       }
     ],
@@ -325,20 +325,6 @@
             "url": "https://www.robot-china.com/news/202612/15/97767.html",
             "company": "其他",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-14",
-            "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-            "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
-            "company": "其他",
-            "source_name": "InfoQ"
-          },
-          {
-            "date": "12-14",
-            "title": "2026 高通具身智能与机器人开发者大赛圆满收官",
-            "url": "https://www.robot-china.com/news/202612/14/97751.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -346,6 +332,20 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-17",
+            "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+            "url": "https://www.ithome.com/1/043/322.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-17",
+            "title": "物理AI迎资产重估！优必选CFO张钜：人形机器人定价锚转向交付与现金流，价值正回流本体",
+            "url": "https://www.robot-china.com/news/202612/17/97796.html",
+            "company": "优必选",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-16",
             "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
@@ -423,9 +423,9 @@
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
           {
-            "date": "12-14",
-            "title": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国",
-            "url": "https://www.ithome.com/1/041/295.htm",
+            "date": "12-17",
+            "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
+            "url": "https://www.ithome.com/1/043/219.htm",
             "company": "特斯拉",
             "source_name": "IT之家"
           }
@@ -435,6 +435,20 @@
         "category": "资本动态",
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
+          {
+            "date": "12-17",
+            "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+            "url": "https://www.ithome.com/1/043/295.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-17",
+            "title": "金额9位数！又一机器人巨额收购案落地",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717135.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-16",
             "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
@@ -469,6 +483,20 @@
         "category": "行业动态",
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
+          {
+            "date": "12-17",
+            "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+            "url": "https://www.ithome.com/1/043/240.htm",
+            "company": "宇树科技",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-17",
+            "title": "印度公布军用人形机器人",
+            "url": "https://www.ithome.com/1/043/220.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
           {
             "date": "12-16",
             "title": "马斯克：未来拥有车辆将变成“可选项”，特斯拉 Robotaxi 出行更省钱",
@@ -587,27 +615,6 @@
             "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
             "company": "其他",
             "source_name": "IEEE Spectrum Robotics"
-          },
-          {
-            "date": "12-15",
-            "title": "杰克艾妮人形机器人案例入选哈佛商学院，引发全球产业界深度思辨",
-            "url": "https://www.robot-china.com/news/202612/15/97782.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-14",
-            "title": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架",
-            "url": "https://www.robot-china.com/news/202612/14/97752.html",
-            "company": "优必选",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-14",
-            "title": "人形机器人成本已降至10万以内!众擎创始人：未来将进入千家万户",
-            "url": "https://www.robot-china.com/news/202612/14/97746.html",
-            "company": "众擎机器人",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -615,6 +622,13 @@
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
+          {
+            "date": "12-17",
+            "title": "意优科技携手英飞凌探索新一代机器人关节",
+            "url": "https://www.robot-china.com/news/202612/17/97806.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-16",
             "title": "Lyte brings real facilities into robot simulation and names new COO",
@@ -642,26 +656,84 @@
             "url": "https://www.gongkong.com/news/202612/455777.html",
             "company": "其他",
             "source_name": "中国工控网机器人"
-          },
-          {
-            "date": "12-14",
-            "title": "从全干式EMB到机器人关节：伯特利智能底盘与新业务布局",
-            "url": "https://www.robot-china.com/news/202612/14/97750.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-14",
-            "title": "机器人“闻”出味道新一代国产传感器加速赋能多元场景",
-            "url": "https://www.robot-china.com/news/202612/14/97749.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       }
     ]
   },
   "items": [
+    {
+      "date": "12-17",
+      "company": "其他",
+      "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 17 日消息，据央视新闻今日报道，市场监管总局批准发布《机器人产品标识码》国家标准， 于 2027 年 2 月 1 日起实施 。 随着产业快速发展，工业、服务、特种机器人广泛应用于生产生活各类场景。由于产品类型多样、技术形态差异大、应用领域相互交叉，质量追溯与安全监管面临突出挑战。 针对上述行业痛点，该标准明确了机器人产品标识码的编制原则…",
+      "url": "https://www.ithome.com/1/043/322.htm"
+    },
+    {
+      "date": "12-17",
+      "company": "其他",
+      "title": "具身智能公司理格万物获 DeepSeek 等投资，创始人俞涛是 95 后",
+      "source_name": "IT之家",
+      "category": "资本动态",
+      "summary": "IT之家 12 月 17 日消息，据投资界今日报道，理格万物（北京）科技有限公司发生工商变更， 新增 Monolith 砺思资本、DeepSeek、红杉中国、逐际动力 。 同时，理格万物（北京）科技有限公司注册资本由 100 万人民币增至约 109 万人民币。 理格万物（北京）科技有限公司成立于 2026 年 9 月，法定代表人为俞涛，经营范围包括企业管理咨…",
+      "url": "https://www.ithome.com/1/043/295.htm"
+    },
+    {
+      "date": "12-17",
+      "company": "宇树科技",
+      "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 17 日消息，根据 Awesome Skydive Robotics 开源项目收录信息，在 OpenAI 于 12 月 14 日推出全新电脑交互功能 Skydive 之后， 将其用于机器人领域的项目涌现，目前已收录了 174 个项目。 IT之家发稿前，该项目已经收录 174 个项目，涵盖机械臂、人形机器人、灵巧手等多种形态，宇树科技、银河…",
+      "url": "https://www.ithome.com/1/043/240.htm"
+    },
+    {
+      "date": "12-17",
+      "company": "其他",
+      "title": "印度公布军用人形机器人",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋长 Dhiraj Seth（迪拉杰 · 塞思）将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、无人机及其他各类防务装备。 从视频可以看…",
+      "url": "https://www.ithome.com/1/043/220.htm"
+    },
+    {
+      "date": "12-17",
+      "company": "特斯拉",
+      "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
+      "source_name": "IT之家",
+      "category": "商业订单",
+      "summary": "IT之家 12 月 17 日消息，特斯拉已向加州申请无人驾驶车辆公共道路测试许可，这是该州推出商业化自动驾驶出租车（Robotaxi）服务漫长监管流程中的第二步。 该申请已提交给加州机动车管理局（DMV），该机构负责监管该州自动驾驶车辆的测试与部署。 DMV 向 TechCrunch 证实特斯拉已提交申请，并表示这是目前唯一正在审核的无人驾驶测试许可。 DM…",
+      "url": "https://www.ithome.com/1/043/219.htm"
+    },
+    {
+      "date": "12-17",
+      "company": "优必选",
+      "title": "物理AI迎资产重估！优必选CFO张钜：人形机器人定价锚转向交付与现金流，价值正回流本体",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "当通用大模型将“思考”的能力商品化，物理世界中精细的“执行”反而成为最稀缺的壁垒。随着模型、成本与资本三条曲线同步逼近商业化阈值，人形机器人正从主题概念蜕变为企业资产负债表上“可配置的劳动力资产”，行业估值逻辑已不可逆转地转向真机交付与经营现金流。12月15日，在深圳举行的格隆汇“全球投资嘉年华·2027”上，优必选首席财务官兼董事会秘书张钜发表了题为《人形…",
+      "url": "https://www.robot-china.com/news/202612/17/97796.html"
+    },
+    {
+      "date": "12-17",
+      "company": "其他",
+      "title": "意优科技携手英飞凌探索新一代机器人关节",
+      "source_name": "中国机器人网",
+      "category": "泛具身产业链",
+      "summary": "12月11日，意优科技与英飞凌科技在上海签署合作备忘录：双方将围绕机器人关节模组，合作优化现有技术方案，加强芯片与关节的系统级协同，攻坚关节功率密度提升与小型化集成；探索定义下一代关节产品，为人形机器人迭代升级筑牢根基。意优科技长期聚焦机器人一体化关节的研发与规模化制造，依托大量项目落地经验，深度把握人形机器人市场的真实需求。一颗关节要做到高功率密度与高动态…",
+      "url": "https://www.robot-china.com/news/202612/17/97806.html"
+    },
+    {
+      "date": "12-17",
+      "company": "其他",
+      "title": "金额9位数！又一机器人巨额收购案落地",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "近日，据多家媒体报道称，德国AI厂商Black Forest Labs已成功收购瑞士机器人创企Mimic，金额多达9位数。 公开资料显示，Mimic成立于2024年，核心团队成员来自谷歌DeepMin",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717135.html"
+    },
     {
       "date": "12-16",
       "company": "特斯拉",
@@ -1039,78 +1111,6 @@
       "category": "行业动态",
       "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stag…",
       "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots"
-    },
-    {
-      "date": "12-15",
-      "company": "其他",
-      "title": "杰克艾妮人形机器人案例入选哈佛商学院，引发全球产业界深度思辨",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "飞机引擎轰鸣中，深圳机场货运站内智能机器人“军团”有序转运、高效协同，贯通“空侧理货区——陆侧暂存区——提货区”的无人物流，绘就一幅“全天候高效智慧货运作业图景”，为这座大湾区枢纽注入了数智化新动能！中力以一批2吨智能搬运机器人为载体，依托数字化能力，跑通空港货物从空侧到陆侧、从暂存到出运的无人化闭环。这不仅是中力机器人在民航货运赛道落地商用的实景答卷，也为…",
-      "url": "https://www.robot-china.com/news/202612/15/97782.html"
-    },
-    {
-      "date": "12-14",
-      "company": "其他",
-      "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-      "source_name": "InfoQ",
-      "category": "技术突破",
-      "summary": "“具身智能行业不存在单纯卖模型的生意，只做世界模型的公司也没有前途。”",
-      "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article"
-    },
-    {
-      "date": "12-14",
-      "company": "特斯拉",
-      "title": "特斯拉 FSD 落地南美四国，全球覆盖增至 23 国",
-      "source_name": "IT之家",
-      "category": "商业订单",
-      "summary": "IT之家 12 月 14 日消息，特斯拉已确认，将把 FSD 扩展至另外四个国家，阿根廷、智利、哥伦比亚和乌拉圭现已加入 FSD 可用市场的官方名单。这也是特斯拉在墨西哥推出 FSD 近两年后，首次在南美洲的四个国家开放该功能。 当地时间 12 月 10 日，特斯拉拉美地区官方账号宣布，该地区的员工现已可以使用 FSD v14 版本。次日，特斯拉正式宣布 F…",
-      "url": "https://www.ithome.com/1/041/295.htm"
-    },
-    {
-      "date": "12-14",
-      "company": "优必选",
-      "title": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "12月13日消息，今天，优必选发布新一代人形机器人Walker S3救援训练纪实视频。多台机器人进入模拟高危环境，完成探路、物资投送和协助人员转运等任务，还展示了屈膝顶撑搭人梯、与救援人员共同抬担架的能力。此次演练设置了狭窄通道、粉尘弥漫、光照剧烈变化等条件，重点检验机器人面对复杂环境时，能否看清周围、顺利通行，并配合人类完成救援动作。在协助受困人员撤离时…",
-      "url": "https://www.robot-china.com/news/202612/14/97752.html"
-    },
-    {
-      "date": "12-14",
-      "company": "其他",
-      "title": "2026 高通具身智能与机器人开发者大赛圆满收官",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "——创新成果展现具身智能应用新图景12月8日，2026 高通具身智能与机器人开发者大赛颁奖典礼在深圳举行，为历时数月的赛事画上句号。同期举行的高通具身智能与机器人开发者大会上，获奖开发者项目作品在大会展区集中亮相，机器人创新技术、原型机和场景方案吸引了众多参会者驻足体验，展现了具身智能技术在真实场景中的应用潜力。本次大赛由高通技术公司主办、成都阿加犀智能科技…",
-      "url": "https://www.robot-china.com/news/202612/14/97751.html"
-    },
-    {
-      "date": "12-14",
-      "company": "其他",
-      "title": "从全干式EMB到机器人关节：伯特利智能底盘与新业务布局",
-      "source_name": "中国机器人网",
-      "category": "泛具身产业链",
-      "summary": "线控制动是智能底盘发展的重要方向。全干式EMB取消了传统液压管路和制动液，对执行机构、控制系统及功能安全提出了更高要求，产业化仍面临技术与工程挑战。对伯特利而言，完成这次跨越只是起点，在制动之外，转向、悬架、智能驾驶和机器人零部件等业务，正在推动其技术布局向更多应用场景延伸。液压线控到全干式EMB：伯特利的制动技术跨越从技术路径看，制动系统大致经历液压机械制…",
-      "url": "https://www.robot-china.com/news/202612/14/97750.html"
-    },
-    {
-      "date": "12-14",
-      "company": "其他",
-      "title": "机器人“闻”出味道新一代国产传感器加速赋能多元场景",
-      "source_name": "中国机器人网",
-      "category": "泛具身产业链",
-      "summary": "央视网消息： 12月12日，2026传感器大会在郑州开幕。一批融合前沿工艺与人工智能的新一代传感器集中亮相，多项自主技术突破正推动感知技术加速走进多元场景。 展区里，工作人员把一杯可乐凑近一台机器人。几秒钟后，机器人便用语音准确报出了气味名称。 让机器人“闻”出味道的是一颗电子鼻传感器。以往机器人能看会听、能拿会搬，这颗补齐关键一环的“小鼻子”究竟有什么门道…",
-      "url": "https://www.robot-china.com/news/202612/14/97749.html"
-    },
-    {
-      "date": "12-14",
-      "company": "众擎机器人",
-      "title": "人形机器人成本已降至10万以内!众擎创始人：未来将进入千家万户",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "据媒体报道，在近日举行的《财经》年会2027上，众擎机器人创始人兼CEO赵同阳表示，公司用了十年时间，将机器人此前四五千万元的成本降至如今10万元以内。他认为，随着机器人技术不断成熟，未来人形机器人有望成为具有实际价值的生产力工具，逐步进入工业、养老和家庭等场景。赵同阳介绍，众擎机器人希望打造与人类身高、体重相近，同时具备较强体能和智能水平的机器人，让其真正…",
-      "url": "https://www.robot-china.com/news/202612/14/97746.html"
     }
   ]
 }
