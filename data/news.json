@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:11:42.556568+08:00",
+  "updated": "2026-12-19T05:42:03.138490+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,8 +11,8 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 6,
-      "core": 5,
+      "candidates": 4,
+      "core": 2,
       "periphery": 0,
       "new": 0
     },
@@ -36,11 +36,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
-      "candidates": 10,
+      "entries": 16,
+      "candidates": 8,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "钛媒体",
@@ -49,8 +49,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 19,
-      "candidates": 2,
+      "entries": 17,
+      "candidates": 3,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -62,8 +62,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 2,
+      "entries": 18,
+      "candidates": 3,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -89,10 +89,10 @@
       "attempts": 1,
       "error": "",
       "entries": 60,
-      "candidates": 18,
-      "core": 0,
+      "candidates": 14,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 45,
       "periphery": 9,
-      "new": 14
+      "new": 13
     },
     {
       "name": "甲子光年",
@@ -131,7 +131,7 @@
       "candidates": 21,
       "core": 8,
       "periphery": 0,
-      "new": 6
+      "new": 5
     },
     {
       "name": "新战略移动机器人",
@@ -162,14 +162,15 @@
     {
       "name": "The Robot Report",
       "type": "rss",
-      "fetched": false,
-      "attempts": 3,
-      "error": "HTTPError: HTTP Error 403: Forbidden",
-      "entries": 0,
-      "candidates": 0,
-      "core": 0,
-      "periphery": 0,
-      "new": 0
+      "fetched": true,
+      "parsed": true,
+      "attempts": 1,
+      "error": "",
+      "entries": 15,
+      "candidates": 15,
+      "core": 6,
+      "periphery": 1,
+      "new": 5
     },
     {
       "name": "TechCrunch Robotics",
@@ -194,7 +195,7 @@
       "candidates": 12,
       "core": 7,
       "periphery": 1,
-      "new": 5
+      "new": 8
     },
     {
       "name": "NVIDIA Robotics",
@@ -220,7 +221,7 @@
       "candidates": 30,
       "core": 24,
       "periphery": 4,
-      "new": 2
+      "new": 1
     },
     {
       "name": "RoboHub",
@@ -231,7 +232,7 @@
       "error": "",
       "entries": 75,
       "candidates": 70,
-      "core": 20,
+      "core": 21,
       "periphery": 9,
       "new": 2
     }
@@ -239,17 +240,17 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-18T20:11:42.639771+08:00",
+    "generated_at": "2026-12-19T05:42:03.267166+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，摘要：韩国PIM确认拿到美国头部人形机器人厂商量产准入，供超小型减速器与MIM精密件，明年1月分批交付；会上，《轮式人形机器人移动底盘技术规范》团体标准正式发布，墨影科技作为起草单位之一参与标准编制，并在现场获颁参编牌匾。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，摘要：韩国PIM确认拿到美国头部人形机器人厂商量产准入，供超小型减速器与MIM精密件，明年1月分批交付；海康机器人副总裁吴永海在近期一次访谈中谈及AI及具身智能热潮，较少使用宏观表述，谈得较多的还是客户、产品与交付环节。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-8321201-8420-30717261.html",
-          "https://www.robot-china.com/news/202612/16/97794.html",
-          "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717038.html"
+          "https://www.gongkong.com/news/202612/455889.html",
+          "https://www.ithome.com/1/043/158.htm"
         ]
       },
       {
@@ -381,6 +382,13 @@
             "source_name": "OFweek机器人"
           },
           {
+            "date": "12-18",
+            "title": "Deep Robotics launches heavy-duty wheeled-legged robot",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
             "date": "12-17",
             "title": "机器人将有数字身份，《机器人产品标识码》国标正式发布",
             "url": "https://www.ithome.com/1/043/322.htm",
@@ -456,20 +464,6 @@
             "url": "https://www.ithome.com/1/043/078.htm",
             "company": "云深处",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-16",
-            "title": "墨影科技·起草单位丨《轮式人形机器人移动底盘技术规范》团体标准正式发布",
-            "url": "https://www.robot-china.com/news/202612/16/97794.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-16",
-            "title": "ABB launches OmniCore RobotDriver for physical AI developers",
-            "url": "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -497,6 +491,20 @@
             "url": "https://www.gongkong.com/news/202612/455889.html",
             "company": "其他",
             "source_name": "中国工控网机器人"
+          },
+          {
+            "date": "12-17",
+            "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+            "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+            "company": "其他",
+            "source_name": "The Robot Report"
+          },
+          {
+            "date": "12-17",
+            "title": "How to win your first customers in robotics",
+            "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+            "company": "其他",
+            "source_name": "The Robot Report"
           }
         ]
       },
@@ -510,6 +518,20 @@
             "url": "https://robot.ofweek.com/2026-12/ART-8321205-12005-30717340.html",
             "company": "智元机器人",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-18",
+            "title": "Grip Robotics raises $3 million to develop robotic waste sorting systems",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-18",
+            "title": "World Mechanics raises $30 million to investigate how physical AI models work",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-17",
@@ -560,6 +582,20 @@
             "source_name": "IT之家"
           },
           {
+            "date": "12-18",
+            "title": "Hai Robotics marks 10 years in warehouse automation",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-18",
+            "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+            "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+            "company": "其他",
+            "source_name": "RoboHub"
+          },
+          {
             "date": "12-17",
             "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
             "url": "https://www.ithome.com/1/043/240.htm",
@@ -593,41 +629,6 @@
             "url": "https://www.ithome.com/1/042/556.htm",
             "company": "特斯拉",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-16",
-            "title": "开普勒与北美头部工业机器人企业达成合作",
-            "url": "https://www.robot-china.com/news/202612/16/97791.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-16",
-            "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
-            "url": "https://www.robot-china.com/news/202612/16/97790.html",
-            "company": "特斯拉",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-16",
-            "title": "赛力斯造机器人: 先把机器送进工厂，再造一只机器狗",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717038.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-16",
-            "title": "因时科技与信度启源达成战略合作，共探灵巧手智能化新路径",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30716965.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-16",
-            "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-            "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-            "company": "其他",
-            "source_name": "IEEE Spectrum Robotics"
           }
         ]
       },
@@ -643,18 +644,18 @@
             "source_name": "中国机器人网"
           },
           {
+            "date": "12-18",
+            "title": "HEBI Robotics launches modular actuators for underwater robots",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/hebi-robotics-launches-modular-actuators-for-underwater-robots/108911/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
             "date": "12-17",
             "title": "意优科技携手英飞凌探索新一代机器人关节",
             "url": "https://www.robot-china.com/news/202612/17/97806.html",
             "company": "其他",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-16",
-            "title": "Lyte brings real facilities into robot simulation and names new COO",
-            "url": "https://roboticsandautomationnews.com/2026/12/16/lyte-brings-real-facilities-into-robot-simulation-names-coo/108820/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       }
@@ -750,6 +751,60 @@
       "category": "产品量产",
       "summary": "ass=\"curr\"> 产业新闻 AI 与机器人产业观察 · 2026.12.18 12月18日，工信部官网公开《国家人形机器人产业标准体系建设指南（2026版）》。这份由九部门联合印发的文件提出：到2028年，建成系统科学、协调配套 其它",
       "url": "https://robot.ofweek.com/2026-12/ART-8321206-8480-30717368.html"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "Hai Robotics marks 10 years in warehouse automation",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "When the three founders of Hai Robotics began working together a decade ago, they were investigating robots for rehabilitation and elderly care rather than designing warehouse auto…",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/hai-robotics-marks-10-years-in-warehouse-automation/108966/"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "Grip Robotics raises $3 million to develop robotic waste sorting systems",
+      "source_name": "Robotics & Automation News",
+      "category": "资本动态",
+      "summary": "Swiss start-up Grip Robotics has raised $3 million in pre-seed funding to develop robotic systems that remove plastic contamination from organic waste. The round was co-led by Vita…",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/grip-robotics-raises-3-million-to-develop-robotic-waste-sorting-systems/108965/"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "World Mechanics raises $30 million to investigate how physical AI models work",
+      "source_name": "Robotics & Automation News",
+      "category": "资本动态",
+      "summary": "World Mechanics, a new artificial intelligence research laboratory, has raised $30 million in pre-seed funding to develop methods for understanding how AI systems reason about the…",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/world-mechanics-raises-30-million-to-investigate-how-physical-ai-models-work/108952/"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "HEBI Robotics launches modular actuators for underwater robots",
+      "source_name": "Robotics & Automation News",
+      "category": "泛具身产业链",
+      "summary": "HEBI Robotics has introduced a range of modular, oil-filled actuators designed to build robotic arms capable of operating in deep water, expanding the options available to manufact…",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/hebi-robotics-launches-modular-actuators-for-underwater-robots/108911/"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "Deep Robotics launches heavy-duty wheeled-legged robot",
+      "source_name": "Robotics & Automation News",
+      "category": "产品量产",
+      "summary": "Deep Robotics has launched the Lynx P50, a heavy-duty wheeled quadruped designed to carry equipment and supplies across terrain that can be difficult to reach with conventional veh…",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/deep-robotics-launches-heavy-duty-wheeled-legged-robot/108907/"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+      "source_name": "RoboHub",
+      "category": "行业动态",
+      "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the c…",
+      "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/"
     },
     {
       "date": "12-17",
@@ -968,6 +1023,24 @@
       "url": "https://roboticsandautomationnews.com/2026/12/17/createme-launches-robot-made-t-shirt-without-a-single-stitch/108886/"
     },
     {
+      "date": "12-17",
+      "company": "其他",
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+      "source_name": "The Robot Report",
+      "category": "商业订单",
+      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"
+    },
+    {
+      "date": "12-17",
+      "company": "其他",
+      "title": "How to win your first customers in robotics",
+      "source_name": "The Robot Report",
+      "category": "商业订单",
+      "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post appeared first on The Robot Report…",
+      "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/"
+    },
+    {
       "date": "12-16",
       "company": "特斯拉",
       "title": "马斯克：未来拥有车辆将变成“可选项”，特斯拉 Robotaxi 出行更省钱",
@@ -1038,78 +1111,6 @@
       "category": "产品量产",
       "summary": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。 据介绍，山猫 P50 全地形负载可达 70kg ，一次可搭载多件装备，减少分批往返、提高作业效率。 续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。 山猫 P50 极限速度超 10m/s…",
       "url": "https://www.ithome.com/1/043/078.htm"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "墨影科技·起草单位丨《轮式人形机器人移动底盘技术规范》团体标准正式发布",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "12月10日，2026（第四届）轮式人形机器人场景应用年会在杭州举行。会上，《轮式人形机器人移动底盘技术规范》团体标准正式发布，墨影科技作为起草单位之一参与标准编制，并在现场获颁参编牌匾。01、一个被高速增长掩盖的问题过去两年，轮式人形机器人赛道很热。整机形态、场景方案、资本故事都在快速迭代，但当整机厂要选一款底盘、集成商要把底盘接进自己的系统、客户要在验收…",
-      "url": "https://www.robot-china.com/news/202612/16/97794.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "开普勒与北美头部工业机器人企业达成合作",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "近日，开普勒机器人与北美某头部工业机器人企业正式签署MOU。根据合作规划，开普勒机器人将发挥在执行器硬件研发、产品制造及模组供应方面的优势，为合作伙伴提供执行器模组、组装套件及硬件模块，并配合开展产能规划、交期保障以及后续备件与维修支持，为长期稳定供货提供保障。图片 开普勒机器人双方还将围绕规格定义、接口对接、样机评估与测试验证推进协同，开普勒同步提供相应技…",
-      "url": "https://www.robot-china.com/news/202612/16/97791.html"
-    },
-    {
-      "date": "12-16",
-      "company": "特斯拉",
-      "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "除了进厂打工和做家务，人形机器人还能有哪些应用场景？今日，特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X上爆料称，明年Optimus人形机器人将在私人超级充电站为Cybercab提供清洁服务。叠加Cybercab明年的大规模落地推广，届时场面会非常壮观，不少人都会被Cybercab带来的出色体验惊艳到。随后，马斯克对该推文作出了回复：“”。这被市…",
-      "url": "https://www.robot-china.com/news/202612/16/97790.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "赛力斯造机器人: 先把机器送进工厂，再造一只机器狗",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "AI 与机器人公司研究 · 2026.12.16 12月14日，赛力斯发布物理AI品牌AIROB；12月17日，首款消费级四足机器人将发布。与此同时，人形机器人W11已经在赛力斯超级工厂参与检测，R1",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717038.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "因时科技与信度启源达成战略合作，共探灵巧手智能化新路径",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "在具身智能加速迈向真实场景的过程中，机器人的末端如何在动态、非结构化环境中完成稳定操作，正成为产业关注的重点。面对形态各异的物体、不断变化的环境以及复杂的操作任务，机器人的末端不仅需要具备精细的运动控",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30716965.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "source_name": "IEEE Spectrum Robotics",
-      "category": "行业动态",
-      "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid r…",
-      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "ABB launches OmniCore RobotDriver for physical AI developers",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "ABB Robotics has launched OmniCore RobotDriver, a software library designed to make its industrial and collaborative robots more accessible to developers working on physical artifi…",
-      "url": "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "Lyte brings real facilities into robot simulation and names new COO",
-      "source_name": "Robotics & Automation News",
-      "category": "泛具身产业链",
-      "summary": "Lyte has introduced a workflow for turning captured warehouses, factories and other sites into simulation-ready environments, and appointed Morgan Teachworth chief operating office…",
-      "url": "https://roboticsandautomationnews.com/2026/12/16/lyte-brings-real-facilities-into-robot-simulation-names-coo/108820/"
     }
   ]
 }
