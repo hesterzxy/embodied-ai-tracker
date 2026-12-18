@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:16:14.667341+08:00",
+  "updated": "2026-12-18T20:11:42.556568+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -37,10 +37,10 @@
       "attempts": 1,
       "error": "",
       "entries": 18,
-      "candidates": 12,
-      "core": 1,
+      "candidates": 10,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "钛媒体",
@@ -49,9 +49,9 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 16,
+      "entries": 19,
       "candidates": 2,
-      "core": 1,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 58,
-      "candidates": 19,
-      "core": 5,
+      "entries": 60,
+      "candidates": 18,
+      "core": 0,
       "periphery": 0,
-      "new": 5
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -103,9 +103,9 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 50,
-      "periphery": 6,
-      "new": 15
+      "core": 45,
+      "periphery": 9,
+      "new": 14
     },
     {
       "name": "甲子光年",
@@ -115,9 +115,9 @@
       "attempts": 1,
       "error": "",
       "entries": 33,
-      "candidates": 10,
+      "candidates": 8,
       "core": 6,
-      "periphery": 1,
+      "periphery": 0,
       "new": 0
     },
     {
@@ -128,10 +128,10 @@
       "attempts": 1,
       "error": "",
       "entries": 22,
-      "candidates": 22,
+      "candidates": 21,
       "core": 8,
-      "periphery": 1,
-      "new": 8
+      "periphery": 0,
+      "new": 6
     },
     {
       "name": "新战略移动机器人",
@@ -154,7 +154,7 @@
       "attempts": 1,
       "error": "",
       "entries": 26,
-      "candidates": 25,
+      "candidates": 26,
       "core": 9,
       "periphery": 3,
       "new": 5
@@ -194,7 +194,7 @@
       "candidates": 12,
       "core": 7,
       "periphery": 1,
-      "new": 6
+      "new": 5
     },
     {
       "name": "NVIDIA Robotics",
@@ -239,7 +239,7 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-18T12:16:14.809901+08:00",
+    "generated_at": "2026-12-18T20:11:42.639771+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -254,11 +254,11 @@
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端；周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入；文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
+          "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
           "https://www.qbitai.com/2026/12/517829.html",
-          "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
-          "https://robot.ofweek.com/2026-12/ART-8321202-8420-30717038.html"
+          "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html"
         ]
       },
       {
@@ -282,6 +282,13 @@
             "url": "https://www.ithome.com/1/043/936.htm",
             "company": "其他",
             "source_name": "IT之家"
+          },
+          {
+            "date": "12-18",
+            "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+            "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+            "company": "其他",
+            "source_name": "雷峰网"
           },
           {
             "date": "12-17",
@@ -338,13 +345,6 @@
             "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
             "company": "其他",
             "source_name": "InfoQ"
-          },
-          {
-            "date": "12-16",
-            "title": "Hyundai WIA and CarbonSix integrate AI learning with factory robots",
-            "url": "https://roboticsandautomationnews.com/2026/12/16/hyundai-wia-carbonsix-robot-learning/108769/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -370,6 +370,13 @@
             "date": "12-18",
             "title": "韩国减速器拿到美国头部量产准入：人形机器人供应链扩容",
             "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30717261.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-18",
+            "title": "人形机器人要量产，先补至少100项标准课",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321206-8480-30717368.html",
             "company": "其他",
             "source_name": "OFweek机器人"
           },
@@ -471,6 +478,13 @@
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
           {
+            "date": "12-18",
+            "title": "行业首家焊接机器人全球DTC中心落地深圳",
+            "url": "https://www.robot-china.com/news/202612/18/97819.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
             "date": "12-17",
             "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
             "url": "https://www.ithome.com/1/043/219.htm",
@@ -531,13 +545,6 @@
             "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
             "company": "其他",
             "source_name": "雷峰网"
-          },
-          {
-            "date": "12-16",
-            "title": "Aktoria Robotics raises $6 million for real-world robot training data",
-            "url": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -621,13 +628,6 @@
             "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
             "company": "其他",
             "source_name": "IEEE Spectrum Robotics"
-          },
-          {
-            "date": "12-16",
-            "title": "Pudu Robotics to debut humanoid robots at CES 2027",
-            "url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -723,6 +723,33 @@
       "category": "产品量产",
       "summary": "摘要：韩国PIM确认拿到美国头部人形机器人厂商量产准入，供超小型减速器与MIM精密件，明年1月分批交付。客户虽未官宣，但信号明确：海外主机厂正主动扩容备选供应链，人形零部件从单点倚重走向“分组供货”",
       "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30717261.html"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+      "source_name": "雷峰网",
+      "category": "技术突破",
+      "summary": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业，早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入。 2025年7月，张凡离开腾讯，与两位高德时期老同事创办云图知行。他们选…",
+      "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "行业首家焊接机器人全球DTC中心落地深圳",
+      "source_name": "中国机器人网",
+      "category": "商业订单",
+      "summary": "焊捷创新携手ABB机器人、京东工业、佳士科技，打造工业品出海新样板2026年12月17日，行业首家焊接机器人全球DTC（Direct-to-Customer，直面客户）中心在深圳市龙岗区星河产业园正式落成揭幕。该中心由焊捷创新（深圳）技术有限公司（下称“焊捷创新”）携手ABB机器人、京东工业、佳士科技联合打造，集焊接机器人真机演示、工件试焊验证、技能培训与服…",
+      "url": "https://www.robot-china.com/news/202612/18/97819.html"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "人形机器人要量产，先补至少100项标准课",
+      "source_name": "OFweek机器人",
+      "category": "产品量产",
+      "summary": "ass=\"curr\"> 产业新闻 AI 与机器人产业观察 · 2026.12.18 12月18日，工信部官网公开《国家人形机器人产业标准体系建设指南（2026版）》。这份由九部门联合印发的文件提出：到2028年，建成系统科学、协调配套 其它",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321206-8480-30717368.html"
     },
     {
       "date": "12-17",
@@ -1083,33 +1110,6 @@
       "category": "泛具身产业链",
       "summary": "Lyte has introduced a workflow for turning captured warehouses, factories and other sites into simulation-ready environments, and appointed Morgan Teachworth chief operating office…",
       "url": "https://roboticsandautomationnews.com/2026/12/16/lyte-brings-real-facilities-into-robot-simulation-names-coo/108820/"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "Pudu Robotics to debut humanoid robots at CES 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Pudu Robotics plans to show its D9 humanoid and D7 semi-humanoid robots in North America for the first time at CES 2027, alongside its first consumer product, the TOMO S home lawn-…",
-      "url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "Aktoria Robotics raises $6 million for real-world robot training data",
-      "source_name": "Robotics & Automation News",
-      "category": "资本动态",
-      "summary": "Aktoria Robotics, a San Francisco-based teleoperation data company, has raised a $6 million seed round led by Accel, with participation from Y Combinator, according to the company.…",
-      "url": "https://roboticsandautomationnews.com/2026/12/16/aktoria-robotics-6-million-seed-real-world-data/108772/"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "Hyundai WIA and CarbonSix integrate AI learning with factory robots",
-      "source_name": "Robotics & Automation News",
-      "category": "技术突破",
-      "summary": "Hyundai WIA and robotics software company CarbonSix have completed a technical integration intended to help industrial robots learn manufacturing tasks from operator demonstrations…",
-      "url": "https://roboticsandautomationnews.com/2026/12/16/hyundai-wia-carbonsix-robot-learning/108769/"
     }
   ]
 }
