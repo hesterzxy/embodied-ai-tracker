@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:40:02.059304+08:00",
+  "updated": "2026-12-20T04:58:41.966814+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,8 +11,8 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 4,
-      "core": 2,
+      "candidates": 1,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -92,7 +92,7 @@
       "candidates": 12,
       "core": 2,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -192,10 +192,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 10,
-      "core": 8,
+      "candidates": 9,
+      "core": 7,
       "periphery": 1,
-      "new": 5
+      "new": 7
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,7 +240,7 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-20T00:40:02.389453+08:00",
+    "generated_at": "2026-12-20T04:58:42.093407+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -498,13 +498,6 @@
             "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
             "company": "其他",
             "source_name": "The Robot Report"
-          },
-          {
-            "date": "12-17",
-            "title": "How to win your first customers in robotics",
-            "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
-            "company": "其他",
-            "source_name": "The Robot Report"
           }
         ]
       },
@@ -573,6 +566,13 @@
             "url": "https://www.ithome.com/1/044/407.htm",
             "company": "特斯拉",
             "source_name": "IT之家"
+          },
+          {
+            "date": "12-19",
+            "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
+            "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-18",
@@ -724,6 +724,15 @@
       "category": "产品量产",
       "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验…",
       "url": "https://www.ithome.com/1/044/595.htm"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new cap…",
+      "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/"
     },
     {
       "date": "12-18",
@@ -1102,15 +1111,6 @@
       "category": "商业订单",
       "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post appeared first on The Robot Report .",
       "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"
-    },
-    {
-      "date": "12-17",
-      "company": "其他",
-      "title": "How to win your first customers in robotics",
-      "source_name": "The Robot Report",
-      "category": "商业订单",
-      "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post appeared first on The Robot Report…",
-      "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/"
     }
   ]
 }
