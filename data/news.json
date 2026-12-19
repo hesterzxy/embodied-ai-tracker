@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:37:24.008324+08:00",
+  "updated": "2026-12-20T00:40:02.059304+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -37,7 +37,7 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 11,
+      "candidates": 12,
       "core": 2,
       "periphery": 0,
       "new": 1
@@ -49,11 +49,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 15,
+      "entries": 16,
       "candidates": 3,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 54,
-      "candidates": 15,
+      "entries": 56,
+      "candidates": 12,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 46,
       "periphery": 10,
-      "new": 16
+      "new": 15
     },
     {
       "name": "甲子光年",
@@ -193,9 +193,9 @@
       "error": "",
       "entries": 15,
       "candidates": 10,
-      "core": 7,
+      "core": 8,
       "periphery": 1,
-      "new": 4
+      "new": 5
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,17 +240,17 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-19T19:37:24.109663+08:00",
+    "generated_at": "2026-12-20T00:40:02.389453+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，摘要：韩国PIM确认拿到美国头部人形机器人厂商量产准入，供超小型减速器与MIM精密件，明年1月分批交付；海康机器人副总裁吴永海在近期一次访谈中谈及AI及具身智能热潮，较少使用宏观表述，谈得较多的还是客户、产品与交付环节。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.；摘要：韩国PIM确认拿到美国头部人形机器人厂商量产准入，供超小型减速器与MIM精密件，明年1月分批交付。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
+          "https://www.ithome.com/1/044/595.htm",
           "https://robot.ofweek.com/2026-12/ART-8321201-8420-30717261.html",
-          "https://www.gongkong.com/news/202612/455889.html",
-          "https://www.robot-china.com/news/202612/18/97819.html"
+          "https://www.gongkong.com/news/202612/455889.html"
         ]
       },
       {
@@ -358,6 +358,13 @@
             "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
             "url": "https://www.ithome.com/1/044/525.htm",
             "company": "众擎机器人",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-19",
+            "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+            "url": "https://www.ithome.com/1/044/595.htm",
+            "company": "其他",
             "source_name": "IT之家"
           },
           {
@@ -622,13 +629,6 @@
             "url": "https://www.qbitai.com/2026/12/517786.html",
             "company": "其他",
             "source_name": "量子位"
-          },
-          {
-            "date": "12-16",
-            "title": "马斯克：未来拥有车辆将变成“可选项”，特斯拉 Robotaxi 出行更省钱",
-            "url": "https://www.ithome.com/1/042/556.htm",
-            "company": "特斯拉",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -715,6 +715,15 @@
       "category": "技术突破",
       "summary": "2026 年 12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心盛大启幕。当前具身智能已迈入生态化发展阶段，开源开放已成行业共识，但技术栈割裂、产学研传导断层、深层能力开放不足、统一标准缺失，仍是制约产业走向成熟的共性卡点。正如一百多年前真正点亮世界的不是单只灯泡，而是支撑全民用电的珍珠街电网，具身智…",
       "url": "https://www.robot-china.com/news/202612/19/97824.html"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验…",
+      "url": "https://www.ithome.com/1/044/595.htm"
     },
     {
       "date": "12-18",
@@ -1102,15 +1111,6 @@
       "category": "商业订单",
       "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post appeared first on The Robot Report…",
       "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/"
-    },
-    {
-      "date": "12-16",
-      "company": "特斯拉",
-      "title": "马斯克：未来拥有车辆将变成“可选项”，特斯拉 Robotaxi 出行更省钱",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 12 月 16 日消息，马斯克表示，买车即将成为一种“可选项”，而特斯拉董事会为他设计的这份创纪录薪酬方案的结构也表明，即便未来买车的人变少，公司也不会受到太大影响。 当地时间 12 月 14 日，马斯克在 X（原 Twitter）上写道：“拥有车辆将变成一种选择，但在大多数时候，使用 Cybercab 或叫一辆 Model Y Robotaxi（…",
-      "url": "https://www.ithome.com/1/042/556.htm"
     }
   ]
 }
