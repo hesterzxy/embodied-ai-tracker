@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:11:30.141299+08:00",
+  "updated": "2026-12-19T19:37:24.008324+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -36,8 +36,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 16,
-      "candidates": 8,
+      "entries": 17,
+      "candidates": 11,
       "core": 2,
       "periphery": 0,
       "new": 1
@@ -49,11 +49,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 4,
-      "core": 1,
+      "entries": 15,
+      "candidates": 3,
+      "core": 2,
       "periphery": 0,
-      "new": 1
+      "new": 2
     },
     {
       "name": "爱范儿",
@@ -89,10 +89,10 @@
       "attempts": 1,
       "error": "",
       "entries": 54,
-      "candidates": 17,
-      "core": 1,
+      "candidates": 15,
+      "core": 2,
       "periphery": 0,
-      "new": 1
+      "new": 2
     },
     {
       "name": "中国机器人网",
@@ -103,9 +103,9 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 45,
-      "periphery": 9,
-      "new": 14
+      "core": 46,
+      "periphery": 10,
+      "new": 16
     },
     {
       "name": "甲子光年",
@@ -195,7 +195,7 @@
       "candidates": 10,
       "core": 7,
       "periphery": 1,
-      "new": 5
+      "new": 4
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,7 +240,7 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-19T12:11:30.230107+08:00",
+    "generated_at": "2026-12-19T19:37:24.109663+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -259,7 +259,7 @@
         "evidence_urls": [
           "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
           "https://www.qbitai.com/2026/12/517829.html",
-          "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html"
+          "https://www.robot-china.com/news/202612/19/97824.html"
         ]
       },
       {
@@ -268,7 +268,7 @@
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-898890-8120-30717135.html",
           "https://robot.ofweek.com/2026-12/ART-898890-12005-30717214.html",
-          "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html"
+          "https://robot.ofweek.com/2026-12/ART-8321205-12005-30717340.html"
         ]
       }
     ],
@@ -277,6 +277,20 @@
         "category": "技术突破",
         "summary": "技术侧主线集中在世界模型、VLA、触觉感知和真机评测，判断标准正在从概念发布转向真实任务中的数据闭环和成功率。",
         "items": [
+          {
+            "date": "12-19",
+            "title": "人形机器人跑一场马拉松，能改进技术上千项",
+            "url": "https://www.tmtpost.com/8246636.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-19",
+            "title": "奔赴「万物生」时代！5 年 30 亿生态扶持，北京人形引领具身智能进入生态发展新纪元",
+            "url": "https://www.robot-china.com/news/202612/19/97824.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-18",
             "title": "AI 原生汽车“超级具身智能”登场：首款“纯血豆包车型”赛力斯赛豆科技 AIVA ME7 官宣“生命进化日”活动 12 月 21 日举办",
@@ -325,20 +339,6 @@
             "url": "https://www.qbitai.com/2026/12/517765.html",
             "company": "宇树科技",
             "source_name": "量子位"
-          },
-          {
-            "date": "12-16",
-            "title": "国产人形机器人规模占全球90%，相关企业已突破1500家",
-            "url": "https://www.robot-china.com/news/202612/16/97784.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-16",
-            "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
-            "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
-            "company": "银河通用",
-            "source_name": "雷峰网"
           }
         ]
       },
@@ -346,6 +346,20 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-19",
+            "title": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+            "url": "https://www.tmtpost.com/8246516.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-19",
+            "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+            "url": "https://www.ithome.com/1/044/525.htm",
+            "company": "众擎机器人",
+            "source_name": "IT之家"
+          },
           {
             "date": "12-18",
             "title": "国内首个物理 AI 原生智能计算架构：地平线推出“BPU 黎曼”，征程 7P 首搭",
@@ -436,13 +450,6 @@
             "url": "https://roboticsandautomationnews.com/2026/12/17/createme-launches-robot-made-t-shirt-without-a-single-stitch/108886/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-16",
-            "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
-            "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
-            "company": "其他",
-            "source_name": "雷峰网"
           }
         ]
       },
@@ -546,13 +553,6 @@
             "url": "https://robot.ofweek.com/2026-12/ART-8321204-12003-30717185.html",
             "company": "行业",
             "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-16",
-            "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
-            "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
-            "company": "其他",
-            "source_name": "雷峰网"
           }
         ]
       },
@@ -679,6 +679,42 @@
       "category": "行业动态",
       "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。 目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服…",
       "url": "https://www.ithome.com/1/044/407.htm"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "人形机器人跑一场马拉松，能改进技术上千项",
+      "source_name": "钛媒体",
+      "category": "技术突破",
+      "summary": "2027年人形机器人半程马拉松拟定于4月18日举办。今年已经跑出“超人”之速的人形机器人，明年能跑出什么亮点？又如何从赛场“跑”向工厂？ 12月19日，北京人形机器人创新中心总经理熊友军在接受北京日报客户端记者采访时提到，一次马拉松比赛下来，团队改进的技术上千项。等机器人走下赛场进工厂，故障自然就减少了。 今年跟工厂客户打交道，熊友军能明显感觉到需求变了：以…",
+      "url": "https://www.tmtpost.com/8246636.html"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+      "source_name": "钛媒体",
+      "category": "产品量产",
+      "summary": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
+      "url": "https://www.tmtpost.com/8246516.html"
+    },
+    {
+      "date": "12-19",
+      "company": "众擎机器人",
+      "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！” IT之家注意到，众…",
+      "url": "https://www.ithome.com/1/044/525.htm"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "奔赴「万物生」时代！5 年 30 亿生态扶持，北京人形引领具身智能进入生态发展新纪元",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "2026 年 12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心盛大启幕。当前具身智能已迈入生态化发展阶段，开源开放已成行业共识，但技术栈割裂、产学研传导断层、深层能力开放不足、统一标准缺失，仍是制约产业走向成熟的共性卡点。正如一百多年前真正点亮世界的不是单只灯泡，而是支撑全民用电的珍珠街电网，具身智…",
+      "url": "https://www.robot-china.com/news/202612/19/97824.html"
     },
     {
       "date": "12-18",
@@ -1075,42 +1111,6 @@
       "category": "行业动态",
       "summary": "IT之家 12 月 16 日消息，马斯克表示，买车即将成为一种“可选项”，而特斯拉董事会为他设计的这份创纪录薪酬方案的结构也表明，即便未来买车的人变少，公司也不会受到太大影响。 当地时间 12 月 14 日，马斯克在 X（原 Twitter）上写道：“拥有车辆将变成一种选择，但在大多数时候，使用 Cybercab 或叫一辆 Model Y Robotaxi（…",
       "url": "https://www.ithome.com/1/042/556.htm"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "国产人形机器人规模占全球90%，相关企业已突破1500家",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "据央视财经，中央经济工作会议明确提出，推动经济转型发展。在明年经济工作中，要因地制宜发展新质生产力，加快建设现代化产业体系。目前，全国累计培育近8万家各级智能工厂、超8000家国家绿色工厂。在安徽马鞍山邮政分拣中心，十余台人形机器人(13.190, 0.00, 0.00%)用灵巧手快速分拣小件包裹，效率约1500件小包裹每小时。专家介绍，中国在人形机器人领域…",
-      "url": "https://www.robot-china.com/news/202612/16/97784.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
-      "source_name": "雷峰网",
-      "category": "产品量产",
-      "summary": "开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。 然而，一年多过去了，当年支付定金的消费者至今仍未收到过这款机器人，官方也无任何最新进度公布。 围绕NEO的交付问题，海外社交平台近期出现了不少质疑声。 有消息称…",
-      "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
-      "source_name": "雷峰网",
-      "category": "资本动态",
-      "summary": "从1万小时到100万小时的“数据军备竞赛”，正捧出新的独角兽。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 机器人数据赛道独角兽名单再添一员。 12月9日，海外机器人数据公司Mecka AI宣布完成1.26亿美元C轮融资，估值达14亿美元，由光速创投（Lightspeed Venture Partners）领投，Intel Capital、红杉资本、SBVA、A…",
-      "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html"
-    },
-    {
-      "date": "12-16",
-      "company": "银河通用",
-      "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
-      "source_name": "雷峰网",
-      "category": "技术突破",
-      "summary": "周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。此前其硬件依赖外部采购及与宇树联合研发，此次补齐意味着…",
-      "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html"
     }
   ]
 }
