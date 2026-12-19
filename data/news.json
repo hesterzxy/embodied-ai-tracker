@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:42:03.138490+08:00",
+  "updated": "2026-12-19T12:11:30.141299+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -50,10 +50,10 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 3,
-      "core": 0,
+      "candidates": 4,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "爱范儿",
@@ -76,7 +76,7 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 0,
+      "candidates": 1,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -88,8 +88,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
-      "candidates": 14,
+      "entries": 54,
+      "candidates": 17,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 45,
       "periphery": 9,
-      "new": 13
+      "new": 14
     },
     {
       "name": "甲子光年",
@@ -115,10 +115,10 @@
       "attempts": 1,
       "error": "",
       "entries": 33,
-      "candidates": 8,
+      "candidates": 9,
       "core": 6,
-      "periphery": 0,
-      "new": 0
+      "periphery": 1,
+      "new": 1
     },
     {
       "name": "OFweek机器人",
@@ -170,7 +170,7 @@
       "candidates": 15,
       "core": 6,
       "periphery": 1,
-      "new": 5
+      "new": 3
     },
     {
       "name": "TechCrunch Robotics",
@@ -192,10 +192,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 12,
+      "candidates": 10,
       "core": 7,
       "periphery": 1,
-      "new": 8
+      "new": 5
     },
     {
       "name": "NVIDIA Robotics",
@@ -221,7 +221,7 @@
       "candidates": 30,
       "core": 24,
       "periphery": 4,
-      "new": 1
+      "new": 2
     },
     {
       "name": "RoboHub",
@@ -234,13 +234,13 @@
       "candidates": 70,
       "core": 21,
       "periphery": 9,
-      "new": 2
+      "new": 1
     }
   ],
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-19T05:42:03.267166+08:00",
+    "generated_at": "2026-12-19T12:11:30.230107+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -250,7 +250,7 @@
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-8321201-8420-30717261.html",
           "https://www.gongkong.com/news/202612/455889.html",
-          "https://www.ithome.com/1/043/158.htm"
+          "https://www.robot-china.com/news/202612/18/97819.html"
         ]
       },
       {
@@ -339,13 +339,6 @@
             "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
             "company": "银河通用",
             "source_name": "雷峰网"
-          },
-          {
-            "date": "12-16",
-            "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
-            "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
-            "company": "其他",
-            "source_name": "InfoQ"
           }
         ]
       },
@@ -450,20 +443,6 @@
             "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
             "company": "其他",
             "source_name": "雷峰网"
-          },
-          {
-            "date": "12-16",
-            "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
-            "url": "https://www.ithome.com/1/043/158.htm",
-            "company": "其他",
-            "source_name": "IT之家"
-          },
-          {
-            "date": "12-16",
-            "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
-            "url": "https://www.ithome.com/1/043/078.htm",
-            "company": "云深处",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -471,6 +450,13 @@
         "category": "商业订单",
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
+          {
+            "date": "12-19",
+            "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+            "url": "https://www.tmtpost.com/8246158.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
           {
             "date": "12-18",
             "title": "行业首家焊接机器人全球DTC中心落地深圳",
@@ -575,6 +561,13 @@
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
           {
+            "date": "12-19",
+            "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
+            "url": "https://www.ithome.com/1/044/407.htm",
+            "company": "特斯拉",
+            "source_name": "IT之家"
+          },
+          {
             "date": "12-18",
             "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
             "url": "https://www.ithome.com/1/043/827.htm",
@@ -594,6 +587,13 @@
             "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
             "company": "其他",
             "source_name": "RoboHub"
+          },
+          {
+            "date": "12-18",
+            "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+            "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-17",
@@ -662,6 +662,24 @@
     ]
   },
   "items": [
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+      "source_name": "钛媒体",
+      "category": "商业订单",
+      "summary": "2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质化的当下，AIVA ME7在12月21日技术发布会前打出“端侧大模型+端云双引擎”，集中展示座…",
+      "url": "https://www.tmtpost.com/8246158.html"
+    },
+    {
+      "date": "12-19",
+      "company": "特斯拉",
+      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。 目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服…",
+      "url": "https://www.ithome.com/1/044/407.htm"
+    },
     {
       "date": "12-18",
       "company": "其他",
@@ -805,6 +823,15 @@
       "category": "行业动态",
       "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the c…",
       "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/"
+    },
+    {
+      "date": "12-18",
+      "company": "其他",
+      "title": "Beta Infinity to demonstrate embodied AI systems at CES",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Beijing-based Beta Infinity Intelligence Technology plans to demonstrate an embodied artificial intelligence system at CES 2027, combining a mobile companion robot with tools for c…",
+      "url": "https://roboticsandautomationnews.com/2026/12/18/beta-infinity-to-demonstrate-embodied-ai-systems-at-ces/108980/"
     },
     {
       "date": "12-17",
@@ -1084,33 +1111,6 @@
       "category": "技术突破",
       "summary": "周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。此前其硬件依赖外部采购及与宇树联合研发，此次补齐意味着…",
       "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
-      "source_name": "InfoQ",
-      "category": "技术突破",
-      "summary": "国内能否建立一套自主可控、能够支撑机器人规模化训练的软硬件体系？",
-      "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article"
-    },
-    {
-      "date": "12-16",
-      "company": "其他",
-      "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 16 日消息，地平线机器人实验室今日发布 HoloAgent-1。将机器人导航、操作、单机执行及异构多机协作整合至统一框架， 支持仿真验证与真机部署 。 IT之家注意到，HoloAgent-1 将大模型的决策能力贯穿任务规划、工具调度、执行检查与任务控制全过程，可根据现场观测及执行反馈动态调整计划。 该框架还支持离线递归自改进（RSI）…",
-      "url": "https://www.ithome.com/1/043/158.htm"
-    },
-    {
-      "date": "12-16",
-      "company": "云深处",
-      "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。 据介绍，山猫 P50 全地形负载可达 70kg ，一次可搭载多件装备，减少分批往返、提高作业效率。 续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。 山猫 P50 极限速度超 10m/s…",
-      "url": "https://www.ithome.com/1/043/078.htm"
     }
   ]
 }
