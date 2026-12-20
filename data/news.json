@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:58:05.437244+08:00",
+  "updated": "2026-12-21T05:12:56.134155+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,10 +11,10 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 1,
-      "core": 0,
+      "candidates": 2,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "36氪",
@@ -40,7 +40,7 @@
       "candidates": 20,
       "core": 4,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "钛媒体",
@@ -92,7 +92,7 @@
       "candidates": 21,
       "core": 4,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 46,
       "periphery": 10,
-      "new": 15
+      "new": 18
     },
     {
       "name": "甲子光年",
@@ -157,7 +157,7 @@
       "candidates": 26,
       "core": 9,
       "periphery": 3,
-      "new": 5
+      "new": 6
     },
     {
       "name": "The Robot Report",
@@ -192,10 +192,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 12,
-      "core": 10,
-      "periphery": 1,
-      "new": 10
+      "candidates": 8,
+      "core": 6,
+      "periphery": 0,
+      "new": 4
     },
     {
       "name": "NVIDIA Robotics",
@@ -364,6 +364,42 @@
       "category": "技术突破",
       "summary": "LG Electronics and Seoul National University are planning two research facilities to develop and test the technologies that will enable robots to operate in homes and other everyda…",
       "url": "https://roboticsandautomationnews.com/2026/12/20/lg-and-seoul-national-university-to-establish-physical-ai-research-laboratories/109097/"
+    },
+    {
+      "date": "12-20",
+      "company": "优必选",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "source_name": "量子位",
+      "category": "行业动态",
+      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制",
+      "url": "https://www.qbitai.com/2026/12/518015.html"
+    },
+    {
+      "date": "12-20",
+      "company": "其他",
+      "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
+      "source_name": "Robotics & Automation News",
+      "category": "资本动态",
+      "summary": "Australian industrial robotics company Nexxis has raised A$10.5 million (approximately US$6.8 million) to expand its fleet of inspection and maintenance robots, increase manufactur…",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/"
+    },
+    {
+      "date": "12-20",
+      "company": "其他",
+      "title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Locus Robotics expects specialized mobile robots and coordinated automation systems to deliver greater operational value than humanoid robots in warehouses in 2027. In its annual w…",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/"
+    },
+    {
+      "date": "12-20",
+      "company": "其他",
+      "title": "Five predictions for physical AI and autonomous driving in 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Greater transparency about training data, smaller robot models and new ways of measuring the performance of autonomous vehicles could characterize the development of physical AI in…",
+      "url": "https://roboticsandautomationnews.com/2026/12/20/five-predictions-for-physical-ai-and-autonomous-driving-in-2027/109134/"
     },
     {
       "date": "12-19",
@@ -652,42 +688,6 @@
       "category": "行业动态",
       "summary": "IT之家 12 月 17 日消息，据印度《经济时报》当地时间 12 月 16 日报道，在印度“胜利日”庆祝前夕，陆军参谋长 Dhiraj Seth（迪拉杰 · 塞思）将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于印度班加罗尔的初创公司“通用自主”所研发的 人形机器人“塔拉”亮相 ，现场同时展出的还有机器骡、无人机及其他各类防务装备。 从视频可以看…",
       "url": "https://www.ithome.com/1/043/220.htm"
-    },
-    {
-      "date": "12-17",
-      "company": "特斯拉",
-      "title": "特斯拉申请加州无人驾驶路测许可，推进 Robotaxi 落地",
-      "source_name": "IT之家",
-      "category": "商业订单",
-      "summary": "IT之家 12 月 17 日消息，特斯拉已向加州申请无人驾驶车辆公共道路测试许可，这是该州推出商业化自动驾驶出租车（Robotaxi）服务漫长监管流程中的第二步。 该申请已提交给加州机动车管理局（DMV），该机构负责监管该州自动驾驶车辆的测试与部署。 DMV 向 TechCrunch 证实特斯拉已提交申请，并表示这是目前唯一正在审核的无人驾驶测试许可。 DM…",
-      "url": "https://www.ithome.com/1/043/219.htm"
-    },
-    {
-      "date": "12-17",
-      "company": "优必选",
-      "title": "物理AI迎资产重估！优必选CFO张钜：人形机器人定价锚转向交付与现金流，价值正回流本体",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "当通用大模型将“思考”的能力商品化，物理世界中精细的“执行”反而成为最稀缺的壁垒。随着模型、成本与资本三条曲线同步逼近商业化阈值，人形机器人正从主题概念蜕变为企业资产负债表上“可配置的劳动力资产”，行业估值逻辑已不可逆转地转向真机交付与经营现金流。12月15日，在深圳举行的格隆汇“全球投资嘉年华·2027”上，优必选首席财务官兼董事会秘书张钜发表了题为《人形…",
-      "url": "https://www.robot-china.com/news/202612/17/97796.html"
-    },
-    {
-      "date": "12-17",
-      "company": "其他",
-      "title": "意优科技携手英飞凌探索新一代机器人关节",
-      "source_name": "中国机器人网",
-      "category": "泛具身产业链",
-      "summary": "12月11日，意优科技与英飞凌科技在上海签署合作备忘录：双方将围绕机器人关节模组，合作优化现有技术方案，加强芯片与关节的系统级协同，攻坚关节功率密度提升与小型化集成；探索定义下一代关节产品，为人形机器人迭代升级筑牢根基。意优科技长期聚焦机器人一体化关节的研发与规模化制造，依托大量项目落地经验，深度把握人形机器人市场的真实需求。一颗关节要做到高功率密度与高动态…",
-      "url": "https://www.robot-china.com/news/202612/17/97806.html"
-    },
-    {
-      "date": "12-17",
-      "company": "其他",
-      "title": "金额9位数！又一机器人巨额收购案落地",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "近日，据多家媒体报道称，德国AI厂商Black Forest Labs已成功收购瑞士机器人创企Mimic，金额多达9位数。 公开资料显示，Mimic成立于2024年，核心团队成员来自谷歌DeepMin",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717135.html"
     }
   ]
 }
