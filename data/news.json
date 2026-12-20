@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:58:41.966814+08:00",
+  "updated": "2026-12-20T11:56:53.190577+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -49,9 +49,9 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 16,
-      "candidates": 3,
-      "core": 2,
+      "entries": 14,
+      "candidates": 2,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 56,
-      "candidates": 12,
-      "core": 2,
+      "entries": 59,
+      "candidates": 15,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -129,9 +129,9 @@
       "error": "",
       "entries": 22,
       "candidates": 21,
-      "core": 8,
+      "core": 9,
       "periphery": 0,
-      "new": 5
+      "new": 6
     },
     {
       "name": "新战略移动机器人",
@@ -170,7 +170,7 @@
       "candidates": 15,
       "core": 6,
       "periphery": 1,
-      "new": 3
+      "new": 4
     },
     {
       "name": "TechCrunch Robotics",
@@ -192,10 +192,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 9,
-      "core": 7,
-      "periphery": 1,
-      "new": 7
+      "candidates": 10,
+      "core": 4,
+      "periphery": 2,
+      "new": 6
     },
     {
       "name": "NVIDIA Robotics",
@@ -240,7 +240,7 @@
   "weekly_report": {
     "start": "12-14",
     "end": "12-20",
-    "generated_at": "2026-12-20T04:58:42.093407+08:00",
+    "generated_at": "2026-12-20T11:56:53.309930+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -268,7 +268,7 @@
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-898890-8120-30717135.html",
           "https://robot.ofweek.com/2026-12/ART-898890-12005-30717214.html",
-          "https://robot.ofweek.com/2026-12/ART-8321205-12005-30717340.html"
+          "https://www.ithome.com/1/044/658.htm"
         ]
       }
     ],
@@ -443,20 +443,6 @@
             "url": "https://www.qbitai.com/2026/12/517693.html",
             "company": "其他",
             "source_name": "量子位"
-          },
-          {
-            "date": "12-17",
-            "title": "Humanoid robot hands face a manufacturing test as production scales",
-            "url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-17",
-            "title": "CreateMe launches robot-made T-shirt without a single stitch",
-            "url": "https://roboticsandautomationnews.com/2026/12/17/createme-launches-robot-made-t-shirt-without-a-single-stitch/108886/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -491,13 +477,6 @@
             "url": "https://www.gongkong.com/news/202612/455889.html",
             "company": "其他",
             "source_name": "中国工控网机器人"
-          },
-          {
-            "date": "12-17",
-            "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-            "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
-            "company": "其他",
-            "source_name": "The Robot Report"
           }
         ]
       },
@@ -505,6 +484,13 @@
         "category": "资本动态",
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
+          {
+            "date": "12-20",
+            "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
+            "url": "https://www.ithome.com/1/044/658.htm",
+            "company": "特斯拉",
+            "source_name": "IT之家"
+          },
           {
             "date": "12-18",
             "title": "奇绩创坛独家投资！前智元机器人研发创具身数据公司「歌渡科技」完成数百万元天使轮融资！",
@@ -546,13 +532,6 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-12005-30717214.html",
             "company": "其他",
             "source_name": "OFweek机器人"
-          },
-          {
-            "date": "12-17",
-            "title": "营收冲10亿！上市公司「博众精工」孵化的机器人企业「灵猴机器人」完成股改",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321204-12003-30717185.html",
-            "company": "行业",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -571,6 +550,27 @@
             "date": "12-19",
             "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
             "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-19",
+            "title": "云深处山猫P50重塑轮足机器人作业边界，树立全地形重载新标杆",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321200-8110-30717471.html",
+            "company": "云深处",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-19",
+            "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
+            "url": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-19",
+            "title": "Astribot to demonstrate cable-driven humanoid robots at CES 2027",
+            "url": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
           },
@@ -663,6 +663,15 @@
   },
   "items": [
     {
+      "date": "12-20",
+      "company": "特斯拉",
+      "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
+      "source_name": "IT之家",
+      "category": "资本动态",
+      "summary": "IT之家 12 月 20 日消息，特斯拉半导体研发工厂的建设规模、人员配置及投资成本正逐渐明朗。这座工厂将为马斯克雄心勃勃的 Terafab 芯片制造计划奠定技术基础。 埃隆 · 马斯克（Elon Musk）最初预计该工厂的建设成本约为 30 亿美元 （IT之家注：现汇率约合 201.41 亿元人民币） ，但据美国得克萨斯州州长格雷格 · 阿博特（Greg…",
+      "url": "https://www.ithome.com/1/044/658.htm"
+    },
+    {
       "date": "12-19",
       "company": "其他",
       "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
@@ -733,6 +742,33 @@
       "category": "行业动态",
       "summary": "Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new cap…",
       "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/"
+    },
+    {
+      "date": "12-19",
+      "company": "云深处",
+      "title": "云深处山猫P50重塑轮足机器人作业边界，树立全地形重载新标杆",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "“跑通巡检刚需的轮足机器人，开始往重载作业深水区下探” 吓坏机器人行业的Skydive真能替代“大脑”？算完账我冷静了 最近，机器人产业关于Skydive的讨论真的是直线飙升。 本来只是OpenAI在12月14日发布了一款人机交互新产品，却有着一股“不讲武德”要创死所有人的劲。 就比如做鼠标键盘的罗技国际，在15日收盘",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321200-8110-30717471.html"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "Tasq CEO identifies five trends in robot training and physical AI for 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Robot developers are likely to place greater emphasis on the quality of training data in 2027 as physical AI systems move from laboratory experiments into working environments, acc…",
+      "url": "https://roboticsandautomationnews.com/2026/12/19/tasq-ceo-identifies-five-trends-in-robot-training-and-physical-ai-for-2027/109072/"
+    },
+    {
+      "date": "12-19",
+      "company": "其他",
+      "title": "Astribot to demonstrate cable-driven humanoid robots at CES 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Chinese robotics company Astribot plans to demonstrate two autonomous manipulation applications at CES 2027, with its T1 humanoid robot playing air hockey against visitors and its…",
+      "url": "https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/"
     },
     {
       "date": "12-18",
@@ -1075,42 +1111,6 @@
       "category": "产品量产",
       "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
       "url": "https://www.qbitai.com/2026/12/517693.html"
-    },
-    {
-      "date": "12-17",
-      "company": "其他",
-      "title": "Humanoid robot hands face a manufacturing test as production scales",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "MISUMI Americas executive Todd Taylor discusses the engineering, manufacturing and service challenges behind dexterous humanoid robot hands.",
-      "url": "https://roboticsandautomationnews.com/2026/12/17/humanoid-robot-hands-face-a-manufacturing-test-as-production-scales/108841/"
-    },
-    {
-      "date": "12-17",
-      "company": "行业",
-      "title": "营收冲10亿！上市公司「博众精工」孵化的机器人企业「灵猴机器人」完成股改",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "具身涌现获悉，12月11日，苏州灵猴机器人完成股份制改造。 股改常被读作上市的发令枪，这一步只解决公司形式和治理架构的合规，不等于上市已经启动。更耐人寻味的细节藏在股权结构里。过去两年，博众精工把持股",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321204-12003-30717185.html"
-    },
-    {
-      "date": "12-17",
-      "company": "其他",
-      "title": "CreateMe launches robot-made T-shirt without a single stitch",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "CreateMe Technologies has introduced its first direct-to-consumer T-shirt, assembled by robots using adhesive bonding instead of conventional sewing. The black crewneck costs $75 a…",
-      "url": "https://roboticsandautomationnews.com/2026/12/17/createme-launches-robot-made-t-shirt-without-a-single-stitch/108886/"
-    },
-    {
-      "date": "12-17",
-      "company": "其他",
-      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-      "source_name": "The Robot Report",
-      "category": "商业订单",
-      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/"
     }
   ]
 }
