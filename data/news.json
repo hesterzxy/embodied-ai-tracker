@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:41:18.075447+08:00",
+  "updated": "2026-12-23T06:49:42.353172+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -37,10 +37,10 @@
       "attempts": 1,
       "error": "",
       "entries": 18,
-      "candidates": 13,
-      "core": 5,
+      "candidates": 14,
+      "core": 6,
       "periphery": 0,
-      "new": 5
+      "new": 2
     },
     {
       "name": "钛媒体",
@@ -66,7 +66,7 @@
       "candidates": 2,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "InfoQ",
@@ -89,7 +89,7 @@
       "attempts": 1,
       "error": "",
       "entries": 60,
-      "candidates": 19,
+      "candidates": 15,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 53,
       "periphery": 5,
-      "new": 20
+      "new": 17
     },
     {
       "name": "甲子光年",
@@ -131,7 +131,7 @@
       "candidates": 21,
       "core": 5,
       "periphery": 0,
-      "new": 4
+      "new": 1
     },
     {
       "name": "新战略移动机器人",
@@ -192,9 +192,9 @@
       "error": "",
       "entries": 15,
       "candidates": 10,
-      "core": 4,
+      "core": 5,
       "periphery": 2,
-      "new": 4
+      "new": 5
     },
     {
       "name": "NVIDIA Robotics",
@@ -231,7 +231,7 @@
       "error": "",
       "entries": 75,
       "candidates": 70,
-      "core": 20,
+      "core": 19,
       "periphery": 10,
       "new": 3
     }
@@ -239,9 +239,9 @@
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-22T21:41:18.157965+08:00",
+    "generated_at": "2026-12-23T06:49:42.486677+08:00",
     "mode": "local",
-    "item_count": 24,
+    "item_count": 27,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
@@ -386,6 +386,13 @@
             "source_name": "OFweek机器人"
           },
           {
+            "date": "12-22",
+            "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+            "url": "https://www.qbitai.com/2026/12/518852.html",
+            "company": "其他",
+            "source_name": "量子位"
+          },
+          {
             "date": "12-21",
             "title": "人形机器人完全自主雏形曝光！英伟达重磅发布SuperSONIC",
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30717633.html",
@@ -463,6 +470,26 @@
             "date": "12-21",
             "title": "Exclusive: World’s largest lidar maker Hesai on building the infrastructure for physical AI",
             "url": "https://roboticsandautomationnews.com/2026/12/21/exclusive-worlds-largest-lidar-maker-hesai-on-building-the-infrastructure-for-physical-ai/109196/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          }
+        ]
+      },
+      {
+        "category": "泛具身产业链",
+        "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
+        "items": [
+          {
+            "date": "12-22",
+            "title": "Human brain rapidly adapts to sensory feedback from an extra robotic thumb",
+            "url": "https://roboticsandautomationnews.com/2026/12/22/human-brain-rapidly-adapts-to-sensory-feedback-from-an-extra-robotic-thumb/109261/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-22",
+            "title": "Gausium rolls out cleaning robots across 1,300 more Tesco Express stores",
+            "url": "https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
           }
@@ -569,6 +596,33 @@
       "category": "产品量产",
       "summary": "摘要：日特三笔累计239亿日元绕线机订单交货北美，加上特斯拉此前布局德国机床厂，上游设备正在替整机厂提前买单。绕线机和工业母机同时吃紧，说明人形机器人量产真正的瓶颈是制造底盘，业绩兑现要等到2028财",
       "url": "https://robot.ofweek.com/2026-12/ART-8321206-8460-30717781.html"
+    },
+    {
+      "date": "12-22",
+      "company": "其他",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "source_name": "量子位",
+      "category": "产品量产",
+      "summary": "12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台。Litchi World 由编程智能体（Coding Agent）参与构建训练环境、扩展物理机制，以人的观察与反馈确定建模方向，通过真实测量校准模型，并以独立的真机试验检验训练结果。 机器人学习真实操作，需要训…",
+      "url": "https://www.qbitai.com/2026/12/518852.html"
+    },
+    {
+      "date": "12-22",
+      "company": "其他",
+      "title": "Human brain rapidly adapts to sensory feedback from an extra robotic thumb",
+      "source_name": "Robotics & Automation News",
+      "category": "泛具身产业链",
+      "summary": "Researchers at the University of Cambridge have found that people can quickly learn to interpret physical sensations transmitted through an extra robotic digit, even when the devic…",
+      "url": "https://roboticsandautomationnews.com/2026/12/22/human-brain-rapidly-adapts-to-sensory-feedback-from-an-extra-robotic-thumb/109261/"
+    },
+    {
+      "date": "12-22",
+      "company": "其他",
+      "title": "Gausium rolls out cleaning robots across 1,300 more Tesco Express stores",
+      "source_name": "Robotics & Automation News",
+      "category": "泛具身产业链",
+      "summary": "Gausium is introducing its Mira autonomous floor-cleaning robots at 1,300 Tesco Express stores in the UK, in partnership with its British distributor ICE. The robot manufacturer co…",
+      "url": "https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/"
     },
     {
       "date": "12-21",
@@ -893,33 +947,6 @@
       "category": "产品量产",
       "summary": "IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！” IT之家注意到，众…",
       "url": "https://www.ithome.com/1/044/525.htm"
-    },
-    {
-      "date": "12-19",
-      "company": "其他",
-      "title": "奔赴「万物生」时代！5 年 30 亿生态扶持，北京人形引领具身智能进入生态发展新纪元",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "2026 年 12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心盛大启幕。当前具身智能已迈入生态化发展阶段，开源开放已成行业共识，但技术栈割裂、产学研传导断层、深层能力开放不足、统一标准缺失，仍是制约产业走向成熟的共性卡点。正如一百多年前真正点亮世界的不是单只灯泡，而是支撑全民用电的珍珠街电网，具身智…",
-      "url": "https://www.robot-china.com/news/202612/19/97824.html"
-    },
-    {
-      "date": "12-19",
-      "company": "其他",
-      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验…",
-      "url": "https://www.ithome.com/1/044/595.htm"
-    },
-    {
-      "date": "12-19",
-      "company": "其他",
-      "title": "Bessemer Venture Partners identifies three physical AI and robotics trends for 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Venture capital firm Bessemer Venture Partners sees 2027 as a pivotal year for physical artificial intelligence and robotics, as companies seek to move beyond demonstrating new cap…",
-      "url": "https://roboticsandautomationnews.com/2026/12/19/bessemer-venture-partners-identifies-three-physical-ai-and-robotics-trends-for-2027/109032/"
     }
   ]
 }
