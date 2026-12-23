@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:49:42.353172+08:00",
+  "updated": "2026-12-23T13:04:06.841884+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 2,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "36氪",
@@ -49,8 +49,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
-      "candidates": 3,
+      "entries": 13,
+      "candidates": 2,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -63,10 +63,10 @@
       "attempts": 1,
       "error": "",
       "entries": 18,
-      "candidates": 2,
-      "core": 1,
+      "candidates": 3,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "InfoQ",
@@ -88,11 +88,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
-      "candidates": 15,
-      "core": 0,
+      "entries": 59,
+      "candidates": 18,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "中国机器人网",
@@ -103,8 +103,8 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 53,
-      "periphery": 5,
+      "core": 54,
+      "periphery": 4,
       "new": 17
     },
     {
@@ -118,7 +118,7 @@
       "candidates": 14,
       "core": 10,
       "periphery": 2,
-      "new": 3
+      "new": 2
     },
     {
       "name": "OFweek机器人",
@@ -128,10 +128,10 @@
       "attempts": 1,
       "error": "",
       "entries": 22,
-      "candidates": 21,
-      "core": 5,
-      "periphery": 0,
-      "new": 1
+      "candidates": 20,
+      "core": 8,
+      "periphery": 1,
+      "new": 6
     },
     {
       "name": "新战略移动机器人",
@@ -157,7 +157,7 @@
       "candidates": 26,
       "core": 9,
       "periphery": 3,
-      "new": 4
+      "new": 2
     },
     {
       "name": "The Robot Report",
@@ -192,9 +192,9 @@
       "error": "",
       "entries": 15,
       "candidates": 10,
-      "core": 5,
-      "periphery": 2,
-      "new": 5
+      "core": 9,
+      "periphery": 1,
+      "new": 10
     },
     {
       "name": "NVIDIA Robotics",
@@ -239,26 +239,26 @@
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-23T06:49:42.486677+08:00",
+    "generated_at": "2026-12-23T13:04:06.895173+08:00",
     "mode": "local",
-    "item_count": 27,
+    "item_count": 35,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，摘要：日特三笔累计239亿日元绕线机订单交货北美，加上特斯拉此前布局德国机床厂，上游设备正在替整机厂提前买单；12月18日上午，广东具身智能应用场景揭榜巡回大赛暨第三届珠海国际灵巧操作挑战赛总结大会在珠海国际会展中心举行。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，摘要：日特三笔累计239亿日元绕线机订单交货北美，加上特斯拉此前布局德国机床厂，上游设备正在替整机厂提前买单；这是思维AI社的第203篇原创 全文约1326字，阅读时长预计4分钟 开源证券发布了一份灵巧手深度报告，核心判断有两面：产品迭代和供应链商业化都在加速，国内已有部分企业拿到量产定点或实现批量交付；但灵。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
           "https://robot.ofweek.com/2026-12/ART-8321206-8460-30717781.html",
-          "https://www.robot-china.com/news/202612/21/97829.html",
-          "https://www.robot-china.com/news/202612/22/97846.html"
+          "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718008.html",
+          "https://robot.ofweek.com/2026-12/ART-8321204-8120-30718003.html"
         ]
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，12月21日，人工智能企业紫东太初发布并开源面向物理世界理解与长程机器人操作的多模态具身基座模型ZDTaichu5.；作者｜吴优 编辑｜董子博 -19日，第九届 GAIR 全球人工智能与机器人大会在深圳·前海华侨城 JW 万豪酒店举行，本届主题为「AIR 十年之约」。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，近日，全球知名AI 学术平台 alphaXiv发布《The Top 100 AI Papers in 2026》，从年度研究中遴选出百篇代表性成果；12月21日，人工智能企业紫东太初发布并开源面向物理世界理解与长程机器人操作的多模态具身基座模型ZDTaichu5.。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
+          "https://www.robot-china.com/news/202612/23/97849.html",
           "https://www.robot-china.com/news/202612/21/97834.html",
-          "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html",
-          "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html"
+          "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html"
         ]
       },
       {
@@ -274,6 +274,13 @@
         "category": "技术突破",
         "summary": "技术侧主线集中在世界模型、VLA、触觉感知和真机评测，判断标准正在从概念发布转向真实任务中的数据闭环和成功率。",
         "items": [
+          {
+            "date": "12-23",
+            "title": "IEEE冯诺依曼奖得主点赞的中国世界模型！",
+            "url": "https://www.robot-china.com/news/202612/23/97849.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-22",
             "title": "地平线苏治中：如何做好端侧具身智能",
@@ -301,6 +308,13 @@
             "url": "https://www.robot-china.com/news/202612/22/97840.html",
             "company": "其他",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-22",
+            "title": "SynapX to showcase dexterous robotic hand and robot learning technologies at CES 2027",
+            "url": "https://roboticsandautomationnews.com/2026/12/22/synapx-to-showcase-dexterous-robotic-hand-and-robot-learning-technologies-at-ces-2027/109310/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-21",
@@ -350,6 +364,27 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-23",
+            "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
+            "url": "https://www.ithome.com/1/046/094.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-23",
+            "title": "开源证券：灵巧手正在交付，但真正的量产关还在工厂",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718008.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-23",
+            "title": "RoboSense to unveil 3D spatial perception camera for robot learning at CES 2027",
+            "url": "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/109329/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
           {
             "date": "12-22",
             "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
@@ -413,6 +448,13 @@
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
           {
+            "date": "12-23",
+            "title": "北京农业特种机器人研发商，拿下超亿元三年订单！",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321204-8120-30718003.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
+          {
             "date": "12-22",
             "title": "「机器人+」多场景复购、单店月流水20万、出海全链路跑通：智平方的商业化账本，不止一页",
             "url": "https://www.robot-china.com/news/202612/22/97846.html",
@@ -438,6 +480,20 @@
         "category": "行业动态",
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
+          {
+            "date": "12-23",
+            "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+            "url": "https://www.ithome.com/1/046/038.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-23",
+            "title": "The Vitamin Shoppe selects Robust.AI robots for warehouse automation",
+            "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/",
+            "company": "其他",
+            "source_name": "Robotics & Automation News"
+          },
           {
             "date": "12-22",
             "title": "因时科技与信度启源达成战略合作，共探灵巧手智能化新路径",
@@ -498,6 +554,69 @@
     ]
   },
   "items": [
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 23 日消息，加速进化 BOOSTER 1 人形机器人今日官宣开启预售，预售定金 99 元可抵 4,099 元。 BOOSTER 1 是一款定位家庭陪伴与日常互动的人形机器人，采用圆润织物机身， 身高 95cm，重量 15kg，全身拥有 23 个自由度 。 BOOSTER 1 配备拟态表情屏、双目相机感知，拥有家庭成员专属记忆，支持陪伴式…",
+      "url": "https://www.ithome.com/1/046/094.htm"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 23 日消息，软银与日本建筑企业大和房屋工业（Daiwa House Industry）已启动联合测试，尝试让日本本土制造的人形机器人承担传统上需要人工完成的建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。 两家公司于当地时间 12 月 22 日正式启动了该项目，计划结合计算机仿真和人工远程操控收集作业数据，以此训练 AI 模型…",
+      "url": "https://www.ithome.com/1/046/038.htm"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "IEEE冯诺依曼奖得主点赞的中国世界模型！",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "近日，全球知名AI 学术平台 alphaXiv发布《The Top 100 AI Papers in 2026》，从年度研究中遴选出百篇代表性成果。子午线通用物理 AI 基座模型 Orca 的技术报告《Orca: The World is in Your Mind》入选其中，成为世界模型方向全球仅 9 项代表性成果之一，也是其中唯一一项由中国机构担任第一署名…",
+      "url": "https://www.robot-china.com/news/202612/23/97849.html"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "开源证券：灵巧手正在交付，但真正的量产关还在工厂",
+      "source_name": "OFweek机器人",
+      "category": "产品量产",
+      "summary": "这是思维AI社的第203篇原创 全文约1326字，阅读时长预计4分钟 开源证券发布了一份灵巧手深度报告，核心判断有两面：产品迭代和供应链商业化都在加速，国内已有部分企业拿到量产定点或实现批量交付；但灵",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718008.html"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "北京农业特种机器人研发商，拿下超亿元三年订单！",
+      "source_name": "OFweek机器人",
+      "category": "商业订单",
+      "summary": "近日，麦麦科技集团旗下广西麦麦数智科技有限公司联合集团海外团队，与潘特佩CDL（泰国）有限公司围绕泰国榴莲产业链智能化升级达成合作，覆盖榴莲智能分拣机器人与榴莲产业链AI模型技术服务两大领域，三年累计",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321204-8120-30718003.html"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "RoboSense to unveil 3D spatial perception camera for robot learning at CES 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "产品量产",
+      "summary": "Chinese sensor company RoboSense plans to unveil a new generation of its Space Camera at CES 2027, targeting the collection of spatial data for robot learning and the perception of…",
+      "url": "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/109329/"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "The Vitamin Shoppe selects Robust.AI robots for warehouse automation",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "The Vitamin Shoppe has selected collaborative mobile robots from Robust.AI to help expand order fulfillment capacity at the health and wellness retailer’s distribution center in Ar…",
+      "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/"
+    },
     {
       "date": "12-22",
       "company": "其他",
@@ -623,6 +742,15 @@
       "category": "泛具身产业链",
       "summary": "Gausium is introducing its Mira autonomous floor-cleaning robots at 1,300 Tesco Express stores in the UK, in partnership with its British distributor ICE. The robot manufacturer co…",
       "url": "https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/"
+    },
+    {
+      "date": "12-22",
+      "company": "其他",
+      "title": "SynapX to showcase dexterous robotic hand and robot learning technologies at CES 2027",
+      "source_name": "Robotics & Automation News",
+      "category": "技术突破",
+      "summary": "SynapX, a Beijing-based physical AI company, is to make its CES debut in Las Vegas in January with three technologies designed to help robots learn and perform complex manipulation…",
+      "url": "https://roboticsandautomationnews.com/2026/12/22/synapx-to-showcase-dexterous-robotic-hand-and-robot-learning-technologies-at-ces-2027/109310/"
     },
     {
       "date": "12-21",
@@ -875,78 +1003,6 @@
       "category": "行业动态",
       "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制",
       "url": "https://www.qbitai.com/2026/12/518015.html"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "Nexxis raises A$10.5 million to expand industrial inspection robotics business",
-      "source_name": "Robotics & Automation News",
-      "category": "资本动态",
-      "summary": "Australian industrial robotics company Nexxis has raised A$10.5 million (approximately US$6.8 million) to expand its fleet of inspection and maintenance robots, increase manufactur…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/nexxis-raises-a10-5-million-to-expand-industrial-inspection-robotics-business/109171/"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "Locus Robotics expects purpose-built robots to outperform humanoids in warehouses in 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Locus Robotics expects specialized mobile robots and coordinated automation systems to deliver greater operational value than humanoid robots in warehouses in 2027. In its annual w…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/locus-robotics-expects-purpose-built-robots-to-outperform-humanoids-in-warehouses-in-2027/109170/"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "Five predictions for physical AI and autonomous driving in 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Greater transparency about training data, smaller robot models and new ways of measuring the performance of autonomous vehicles could characterize the development of physical AI in…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/five-predictions-for-physical-ai-and-autonomous-driving-in-2027/109134/"
-    },
-    {
-      "date": "12-19",
-      "company": "其他",
-      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-      "source_name": "钛媒体",
-      "category": "商业订单",
-      "summary": "2026年12月16日，火山引擎上海FORCE原动力大会发布豆包座舱助手双擎版，首次将豆包大模型部署到车载端侧，并与升级后的云端引擎协同工作；AIVA品牌首款车型AIVA ME7成为首搭车型，其“AI 默契座舱”同步首秀。 在新能源汽车竞争白热化、智能化配置加速同质化的当下，AIVA ME7在12月21日技术发布会前打出“端侧大模型+端云双引擎”，集中展示座…",
-      "url": "https://www.tmtpost.com/8246158.html"
-    },
-    {
-      "date": "12-19",
-      "company": "特斯拉",
-      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。 目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服…",
-      "url": "https://www.ithome.com/1/044/407.htm"
-    },
-    {
-      "date": "12-19",
-      "company": "其他",
-      "title": "人形机器人跑一场马拉松，能改进技术上千项",
-      "source_name": "钛媒体",
-      "category": "技术突破",
-      "summary": "2027年人形机器人半程马拉松拟定于4月18日举办。今年已经跑出“超人”之速的人形机器人，明年能跑出什么亮点？又如何从赛场“跑”向工厂？ 12月19日，北京人形机器人创新中心总经理熊友军在接受北京日报客户端记者采访时提到，一次马拉松比赛下来，团队改进的技术上千项。等机器人走下赛场进工厂，故障自然就减少了。 今年跟工厂客户打交道，熊友军能明显感觉到需求变了：以…",
-      "url": "https://www.tmtpost.com/8246636.html"
-    },
-    {
-      "date": "12-19",
-      "company": "其他",
-      "title": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "source_name": "钛媒体",
-      "category": "产品量产",
-      "summary": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
-      "url": "https://www.tmtpost.com/8246516.html"
-    },
-    {
-      "date": "12-19",
-      "company": "众擎机器人",
-      "title": "全球首例！众擎量产版人形机器人 T800 完成三周空翻特技",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 19 日消息，众擎机器人今日宣布，量产版人形机器人 T800 成功完成全球首例三周空翻特技。 众擎机器人创始人兼 CEO 赵同阳也在朋友圈转发了这段视频，并配文称：“又一个记录哈，众擎 T800 1.73 米，75-80 公斤，原地空翻三圈！1080 度，全球无第二家。比液压强悍多了，人类是不可能做到滴，颤抖吧人类！” IT之家注意到，众…",
-      "url": "https://www.ithome.com/1/044/525.htm"
     }
   ]
 }
