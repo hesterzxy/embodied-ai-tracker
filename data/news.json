@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:04:06.841884+08:00",
+  "updated": "2026-12-23T21:16:09.222308+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 2,
       "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "36氪",
@@ -36,11 +36,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
-      "candidates": 14,
-      "core": 6,
+      "entries": 17,
+      "candidates": 12,
+      "core": 5,
       "periphery": 0,
-      "new": 2
+      "new": 3
     },
     {
       "name": "钛媒体",
@@ -49,11 +49,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 13,
+      "entries": 17,
       "candidates": 2,
-      "core": 0,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "爱范儿",
@@ -75,11 +75,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 20,
-      "candidates": 0,
-      "core": 0,
+      "entries": 19,
+      "candidates": 3,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "IT之家",
@@ -89,7 +89,7 @@
       "attempts": 1,
       "error": "",
       "entries": 59,
-      "candidates": 18,
+      "candidates": 17,
       "core": 2,
       "periphery": 0,
       "new": 2
@@ -105,7 +105,7 @@
       "candidates": 80,
       "core": 54,
       "periphery": 4,
-      "new": 17
+      "new": 18
     },
     {
       "name": "甲子光年",
@@ -131,7 +131,7 @@
       "candidates": 20,
       "core": 8,
       "periphery": 1,
-      "new": 6
+      "new": 4
     },
     {
       "name": "新战略移动机器人",
@@ -149,15 +149,14 @@
     {
       "name": "中国工控网机器人",
       "type": "html",
-      "fetched": true,
-      "parsed": true,
-      "attempts": 1,
-      "error": "",
-      "entries": 26,
-      "candidates": 26,
-      "core": 9,
-      "periphery": 3,
-      "new": 2
+      "fetched": false,
+      "attempts": 3,
+      "error": "URLError: <urlopen error timed out>",
+      "entries": 0,
+      "candidates": 0,
+      "core": 0,
+      "periphery": 0,
+      "new": 0
     },
     {
       "name": "The Robot Report",
@@ -194,7 +193,7 @@
       "candidates": 10,
       "core": 9,
       "periphery": 1,
-      "new": 10
+      "new": 7
     },
     {
       "name": "NVIDIA Robotics",
@@ -230,8 +229,8 @@
       "attempts": 1,
       "error": "",
       "entries": 75,
-      "candidates": 70,
-      "core": 19,
+      "candidates": 71,
+      "core": 20,
       "periphery": 10,
       "new": 3
     }
@@ -239,9 +238,9 @@
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-23T13:04:06.895173+08:00",
+    "generated_at": "2026-12-23T21:16:09.297673+08:00",
     "mode": "local",
-    "item_count": 35,
+    "item_count": 42,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
@@ -280,6 +279,20 @@
             "url": "https://www.robot-china.com/news/202612/23/97849.html",
             "company": "其他",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-23",
+            "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+            "url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article",
+            "company": "其他",
+            "source_name": "InfoQ"
+          },
+          {
+            "date": "12-23",
+            "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
+            "url": "https://www.ithome.com/1/046/362.htm",
+            "company": "其他",
+            "source_name": "IT之家"
           },
           {
             "date": "12-22",
@@ -386,6 +399,13 @@
             "source_name": "Robotics & Automation News"
           },
           {
+            "date": "12-23",
+            "title": "OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则",
+            "url": "https://www.tmtpost.com/8250679.html",
+            "company": "OpenAI",
+            "source_name": "钛媒体"
+          },
+          {
             "date": "12-22",
             "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
             "url": "https://www.qbitai.com/2026/12/518693.html",
@@ -455,6 +475,20 @@
             "source_name": "OFweek机器人"
           },
           {
+            "date": "12-23",
+            "title": "卡尔动力韦峻青：日均“真无人”里程过万公里，才是Robotruck商业化的起点",
+            "url": "https://www.tmtpost.com/8250515.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-23",
+            "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+            "url": "https://www.ithome.com/1/046/462.htm",
+            "company": "宇树科技",
+            "source_name": "IT之家"
+          },
+          {
             "date": "12-22",
             "title": "「机器人+」多场景复购、单店月流水20万、出海全链路跑通：智平方的商业化账本，不止一页",
             "url": "https://www.robot-china.com/news/202612/22/97846.html",
@@ -493,6 +527,13 @@
             "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
+          },
+          {
+            "date": "12-23",
+            "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+            "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
+            "company": "Figure",
+            "source_name": "InfoQ"
           },
           {
             "date": "12-22",
@@ -535,6 +576,13 @@
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
+          {
+            "date": "12-23",
+            "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+            "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html",
+            "company": "其他",
+            "source_name": "雷峰网"
+          },
           {
             "date": "12-22",
             "title": "Human brain rapidly adapts to sensory feedback from an extra robotic thumb",
@@ -616,6 +664,69 @@
       "category": "行业动态",
       "summary": "The Vitamin Shoppe has selected collaborative mobile robots from Robust.AI to help expand order fulfillment capacity at the health and wellness retailer’s distribution center in Ar…",
       "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
+      "source_name": "雷峰网",
+      "category": "泛具身产业链",
+      "summary": "12月23日，记者获悉，凌迪科技（Style3D）嵌入Newton的物理仿真引擎SolverStyle3D 迎来了重大升级，全面支持机器人场景的仿真——提供了一套全新的刚体-柔体双向耦合的求解器方案。开发者可以在Newton中搭建机器人训练场景，调用凌迪的引擎，计算机器人接触布料、软体等物品时的运动和形变。 凌迪在开源文档中公布了一段仿真示例，一台机械臂夹住…",
+      "url": "https://www.leiphone.com/category/industrynews/J1mJ1VcyYEcJftVh.html"
+    },
+    {
+      "date": "12-23",
+      "company": "OpenAI",
+      "title": "OpenAI 推出Voyager 计划，GPT-Ada正改变具身智能的竞争规则",
+      "source_name": "钛媒体",
+      "category": "产品量产",
+      "summary": "12 月 21 日， OpenAI 发布了一项名为 Voyager 的计划， 同时发布了 模型 GPT-Ada ， 涵盖 芯片设计、算子优化、动画与游戏、机器人、物理工程、预测、软件工程 等能力 。 从官方表述看， 从写代码到 设计 芯片，从做动画到控机器人，几乎横扫了数字世界与物理世界。 最值得关注的是，关于 机器人 的部分，它是这么说的： “ 用我们的实…",
+      "url": "https://www.tmtpost.com/8250679.html"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "卡尔动力韦峻青：日均“真无人”里程过万公里，才是Robotruck商业化的起点",
+      "source_name": "钛媒体",
+      "category": "商业订单",
+      "summary": "“只有后车真正具有主驾无人的能力，达到实现1:2的人车比，并且依靠 L4 实现常态化收费运营，才称得上“真无人”，而“真无人”才是 Robotruck 商业化的起点。”——韦峻青",
+      "url": "https://www.tmtpost.com/8250515.html"
+    },
+    {
+      "date": "12-23",
+      "company": "Figure",
+      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+      "source_name": "InfoQ",
+      "category": "行业动态",
+      "summary": "Figure AI 建成全球首个人形机器人规模化闭环训练设施 The Loop，400 台 Figure 03 在统一厨房场景中持续执行洗碗任务，每5分钟基于真实失败经验微调模型并全量同步。 该设施聚焦具身智能核心瓶颈：物理世界中从失败中高效学习并规模化泛化。 Helix 3 模型被内部评估为“两岁认知水平配成人躯体”，凸显感知-动作协同的断层。 适合具身智…",
+      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+      "source_name": "InfoQ",
+      "category": "技术突破",
+      "summary": "大模型正从多模态能力拼接转向原生多模态，强调在统一语义空间中实现跨模态联合推理与生成",
+      "url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article"
+    },
+    {
+      "date": "12-23",
+      "company": "宇树科技",
+      "title": "宇树 G1-D 双臂人形机器人在汽配产线落地，承担多个工件上料与下料作业",
+      "source_name": "IT之家",
+      "category": "商业订单",
+      "summary": "IT之家 12 月 23 日消息，宇树科技今日宣布，前段时间，宇树科技成功将 G1-D 双臂人形机器人 部署到汽配工厂，承担汽车零部件生产中的 多任务多个工件上料与下料作业 。 官方表示，针对汽配生产中工件形态多、换产调试时间紧的特点，宇树科技依托 自研具身模型能力及具身工业解决方案 ， 在上下料技能跨工位复用方面取得突破 。结合少量数采数据和仿真与真机自进…",
+      "url": "https://www.ithome.com/1/046/462.htm"
+    },
+    {
+      "date": "12-23",
+      "company": "其他",
+      "title": "八部门：支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目",
+      "source_name": "IT之家",
+      "category": "技术突破",
+      "summary": "IT之家 12 月 23 日消息，国家发展改革委官网 12 月 22 日发布公告，经国务院同意，近日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局联合印发《 关于完善民营企业参与国家重大项目建设长效机制的实施方案 》（以下简称《实施方案》）。 《实施方案》要求，坚持“两个毫不动摇”，坚持平等对待、公平竞争…",
+      "url": "https://www.ithome.com/1/046/362.htm"
     },
     {
       "date": "12-22",
@@ -940,69 +1051,6 @@
       "category": "产品量产",
       "summary": "IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。 IT之家从原报道获悉，施崇棠称华硕将推出 AI 智能体 PC，并持续扩大 ROG 电竞品牌。在商用 PC 方面，公司近期推出多项创新工具，作为提升市场…",
       "url": "https://www.ithome.com/1/044/824.htm"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "Punky Tiger Labs demonstrates humanoid robot with persistent memory",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Punky Tiger Labs, an artificial intelligence software developer based in Burbank, California, has demonstrated a humanoid robot running its ELIOT software with the ability to retai…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/"
-    },
-    {
-      "date": "12-20",
-      "company": "Agility Robotics",
-      "title": "Agility Robotics to demonstrate next-generation Digit humanoid at CES",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Agility Robotics plans to give the public its first in-person look at the next generation of its Digit humanoid robot at CES 2027 in Las Vegas. Digit 5 was first announced in Septe…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/agility-robotics-to-demonstrate-next-generation-digit-humanoid-at-ces/109122/"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "Ulupia to unveil flying robotic companion at CES 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "Consumer robotics company Ulupia plans to introduce Orbi, an AI-powered flying robotic companion designed for use in the home, at CES 2027 in Las Vegas. The Shenzhen-based company…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "X-Humanoid unveils TianYi 3.0 wheeled humanoid robot in Beijing",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "X-Humanoid, also known as the Beijing Humanoid Robot Innovation Center, has introduced its TianYi 3.0 robot at the company’s Global Ecosystem Partner Conference in Beijing. The Dec…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/"
-    },
-    {
-      "date": "12-20",
-      "company": "智元机器人",
-      "title": "Agibot demonstrates five robots for logistics, cleaning and inspection at GITEX",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Agibot has revealed details of five robots it demonstrated at GITEX Global in Dubai, presenting applications in logistics, visitor services, cleaning and facility inspection. In a…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/agibot-demonstrates-five-robots-for-logistics-cleaning-and-inspection-at-gitex/109099/"
-    },
-    {
-      "date": "12-20",
-      "company": "其他",
-      "title": "LG and Seoul National University to establish physical AI research laboratories",
-      "source_name": "Robotics & Automation News",
-      "category": "技术突破",
-      "summary": "LG Electronics and Seoul National University are planning two research facilities to develop and test the technologies that will enable robots to operate in homes and other everyda…",
-      "url": "https://roboticsandautomationnews.com/2026/12/20/lg-and-seoul-national-university-to-establish-physical-ai-research-laboratories/109097/"
-    },
-    {
-      "date": "12-20",
-      "company": "优必选",
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "source_name": "量子位",
-      "category": "行业动态",
-      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制",
-      "url": "https://www.qbitai.com/2026/12/518015.html"
     }
   ]
 }
