@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:57:17.632545+08:00",
+  "updated": "2026-12-25T21:13:42.699106+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,10 +11,10 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 3,
-      "core": 3,
+      "candidates": 2,
+      "core": 2,
       "periphery": 0,
-      "new": 1
+      "new": 2
     },
     {
       "name": "36氪",
@@ -48,11 +48,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 14,
-      "candidates": 1,
-      "core": 1,
+      "entries": 19,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -75,10 +75,10 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 1,
-      "core": 0,
+      "candidates": 2,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "IT之家",
@@ -87,8 +87,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 59,
-      "candidates": 19,
+      "entries": 58,
+      "candidates": 17,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -102,9 +102,9 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 53,
-      "periphery": 4,
-      "new": 17
+      "core": 54,
+      "periphery": 3,
+      "new": 18
     },
     {
       "name": "甲子光年",
@@ -127,10 +127,10 @@
       "attempts": 1,
       "error": "",
       "entries": 22,
-      "candidates": 21,
+      "candidates": 20,
       "core": 7,
       "periphery": 0,
-      "new": 3
+      "new": 0
     },
     {
       "name": "新战略移动机器人",
@@ -155,8 +155,8 @@
       "entries": 26,
       "candidates": 26,
       "core": 9,
-      "periphery": 3,
-      "new": 0
+      "periphery": 5,
+      "new": 4
     },
     {
       "name": "The Robot Report",
@@ -238,7 +238,7 @@
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-25T12:57:17.739048+08:00",
+    "generated_at": "2026-12-25T21:13:42.805956+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -253,11 +253,11 @@
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，近日，全球知名AI 学术平台 alphaXiv发布《The Top 100 AI Papers in 2026》，从年度研究中遴选出百篇代表性成果；将大语言模型领域的强化学习方法，用到机器人操作上。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，近日，全球知名AI 学术平台 alphaXiv发布《The Top 100 AI Papers in 2026》，从年度研究中遴选出百篇代表性成果；近期，浙江瑞晟智能科技股份有限公司正式发布纺服行业垂类工业智能体产品超麦Agent，包含基于实绩大数据学习的AI排程智能体、基于行业垂类算法模型的AI排车智能体（麦点兵）、基于大语言模型的数字员工智能体。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
           "https://www.robot-china.com/news/202612/23/97849.html",
-          "https://www.qbitai.com/2026/12/519232.html",
-          "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html"
+          "https://www.robot-china.com/news/202612/25/97879.html",
+          "https://www.qbitai.com/2026/12/519232.html"
         ]
       },
       {
@@ -280,6 +280,27 @@
             "url": "https://www.tmtpost.com/8249409.html",
             "company": "其他",
             "source_name": "钛媒体"
+          },
+          {
+            "date": "12-25",
+            "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+            "url": "https://www.qbitai.com/2026/12/519501.html",
+            "company": "其他",
+            "source_name": "量子位"
+          },
+          {
+            "date": "12-25",
+            "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+            "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+            "company": "其他",
+            "source_name": "InfoQ"
+          },
+          {
+            "date": "12-25",
+            "title": "瑞晟智能端侧大模型与具身智能，领航服装制造新范式",
+            "url": "https://www.robot-china.com/news/202612/25/97879.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
           },
           {
             "date": "12-24",
@@ -329,27 +350,6 @@
             "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
             "company": "其他",
             "source_name": "雷峰网"
-          },
-          {
-            "date": "12-22",
-            "title": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
-            "url": "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html",
-            "company": "其他",
-            "source_name": "雷峰网"
-          },
-          {
-            "date": "12-22",
-            "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
-            "url": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
-            "company": "其他",
-            "source_name": "雷峰网"
-          },
-          {
-            "date": "12-22",
-            "title": "丝路视觉携手湖北人形机器人创新中心达成战略合作，前瞻布局具身智能训练赛道",
-            "url": "https://www.robot-china.com/news/202612/22/97840.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -361,6 +361,13 @@
             "date": "12-25",
             "title": "眸深发布原生统一架构的具身模型MotionBrain1.0",
             "url": "https://www.robot-china.com/news/202612/25/97867.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-25",
+            "title": "2吨级！韩国超大型人形机器人亮相，双臂可举600公斤",
+            "url": "https://www.robot-china.com/news/202612/25/97871.html",
             "company": "其他",
             "source_name": "中国机器人网"
           },
@@ -447,20 +454,6 @@
             "url": "https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html",
             "company": "其他",
             "source_name": "雷峰网"
-          },
-          {
-            "date": "12-22",
-            "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-            "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
-            "company": "其他",
-            "source_name": "爱范儿"
-          },
-          {
-            "date": "12-22",
-            "title": "打通具身智能数据入手，灵心巧手发布新一代高精度电磁追踪手套Linker ETG",
-            "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717908.html",
-            "company": "其他",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -474,6 +467,13 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30718365.html",
             "company": "宇树科技",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-25",
+            "title": "从机器人技术创新到整机落地 这届开发者成果亮眼",
+            "url": "https://www.robot-china.com/news/202612/25/97876.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
           },
           {
             "date": "12-23",
@@ -502,13 +502,6 @@
             "url": "https://www.qbitai.com/2026/12/519073.html",
             "company": "其他",
             "source_name": "量子位"
-          },
-          {
-            "date": "12-22",
-            "title": "「机器人+」多场景复购、单店月流水20万、出海全链路跑通：智平方的商业化账本，不止一页",
-            "url": "https://www.robot-china.com/news/202612/22/97846.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -549,6 +542,13 @@
             "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718364.html",
             "company": "特斯拉",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-25",
+            "title": "人形机器人“坐进”挖掘机：西松建设与Donut Robotics探索既有工程机械自主作业",
+            "url": "https://www.robot-china.com/news/202612/25/97874.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
           },
           {
             "date": "12-24",
@@ -633,13 +633,6 @@
             "url": "https://www.ithome.com/1/046/581.htm",
             "company": "法拉第未来",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-22",
-            "title": "因时科技与信度启源达成战略合作，共探灵巧手智能化新路径",
-            "url": "https://www.robot-china.com/news/202612/22/97837.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -647,6 +640,13 @@
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
+          {
+            "date": "12-25",
+            "title": "精度与柔性双突破，海康机器人高精度中空关节机器人获先锋产品奖",
+            "url": "https://www.gongkong.com/news/202612/456083.html",
+            "company": "其他",
+            "source_name": "中国工控网机器人"
+          },
           {
             "date": "12-23",
             "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
@@ -712,6 +712,69 @@
       "category": "行业动态",
       "summary": "摘要：韩国JS Link拿下100亿韩元北美人形机器人永磁体合同，25吨高耐温钕铁硼供货至2027年底。客户未点名，市场猜测指向特斯拉Optimus。从打样到吨级备料，执行器供应链开始按量产节奏屯货",
       "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718364.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "source_name": "量子位",
+      "category": "技术突破",
+      "summary": "过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个。围绕多代大模型的研发需求，腾讯云重构了沙箱底层的调度、网络和存储架构，将多个资源交付环节的耗时从秒级缩短至毫秒级。 在大模型的“后训练”阶段（即模型完成基础学习后，通过实战进一步提升复杂任务能力的阶段），强化学习是核心手段。为了让模型在真实场景中反复试错，研发团队…",
+      "url": "https://www.qbitai.com/2026/12/519501.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "source_name": "InfoQ",
+      "category": "技术突破",
+      "summary": "AIVA ME7作为首款具身智能SUV，基于赛力斯魔方平台打造，以“五高”标准构建安全可靠品质基座，并联合火山引擎推出MEEVO AI原生架构与AI默契座舱，践行“先有AI，再有车”理念。 AI默契座舱是AIVA与火山引擎两年深度共创的落地成果；ME7采用经百万辆高端车型验证的魔方平台；“五高”标准贯穿全链路，支撑AI能力稳定运行。 适合智能座舱工程师、AI…",
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "瑞晟智能端侧大模型与具身智能，领航服装制造新范式",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "近期，浙江瑞晟智能科技股份有限公司正式发布纺服行业垂类工业智能体产品超麦Agent，包含基于实绩大数据学习的AI排程智能体、基于行业垂类算法模型的AI排车智能体（麦点兵）、基于大语言模型的数字员工智能体，并将具身机器人与私有化算力底座AI一体机作为智能体体系的软硬件一体化解决方案，围绕机器人管理公司概念作出系统阐述。图/瑞晟智能-超麦Agent瑞晟智能自研端…",
+      "url": "https://www.robot-china.com/news/202612/25/97879.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "从机器人技术创新到整机落地 这届开发者成果亮眼",
+      "source_name": "中国机器人网",
+      "category": "商业订单",
+      "summary": "12月8日，高通具身智能与机器人开发者大会在深圳盛大举行，2026 高通具身智能与机器人开发者大赛颁奖典礼同期举办。历经初赛、复赛层层评审与数月打磨，31个优质项目从近千个报名项目中脱颖而出，获奖名单在大会现场正式公布。此次大赛主打具身智能与机器人领域，从硬核的运动控制算法、前沿的AI技术到机器人设备本体，全链路覆盖，让Physical AI(物理AI)真正…",
+      "url": "https://www.robot-china.com/news/202612/25/97876.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "人形机器人“坐进”挖掘机：西松建设与Donut Robotics探索既有工程机械自主作业",
+      "source_name": "中国机器人网",
+      "category": "行业动态",
+      "summary": "近日，日本西松建设宣布与机器人企业 Donut Robotics 签订资本及业务合作协议，共同开发面向建筑现场的物理 AI 技术。双方的核心思路不是为挖掘机等设备重新加装一套专用自动驾驶系统，而是让人形机器人进入现有工程机械的驾驶舱，通过操作操纵杆等方式完成作业。根据合作计划，双方首批聚焦两个方向：一是挖掘机的自主运行，二是施工现场检查与场内巡检。西松建设将…",
+      "url": "https://www.robot-china.com/news/202612/25/97874.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "2吨级！韩国超大型人形机器人亮相，双臂可举600公斤",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "近日，韩国机器人企业 KNR Systems 正式对外公开自研工业人形机器人“Super Humanoid（超级人形机器人）”完整原型机，瞄准重载高危工业场景，打造面向重工业的巨型作业人形平台。据公开资料显示，该款双足人形机器人身高 2.9 米、自重 2 吨；单臂额定负载可达 300 公斤，双臂协同最大举升能力 600 公斤，下肢整体承载上限为 3 吨（含机…",
+      "url": "https://www.robot-china.com/news/202612/25/97871.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "精度与柔性双突破，海康机器人高精度中空关节机器人获先锋产品奖",
+      "source_name": "中国工控网机器人",
+      "category": "泛具身产业链",
+      "summary": "海康机器人高精度中空关节机器人凭借稳定可靠的产品性能以及贴合行业需求的智能化解决方案，成功获评高工“2026中国智能焊接产业先锋优秀产品奖”。 标签： 海康机器人 机器人 <a hre",
+      "url": "https://www.gongkong.com/news/202612/456083.html"
     },
     {
       "date": "12-24",
@@ -1045,69 +1108,6 @@
       "category": "技术突破",
       "summary": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。 我是地平线研究院副院长、机器人实验室主任，苏治中。今天我分享的题目是《如何做好具身智能》。这个话题好像有点太大了，那我们把它收敛到端侧。其实近几年以来，具身智能的技术发展已经逐渐形成了一个阶段性的…",
       "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
-      "source_name": "雷峰网",
-      "category": "技术突破",
-      "summary": "渲染器与规划器都是应用， 只有模拟器是核心枢纽。 作者｜吴优 编辑｜董子博 -19日，第九届 GAIR 全球人工智能与机器人大会在深圳·前海华侨城 JW 万豪酒店举行，本届主题为「AIR 十年之约」。 作为 AI 产学研投界的标杆盛会，GAIR 自 2016 年雷峰网创办以来，始终坚守「传承+创新」内核，致力于连接技术前沿与产业实践。本届由高文院士、徐扬生院…",
-      "url": "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
-      "source_name": "雷峰网",
-      "category": "技术突破",
-      "summary": "用代码搭骨架，用生成填血肉。 作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？12月19日，在雷峰网 GAIR 2026 的世界模型分论坛上，香港科技大学助理教授刘缘给出了他的答案。 刘缘博士毕业于香港大学，师从王文平、Taku Komura，后在南洋理工大学刘子纬课题组做博士后，如今在香港科…",
-      "url": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-      "source_name": "爱范儿",
-      "category": "产品量产",
-      "summary": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上",
-      "url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "「机器人+」多场景复购、单店月流水20万、出海全链路跑通：智平方的商业化账本，不止一页",
-      "source_name": "中国机器人网",
-      "category": "商业订单",
-      "summary": "今年以来，具身智能行业经历了一轮残酷的分化：由于投资逻辑转变、商业化进展不理想，一些机器人公司已经走向破产或停运，因此，能否证明自己的变现能力，成了厂商让投资人安心的关键。12月，智平方在AIE全球智能制造与电子产品博览会上发布了AlphaBrain 2.0，并在现场展示AlphaBot 2做PCB上下料：料盘高度变化、物料位置不固定，机器人需要重新定位后再…",
-      "url": "https://www.robot-china.com/news/202612/22/97846.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "丝路视觉携手湖北人形机器人创新中心达成战略合作，前瞻布局具身智能训练赛道",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "2026年12月16日，丝路视觉（股票代码：300556）与湖北人形机器人创新中心在武汉正式签署《机器人训练能力建设合作协议》，确立长期战略合作关系。双方将以光谷科技成果转化中心为首个试点，依托丝路视觉在三维场景建模、虚拟仿真与数据生产方面的技术积淀，共建机器人训练场景与数据支撑体系，推动数字视觉能力向具身智能领域延伸。丝路视觉签约湖北人形机器人创新中心，确…",
-      "url": "https://www.robot-china.com/news/202612/22/97840.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "因时科技与信度启源达成战略合作，共探灵巧手智能化新路径",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "在具身智能加速迈向真实场景的过程中，机器人的末端如何在动态、非结构化环境中完成稳定操作，正成为产业关注的重点。面对形态各异的物体、不断变化的环境以及复杂的操作任务，机器人的末端不仅需要具备精细的运动控制与感知反馈能力，也需要根据环境状态和任务需求及时调整操作策略。如何进一步打通智能决策与物理执行之间的联系，让机器人从完成预设动作走向更灵活的自主操作，成为具身…",
-      "url": "https://www.robot-china.com/news/202612/22/97837.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "打通具身智能数据入手，灵心巧手发布新一代高精度电磁追踪手套Linker ETG",
-      "source_name": "OFweek机器人",
-      "category": "产品量产",
-      "summary": "一只手，如何让数据飞轮转起来？ 在具身智能的赛道竞争中，当大模型的参数规模与策略算法不断刷新上限，制约行业前进的瓶颈，越来越多地落在一个朴素而棘手的问题上——数据。 与互联网时代现成的文本、图像不同",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30717908.html"
     }
   ]
 }
