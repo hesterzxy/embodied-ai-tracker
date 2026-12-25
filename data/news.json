@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:13:42.699106+08:00",
+  "updated": "2026-12-26T06:33:58.501049+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 2,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "36氪",
@@ -78,7 +78,7 @@
       "candidates": 2,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "IT之家",
@@ -87,11 +87,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 58,
+      "entries": 59,
       "candidates": 17,
-      "core": 1,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 54,
       "periphery": 3,
-      "new": 18
+      "new": 14
     },
     {
       "name": "甲子光年",
@@ -156,7 +156,7 @@
       "candidates": 26,
       "core": 9,
       "periphery": 5,
-      "new": 4
+      "new": 3
     },
     {
       "name": "The Robot Report",
@@ -217,7 +217,7 @@
       "error": "",
       "entries": 30,
       "candidates": 30,
-      "core": 26,
+      "core": 27,
       "periphery": 2,
       "new": 2
     },
@@ -232,13 +232,13 @@
       "candidates": 71,
       "core": 20,
       "periphery": 10,
-      "new": 3
+      "new": 2
     }
   ],
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-25T21:13:42.805956+08:00",
+    "generated_at": "2026-12-26T06:33:58.641057+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
