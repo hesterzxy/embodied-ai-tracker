@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:33:58.501049+08:00",
+  "updated": "2026-12-26T12:54:12.061256+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -48,8 +48,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 19,
-      "candidates": 0,
+      "entries": 18,
+      "candidates": 1,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -61,7 +61,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
+      "entries": 17,
       "candidates": 1,
       "core": 0,
       "periphery": 0,
@@ -87,11 +87,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 59,
-      "candidates": 17,
-      "core": 0,
+      "entries": 57,
+      "candidates": 15,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "中国机器人网",
@@ -154,9 +154,9 @@
       "error": "",
       "entries": 26,
       "candidates": 26,
-      "core": 9,
+      "core": 11,
       "periphery": 5,
-      "new": 3
+      "new": 5
     },
     {
       "name": "The Robot Report",
@@ -238,7 +238,7 @@
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-26T06:33:58.641057+08:00",
+    "generated_at": "2026-12-26T12:54:12.254515+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -343,13 +343,6 @@
             "url": "https://www.ithome.com/1/046/362.htm",
             "company": "其他",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-22",
-            "title": "地平线苏治中：如何做好端侧具身智能",
-            "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
-            "company": "其他",
-            "source_name": "雷峰网"
           }
         ]
       },
@@ -549,6 +542,13 @@
             "url": "https://www.robot-china.com/news/202612/25/97874.html",
             "company": "其他",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-25",
+            "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+            "url": "https://www.ithome.com/1/047/770.htm",
+            "company": "其他",
+            "source_name": "IT之家"
           },
           {
             "date": "12-24",
@@ -775,6 +775,15 @@
       "category": "泛具身产业链",
       "summary": "海康机器人高精度中空关节机器人凭借稳定可靠的产品性能以及贴合行业需求的智能化解决方案，成功获评高工“2026中国智能焊接产业先锋优秀产品奖”。 标签： 海康机器人 机器人 <a hre",
       "url": "https://www.gongkong.com/news/202612/456083.html"
+    },
+    {
+      "date": "12-25",
+      "company": "其他",
+      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子。Humanoid 首席产品官索蒂里奥斯 · 斯塔西诺普洛斯…",
+      "url": "https://www.ithome.com/1/047/770.htm"
     },
     {
       "date": "12-24",
@@ -1099,15 +1108,6 @@
       "category": "产品量产",
       "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（ Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。 01 从规模化量产到Robotaxi 技术复用打开商业化空间 目前，元戎启行智能辅助驾驶方案累计量产搭载超 65万辆…",
       "url": "https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html"
-    },
-    {
-      "date": "12-22",
-      "company": "其他",
-      "title": "地平线苏治中：如何做好端侧具身智能",
-      "source_name": "雷峰网",
-      "category": "技术突破",
-      "summary": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。 我是地平线研究院副院长、机器人实验室主任，苏治中。今天我分享的题目是《如何做好具身智能》。这个话题好像有点太大了，那我们把它收敛到端侧。其实近几年以来，具身智能的技术发展已经逐渐形成了一个阶段性的…",
-      "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html"
     }
   ]
 }
