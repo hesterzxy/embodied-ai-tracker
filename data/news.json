@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:38:01.850856+08:00",
+  "updated": "2026-12-27T05:30:21.433431+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -34,7 +34,7 @@
       "type": "rss",
       "fetched": false,
       "attempts": 3,
-      "error": "HTTPError: HTTP Error 502: Bad Gateway",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "entries": 0,
       "candidates": 0,
       "core": 0,
@@ -48,7 +48,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
+      "entries": 16,
       "candidates": 1,
       "core": 0,
       "periphery": 0,
@@ -91,7 +91,7 @@
       "candidates": 19,
       "core": 2,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -238,7 +238,7 @@
   "weekly_report": {
     "start": "12-21",
     "end": "12-27",
-    "generated_at": "2026-12-26T20:38:01.939953+08:00",
+    "generated_at": "2026-12-27T05:30:21.559007+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
