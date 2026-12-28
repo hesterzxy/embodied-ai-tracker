@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:05:33.994239+08:00",
+  "updated": "2026-12-28T23:46:56.900336+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,7 +11,7 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 1,
+      "candidates": 0,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -48,11 +48,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 14,
-      "candidates": 3,
-      "core": 1,
+      "entries": 19,
+      "candidates": 2,
+      "core": 2,
       "periphery": 0,
-      "new": 1
+      "new": 2
     },
     {
       "name": "爱范儿",
@@ -62,7 +62,7 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 0,
+      "candidates": 1,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -75,10 +75,10 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 2,
-      "core": 2,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "IT之家",
@@ -88,10 +88,10 @@
       "attempts": 1,
       "error": "",
       "entries": 60,
-      "candidates": 20,
-      "core": 2,
+      "candidates": 22,
+      "core": 3,
       "periphery": 0,
-      "new": 2
+      "new": 3
     },
     {
       "name": "中国机器人网",
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 0,
-      "new": 16
+      "new": 15
     },
     {
       "name": "甲子光年",
@@ -127,10 +127,10 @@
       "attempts": 1,
       "error": "",
       "entries": 22,
-      "candidates": 21,
-      "core": 5,
+      "candidates": 22,
+      "core": 6,
       "periphery": 0,
-      "new": 3
+      "new": 2
     },
     {
       "name": "新战略移动机器人",
@@ -152,11 +152,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 25,
-      "candidates": 25,
-      "core": 11,
-      "periphery": 5,
-      "new": 5
+      "entries": 26,
+      "candidates": 26,
+      "core": 12,
+      "periphery": 6,
+      "new": 9
     },
     {
       "name": "The Robot Report",
@@ -232,15 +232,15 @@
       "candidates": 71,
       "core": 20,
       "periphery": 10,
-      "new": 2
+      "new": 1
     }
   ],
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2026-12-28T13:05:34.112315+08:00",
+    "generated_at": "2026-12-28T23:46:57.002927+08:00",
     "mode": "local",
-    "item_count": 6,
+    "item_count": 15,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
@@ -248,14 +248,23 @@
         "evidence_urls": [
           "https://www.ithome.com/1/048/292.htm",
           "https://www.robot-china.com/news/202612/28/97886.html",
-          "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html"
+          "https://robot.ofweek.com/2026-12/ART-8321203-8420-30718760.html"
         ]
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，竞争正从做样机转向可训练、可量产的手感。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能；竞争正从做样机转向可训练、可量产的手感。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
-          "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html"
+          "https://www.ithome.com/1/048/648.htm",
+          "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html",
+          "https://robot.ofweek.com/2026-12/ART-8321203-8420-30718760.html"
+        ]
+      },
+      {
+        "label": "资本更看重可定义场景和能力补齐",
+        "text": "融资和并购信号需要和用途一起看，2026年前三季度，全球机器人初创企业融资额同比增长185%。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "evidence_urls": [
+          "https://www.tmtpost.com/8255428.html"
         ]
       }
     ],
@@ -269,6 +278,20 @@
             "title": "押注机器人绳驱和力感知：拓普集团切入Optimus灵巧手“手感”难题",
             "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html",
             "company": "特斯拉",
+            "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-28",
+            "title": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+            "url": "https://www.ithome.com/1/048/648.htm",
+            "company": "宇树科技",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-28",
+            "title": "进厂打工之外，优必选和茉莉奶白给具身智能递上新Offer",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321203-8420-30718760.html",
+            "company": "优必选",
             "source_name": "OFweek机器人"
           }
         ]
@@ -297,6 +320,27 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30718585.html",
             "company": "其他",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-28",
+            "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+            "url": "https://www.ithome.com/1/048/787.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-28",
+            "title": "智能Always on！原力灵机通用具身模型DM1.0-Flash正式发布并开源",
+            "url": "https://www.robot-china.com/news/202612/28/97888.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-28",
+            "title": "发布即落地，方案见真章丨海康机器人携手吉利汽车把SPS物流“叠”出了新解法",
+            "url": "https://www.gongkong.com/news/202612/456134.html",
+            "company": "其他",
+            "source_name": "中国工控网机器人"
           }
         ]
       },
@@ -314,6 +358,39 @@
         ]
       },
       {
+        "category": "资本动态",
+        "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
+        "items": [
+          {
+            "date": "12-28",
+            "title": "2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？",
+            "url": "https://www.tmtpost.com/8255428.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          }
+        ]
+      },
+      {
+        "category": "行业动态",
+        "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
+        "items": [
+          {
+            "date": "12-28",
+            "title": "谁在卖造人形机器人的机器？",
+            "url": "https://www.tmtpost.com/8255029.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-28",
+            "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+            "url": "https://www.ithome.com/1/048/808.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          }
+        ]
+      },
+      {
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
@@ -323,6 +400,13 @@
             "url": "https://www.ithome.com/1/048/335.htm",
             "company": "其他",
             "source_name": "IT之家"
+          },
+          {
+            "date": "12-28",
+            "title": "毫厘不差，安心到家——海康机器人3D视觉赋能白家电工厂智能化生产",
+            "url": "https://www.gongkong.com/news/202612/456132.html",
+            "company": "其他",
+            "source_name": "中国工控网机器人"
           }
         ]
       }
@@ -382,6 +466,87 @@
       "category": "产品量产",
       "summary": "具身智能进入产业现场后，一个比单次演示更复杂的问题正在显现：模型算法需要持续迭代，工业系统则强调稳定运行、明确验收和长期维护。如何协调两种节奏，将影响技术能否从项目验证进入持续应用。 日前，慧闻机器人",
       "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30718585.html"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "谁在卖造人形机器人的机器？",
+      "source_name": "钛媒体",
+      "category": "行业动态",
+      "summary": "从汽车零部件到人形机器人关节，制造装备企业迎来了新订单。但这一次，它们设计的生产线，还要跟上人形机器人产品不断迭代的速度",
+      "url": "https://www.tmtpost.com/8255029.html"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？",
+      "source_name": "钛媒体",
+      "category": "资本动态",
+      "summary": "2026年前三季度，全球机器人初创企业融资额同比增长185%。当资本竞相为未来买单，谁能率先兑现估值？从技术壁垒、数据权属到规模化交付，复盘年度标志性交易，透视2027年机器人产业的投资机会与潜在风险",
+      "url": "https://www.tmtpost.com/8255428.html"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 28 日消息，据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。 CES 2027 将于 2027 年 1 月…",
+      "url": "https://www.ithome.com/1/048/808.htm"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。 腾讯混元团队认为， 物理世界并不需要一套与数字世界完全割裂的新智能，而是可以在现有通用数字…",
+      "url": "https://www.ithome.com/1/048/787.htm"
+    },
+    {
+      "date": "12-28",
+      "company": "宇树科技",
+      "title": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+      "source_name": "IT之家",
+      "category": "技术突破",
+      "summary": "IT之家 12 月 28 日消息，宇树科技今日宣布全开源 Unitree Dex5-S Pen Spin 与 Unitree Dex5-S Vision Teleop 转笔与遥操新技能。 灵巧手基于 SuperMimic 的可微世界模型 + 强化学习，在仿真中学会灵巧转笔，真机采用无标记 RGB-D 感知，简单快速易获取； 视觉遥操零穿戴，普通相机即可实时驱…",
+      "url": "https://www.ithome.com/1/048/648.htm"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "智能Always on！原力灵机通用具身模型DM1.0-Flash正式发布并开源",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "近日，具身智能公司原力灵机正式发布并开源通用机器人基础模型DM1-Flash。该模型拥有50亿参数，从预训练阶段便联合学习视觉、语言指令、推理与动作，能够在同一模型策略下判断任务进展、规划下一步并生成连续动作，让机器人实现边思考边行动。官方数据显示，在原力灵机构建的零样本真机评测中，DM1-Flash覆盖178项任务，共进行534次试验，成功336次，整体成…",
+      "url": "https://www.robot-china.com/news/202612/28/97888.html"
+    },
+    {
+      "date": "12-28",
+      "company": "优必选",
+      "title": "进厂打工之外，优必选和茉莉奶白给具身智能递上新Offer",
+      "source_name": "OFweek机器人",
+      "category": "技术突破",
+      "summary": "过去两年，人形机器人企业争夺汽车工厂的入场券。随着量产工厂陆续建成，新的商业问题也摆在了行业面前：成千上万台机器人被生产出来之后，究竟由谁来买单？ 行业陆续推进的一系列合作，似乎给了这场争议答案，具身",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321203-8420-30718760.html"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "发布即落地，方案见真章丨海康机器人携手吉利汽车把SPS物流“叠”出了新解法",
+      "source_name": "中国工控网机器人",
+      "category": "产品量产",
+      "summary": "物料早到，线边空间承压；物料晚到，生产节拍受累。当 10000 SKU 遇上有限的仓储面积，如何在方寸之间同时装下密度、效率与秩序？ 标签： 海康机器人Hikrob... 机器人",
+      "url": "https://www.gongkong.com/news/202612/456134.html"
+    },
+    {
+      "date": "12-28",
+      "company": "其他",
+      "title": "毫厘不差，安心到家——海康机器人3D视觉赋能白家电工厂智能化生产",
+      "source_name": "中国工控网机器人",
+      "category": "泛具身产业链",
+      "summary": "高精度测量 机器人视觉引导 全链路AI 把产线精度变成产品品质 把制造升级落到万家安心 以精准感知与稳定执行支撑质量保障 以AI赋能 家电制造智能化转型 海康机器人将持续赋能工厂柔性化升级 标签： 海康机器人Hikrob... 机器人",
+      "url": "https://www.gongkong.com/news/202612/456132.html"
     },
     {
       "date": "12-27",
@@ -697,87 +862,6 @@
       "category": "技术突破",
       "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时…",
       "url": "https://www.ithome.com/1/047/237.htm"
-    },
-    {
-      "date": "12-24",
-      "company": "行业",
-      "title": "机器人不必长得像人，优艾智合要去香港IPO",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "优艾智合真正需要寻找的市场，是这些既有设备尚未完全解决，或者重新改造成本过高的工作环节。尤其是那些已经运行多年的工厂。 2019年，张朝辉接到了一家晶圆加工厂的测试邀请。 对于一家创业不久的机器人公司",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8420-30718274.html"
-    },
-    {
-      "date": "12-24",
-      "company": "其他",
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "source_name": "IEEE Spectrum Robotics",
-      "category": "行业动态",
-      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise r…",
-      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "加速进化 BOOSTER 1 人形机器人亮相：身高 95cm，全身 23 个自由度",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 23 日消息，加速进化 BOOSTER 1 人形机器人今日官宣开启预售，预售定金 99 元可抵 4,099 元。 BOOSTER 1 是一款定位家庭陪伴与日常互动的人形机器人，采用圆润织物机身， 身高 95cm，重量 15kg，全身拥有 23 个自由度 。 BOOSTER 1 配备拟态表情屏、双目相机感知，拥有家庭成员专属记忆，支持陪伴式…",
-      "url": "https://www.ithome.com/1/046/094.htm"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 12 月 23 日消息，软银与日本建筑企业大和房屋工业（Daiwa House Industry）已启动联合测试，尝试让日本本土制造的人形机器人承担传统上需要人工完成的建筑施工任务，首项任务是为地板支撑柱涂抹黏合剂并完成安装。 两家公司于当地时间 12 月 22 日正式启动了该项目，计划结合计算机仿真和人工远程操控收集作业数据，以此训练 AI 模型…",
-      "url": "https://www.ithome.com/1/046/038.htm"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "IEEE冯诺依曼奖得主点赞的中国世界模型！",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "近日，全球知名AI 学术平台 alphaXiv发布《The Top 100 AI Papers in 2026》，从年度研究中遴选出百篇代表性成果。子午线通用物理 AI 基座模型 Orca 的技术报告《Orca: The World is in Your Mind》入选其中，成为世界模型方向全球仅 9 项代表性成果之一，也是其中唯一一项由中国机构担任第一署名…",
-      "url": "https://www.robot-china.com/news/202612/23/97849.html"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "开源证券：灵巧手正在交付，但真正的量产关还在工厂",
-      "source_name": "OFweek机器人",
-      "category": "产品量产",
-      "summary": "这是思维AI社的第203篇原创 全文约1326字，阅读时长预计4分钟 开源证券发布了一份灵巧手深度报告，核心判断有两面：产品迭代和供应链商业化都在加速，国内已有部分企业拿到量产定点或实现批量交付；但灵",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718008.html"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "北京农业特种机器人研发商，拿下超亿元三年订单！",
-      "source_name": "OFweek机器人",
-      "category": "商业订单",
-      "summary": "近日，麦麦科技集团旗下广西麦麦数智科技有限公司联合集团海外团队，与潘特佩CDL（泰国）有限公司围绕泰国榴莲产业链智能化升级达成合作，覆盖榴莲智能分拣机器人与榴莲产业链AI模型技术服务两大领域，三年累计",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321204-8120-30718003.html"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "RoboSense to unveil 3D spatial perception camera for robot learning at CES 2027",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "Chinese sensor company RoboSense plans to unveil a new generation of its Space Camera at CES 2027, targeting the collection of spatial data for robot learning and the perception of…",
-      "url": "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/109329/"
-    },
-    {
-      "date": "12-23",
-      "company": "其他",
-      "title": "The Vitamin Shoppe selects Robust.AI robots for warehouse automation",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "The Vitamin Shoppe has selected collaborative mobile robots from Robust.AI to help expand order fulfillment capacity at the health and wellness retailer’s distribution center in Ar…",
-      "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/"
     }
   ]
 }
