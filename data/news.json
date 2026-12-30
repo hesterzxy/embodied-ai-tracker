@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:48:37.953232+08:00",
+  "updated": "2026-12-31T07:21:36.483358+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 4,
       "core": 2,
       "periphery": 1,
-      "new": 3
+      "new": 0
     },
     {
       "name": "36氪",
@@ -49,7 +49,7 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 2,
+      "candidates": 3,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -87,11 +87,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
-      "candidates": 30,
+      "entries": 59,
+      "candidates": 32,
       "core": 5,
       "periphery": 0,
-      "new": 5
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 3,
-      "new": 14
+      "new": 15
     },
     {
       "name": "甲子光年",
@@ -130,7 +130,7 @@
       "candidates": 21,
       "core": 13,
       "periphery": 1,
-      "new": 10
+      "new": 6
     },
     {
       "name": "新战略移动机器人",
@@ -156,7 +156,7 @@
       "candidates": 26,
       "core": 13,
       "periphery": 6,
-      "new": 10
+      "new": 12
     },
     {
       "name": "The Robot Report",
@@ -167,9 +167,9 @@
       "error": "",
       "entries": 15,
       "candidates": 15,
-      "core": 8,
-      "periphery": 2,
-      "new": 1
+      "core": 9,
+      "periphery": 1,
+      "new": 2
     },
     {
       "name": "TechCrunch Robotics",
@@ -191,10 +191,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 12,
-      "core": 10,
+      "candidates": 11,
+      "core": 8,
       "periphery": 0,
-      "new": 3
+      "new": 4
     },
     {
       "name": "NVIDIA Robotics",
@@ -220,7 +220,7 @@
       "candidates": 30,
       "core": 27,
       "periphery": 2,
-      "new": 3
+      "new": 2
     },
     {
       "name": "RoboHub",
@@ -232,14 +232,14 @@
       "entries": 75,
       "candidates": 71,
       "core": 20,
-      "periphery": 10,
-      "new": 0
+      "periphery": 11,
+      "new": 1
     }
   ],
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2026-12-30T21:48:38.082327+08:00",
+    "generated_at": "2026-12-31T07:21:36.575372+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -254,11 +254,11 @@
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，竞争正从做样机转向可训练、可量产的手感；小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型；特斯拉官方今日发文，宣布上海超级工厂 2026 年第 100 万辆整车正式下线，距离 2026 全年结束仅差 1 天。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
-          "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html",
           "https://www.ithome.com/1/049/986.htm",
-          "https://www.ithome.com/1/049/985.htm"
+          "https://www.ithome.com/1/049/985.htm",
+          "https://robot.ofweek.com/2026-12/ART-898890-8110-30719094.html"
         ]
       },
       {
@@ -317,13 +317,6 @@
             "url": "https://www.robot-china.com/news/202612/29/97891.html",
             "company": "其他",
             "source_name": "中国机器人网"
-          },
-          {
-            "date": "12-28",
-            "title": "押注机器人绳驱和力感知：拓普集团切入Optimus灵巧手“手感”难题",
-            "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html",
-            "company": "特斯拉",
-            "source_name": "OFweek机器人"
           }
         ]
       },
@@ -386,6 +379,13 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30719085.html",
             "company": "其他",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-30",
+            "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+            "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+            "company": "其他",
+            "source_name": "The Robot Report"
           },
           {
             "date": "12-29",
@@ -477,13 +477,6 @@
             "url": "https://www.ithome.com/1/048/292.htm",
             "company": "法拉第未来",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-28",
-            "title": "川崎重工CEO公开质疑人形机器人量产价值，“样样都会” 可能变成 “样样不精”",
-            "url": "https://www.robot-china.com/news/202612/28/97886.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -579,6 +572,13 @@
             "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30719094.html",
             "company": "智元机器人",
             "source_name": "OFweek机器人"
+          },
+          {
+            "date": "12-30",
+            "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+            "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+            "company": "智元机器人",
+            "source_name": "Robotics & Automation News"
           },
           {
             "date": "12-29",
@@ -842,6 +842,24 @@
       "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30719085.html"
     },
     {
+      "date": "12-30",
+      "company": "其他",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "source_name": "The Robot Report",
+      "category": "产品量产",
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post appeared first on The Robot Repor…",
+      "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+    },
+    {
+      "date": "12-30",
+      "company": "智元机器人",
+      "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+      "source_name": "Robotics & Automation News",
+      "category": "行业动态",
+      "summary": "Much of the investment in humanoid robotics has been driven by the prospect of machines taking on physically demanding or repetitive work. With its new NORA humanoid, Agibot is exp…",
+      "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/"
+    },
+    {
       "date": "12-29",
       "company": "其他",
       "title": "央视：年内1237亿砸向具身智能，人形机器人量产提速",
@@ -1092,24 +1110,6 @@
       "category": "产品量产",
       "summary": "IT之家 12 月 28 日消息，贾跃亭今天（12 月 28 日）发布了 FFR 周报第 87 期，预告将于美西时间 2027 年 1 月 4 日下午 2 点举办 FF Robotics CES 2027“四核全智”机器人生态发布会，围绕 2027 年上半年三大核心战略带来三大重磅发布。 贾跃亭表示，打头阵的是 Built in USA 机器人世界 3.0…",
       "url": "https://www.ithome.com/1/048/292.htm"
-    },
-    {
-      "date": "12-28",
-      "company": "其他",
-      "title": "川崎重工CEO公开质疑人形机器人量产价值，“样样都会” 可能变成 “样样不精”",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "据英国《金融时报》报道，日本工业机器人巨头川崎重工 CEO 桥本康彦近日公开表示，当前市场对人形机器人在大规模生产中的作用存在过度炒作。他认为，中美企业竞相推动人形机器人进入量产生产线的做法 “几乎没有意义”。在他看来，人形机器人可能陷入 “样样都会、样样不精” 的困境，在大规模、重复性生产任务中，未必能够超过专用工业设备。桥本康彦的判断并非完全否定人形机器…",
-      "url": "https://www.robot-china.com/news/202612/28/97886.html"
-    },
-    {
-      "date": "12-28",
-      "company": "特斯拉",
-      "title": "押注机器人绳驱和力感知：拓普集团切入Optimus灵巧手“手感”难题",
-      "source_name": "OFweek机器人",
-      "category": "技术突破",
-      "summary": "摘要：Optimus把灵巧手列为最大工程卡点，拓普押注绳驱整臂与微型力感知。当前不少灵巧手需求并非直接卖终端，而是服务于真机训练采数。竞争正从做样机转向可训练、可量产的手感。 全文约760字，预计阅读",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718627.html"
     }
   ]
 }
