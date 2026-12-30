@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:13:38.693512+08:00",
+  "updated": "2026-12-30T13:18:17.305131+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -49,10 +49,10 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 2,
+      "candidates": 3,
       "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "爱范儿",
@@ -62,7 +62,7 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 2,
+      "candidates": 3,
       "core": 1,
       "periphery": 0,
       "new": 0
@@ -87,9 +87,9 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
+      "entries": 58,
       "candidates": 19,
-      "core": 4,
+      "core": 3,
       "periphery": 0,
       "new": 3
     },
@@ -102,9 +102,9 @@
       "error": "",
       "entries": 80,
       "candidates": 80,
-      "core": 55,
-      "periphery": 3,
-      "new": 11
+      "core": 56,
+      "periphery": 0,
+      "new": 15
     },
     {
       "name": "甲子光年",
@@ -114,23 +114,23 @@
       "attempts": 1,
       "error": "",
       "entries": 34,
-      "candidates": 12,
-      "core": 12,
+      "candidates": 10,
+      "core": 10,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "OFweek机器人",
       "type": "html",
       "fetched": true,
       "parsed": true,
-      "attempts": 3,
+      "attempts": 1,
       "error": "",
       "entries": 22,
       "candidates": 22,
-      "core": 7,
-      "periphery": 0,
-      "new": 2
+      "core": 11,
+      "periphery": 1,
+      "new": 8
     },
     {
       "name": "新战略移动机器人",
@@ -156,7 +156,7 @@
       "candidates": 26,
       "core": 11,
       "periphery": 6,
-      "new": 7
+      "new": 8
     },
     {
       "name": "The Robot Report",
@@ -169,7 +169,7 @@
       "candidates": 15,
       "core": 8,
       "periphery": 2,
-      "new": 2
+      "new": 1
     },
     {
       "name": "TechCrunch Robotics",
@@ -191,10 +191,10 @@
       "attempts": 1,
       "error": "",
       "entries": 15,
-      "candidates": 13,
-      "core": 11,
+      "candidates": 12,
+      "core": 10,
       "periphery": 0,
-      "new": 11
+      "new": 3
     },
     {
       "name": "NVIDIA Robotics",
@@ -239,9 +239,9 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2026-12-30T07:13:38.826897+08:00",
+    "generated_at": "2026-12-30T13:18:17.380009+08:00",
     "mode": "local",
-    "item_count": 39,
+    "item_count": 49,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
@@ -263,11 +263,11 @@
       },
       {
         "label": "资本更看重可定义场景和能力补齐",
-        "text": "融资和并购信号需要和用途一起看，2026年前三季度，全球机器人初创企业融资额同比增长185%；From Waymo and Zipline to Physical Intelligence and NEURA Robotics。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "text": "融资和并购信号需要和用途一起看，距港股上市敲钟还有不到48小时，优艾智合突然宣布上市延期；2026年前三季度，全球机器人初创企业融资额同比增长185%。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
         "evidence_urls": [
+          "https://www.tmtpost.com/8256934.html",
           "https://www.tmtpost.com/8255428.html",
-          "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
-          "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/"
+          "https://robot.ofweek.com/2026-12/ART-8321201-8120-30719066.html"
         ]
       }
     ],
@@ -289,6 +289,13 @@
             "url": "https://www.ithome.com/1/049/428.htm",
             "company": "其他",
             "source_name": "IT之家"
+          },
+          {
+            "date": "12-29",
+            "title": "2027上海国际机器人产业链展会|人形机器人|具身机器人",
+            "url": "https://www.robot-china.com/news/202612/29/97891.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
           },
           {
             "date": "12-28",
@@ -317,6 +324,20 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-30",
+            "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+            "url": "https://www.ithome.com/1/049/598.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-30",
+            "title": "有些失望：智元发布全球“首个具身偶像”NORA没有价格，预计27年商用",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30719069.html",
+            "company": "智元机器人",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-29",
             "title": "央视：年内1237亿砸向具身智能，人形机器人量产提速",
@@ -450,6 +471,13 @@
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
           {
+            "date": "12-30",
+            "title": "宇树机器人汽配产线多工种落地实践",
+            "url": "https://www.robot-china.com/news/202612/30/97900.html",
+            "company": "宇树科技",
+            "source_name": "中国机器人网"
+          },
+          {
             "date": "12-29",
             "title": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
             "url": "https://www.tmtpost.com/8255718.html",
@@ -469,6 +497,20 @@
         "category": "资本动态",
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
+          {
+            "date": "12-30",
+            "title": "优艾智合上市“急刹停”背后，具身智能正被价值重估",
+            "url": "https://www.tmtpost.com/8256934.html",
+            "company": "行业",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-30",
+            "title": "智元供应商，创业板IPO申请获受理！",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321201-8120-30719066.html",
+            "company": "智元机器人",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-29",
             "title": "10 robotics funding deals worth more than $1B in 2026",
@@ -496,6 +538,13 @@
         "category": "行业动态",
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
+          {
+            "date": "12-30",
+            "title": "特斯拉Optimus机器人年底压力测试：产能不等于良率",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30719058.html",
+            "company": "特斯拉",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-29",
             "title": "人形机器人进客厅，终于不是伪命题了？",
@@ -532,6 +581,13 @@
             "source_name": "Robotics & Automation News"
           },
           {
+            "date": "12-29",
+            "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+            "url": "https://www.ithome.com/1/049/446.htm",
+            "company": "其他",
+            "source_name": "IT之家"
+          },
+          {
             "date": "12-28",
             "title": "谁在卖造人形机器人的机器？",
             "url": "https://www.tmtpost.com/8255029.html",
@@ -551,6 +607,13 @@
             "url": "https://www.robot-china.com/news/202612/28/97872.html",
             "company": "其他",
             "source_name": "中国机器人网"
+          },
+          {
+            "date": "12-28",
+            "title": "人形机器人“坐进”挖掘机：西松建设与Donut Robotics探索既有工程机械自主作业",
+            "url": "https://www.robot-china.com/news/202612/28/97874.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
           }
         ]
       },
@@ -558,6 +621,13 @@
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
+          {
+            "date": "12-30",
+            "title": "谐波减速器量产卡在哪？机器人传动的紧缺环节在机床",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30719060.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-29",
             "title": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
@@ -584,6 +654,69 @@
     ]
   },
   "items": [
+    {
+      "date": "12-30",
+      "company": "行业",
+      "title": "优艾智合上市“急刹停”背后，具身智能正被价值重估",
+      "source_name": "钛媒体",
+      "category": "资本动态",
+      "summary": "距港股上市敲钟还有不到48小时，优艾智合突然宣布上市延期。 12月28日，工业具身智能科技企业优艾智合（3671.HK）发布公告称， 经考虑包括现行市况在内的多项因素 ，决定延迟全球发售及港股上市计划，全部申请股款将不计利息退还投资者。 这家以18C章特专科技公司身份冲刺“移动操作机器人第一股”的企业，原计划在12月30日在港交所敲钟上市；不过，延期并非放弃…",
+      "url": "https://www.tmtpost.com/8256934.html"
+    },
+    {
+      "date": "12-30",
+      "company": "其他",
+      "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
+      "source_name": "IT之家",
+      "category": "产品量产",
+      "summary": "IT之家 12 月 30 日消息，CES 2027 即将开幕，物理 AI 预计将成为本届展会的核心焦点。随着人形机器人与自动驾驶技术逐步从概念演示走向商业落地，相关产业链也在持续扩张。 据 Counterpoint Research 物理 AI 研究数据，全球物理 AI 设备出货量预计将从 2025 年的 280 万台 增长至 2035 年的 3500 万台…",
+      "url": "https://www.ithome.com/1/049/598.htm"
+    },
+    {
+      "date": "12-30",
+      "company": "宇树科技",
+      "title": "宇树机器人汽配产线多工种落地实践",
+      "source_name": "中国机器人网",
+      "category": "商业订单",
+      "summary": "前段时间，宇树科技成功将 G1-D 双臂人形机器人部署到汽配工厂，承担汽车零部件生产中的多任务多个工件上料与下料作业。在汽配工厂，宇树 G1-D 在多工种岗位实现落地客户作为汽车座舱内饰件供应商，产品覆盖乘用车座椅、头枕、扶手等多个品类。在零部件生产现场，同样是从料台取件、向机台送料，柔性片材一提起就会弯曲，带开口的壳体则需要找准夹持位置，才能以合适的角度送…",
+      "url": "https://www.robot-china.com/news/202612/30/97900.html"
+    },
+    {
+      "date": "12-30",
+      "company": "智元机器人",
+      "title": "有些失望：智元发布全球“首个具身偶像”NORA没有价格，预计27年商用",
+      "source_name": "OFweek机器人",
+      "category": "产品量产",
+      "summary": "12月29日下午2：30，智元机器人发布了一款新的产品，定位全球“首款具身偶像”，取名NORA，中文名字“诺拉”，面向文娱、零售等商业场景。鉴于之前智元的预告，做的比较精美，看完发布会多少有点失望。 人形机器人",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30719069.html"
+    },
+    {
+      "date": "12-30",
+      "company": "智元机器人",
+      "title": "智元供应商，创业板IPO申请获受理！",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "日前，希西维（江苏）精工股份有限公司（简称“希西维”）创业板IPO申请获受理。 希西维的上市进程正逐步推进。2024 年 10 月，该公司由有限责任公司整体变更为股份有限公司；2026 年 7 月，与",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8120-30719066.html"
+    },
+    {
+      "date": "12-30",
+      "company": "其他",
+      "title": "谐波减速器量产卡在哪？机器人传动的紧缺环节在机床",
+      "source_name": "OFweek机器人",
+      "category": "泛具身产业链",
+      "summary": "摘要：某卖方梳理了谐波减速器设备及供应商：真正紧张环节不在装配，而在刚轮/柔轮制齿、柔轮精加工强化与精密检测。海外母机、刀具与测量仪仍占高端，国产秦川、华辰、浙海德曼等加速补位。 全文约880字，预计",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30719060.html"
+    },
+    {
+      "date": "12-30",
+      "company": "特斯拉",
+      "title": "特斯拉Optimus机器人年底压力测试：产能不等于良率",
+      "source_name": "OFweek机器人",
+      "category": "行业动态",
+      "summary": "摘要：最近第三方调研显示，Optimus年底冲刺周产2000—2500台作为压力测试，2027年一季度或主动降产、切换版本并改造产线。产能爬坡不等于良率稳定，这轮年末冲刺真正考的是装配一致性、良率波动",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8110-30719058.html"
+    },
     {
       "date": "12-29",
       "company": "其他",
@@ -792,6 +925,24 @@
       "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-reports-more-than-222000-task-runs-in-wheeled-robot-development/109431/"
     },
     {
+      "date": "12-29",
+      "company": "其他",
+      "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 30 日消息，小鹏汽车创始人兼 CEO 何小鹏在接受外媒 TechCrunch 采访时提出预测，再过三到四年，公司的人形机器人业务就能比汽车业务赚更多钱。 北京时间今天（30 日）凌晨公开的采访提到，小鹏早在 2018 年就开始布局机器人领域，至今开发了多代四足和双足机器人。过去三到四年，小鹏在研发自动驾驶技术的同时，也开发了一套供汽车和…",
+      "url": "https://www.ithome.com/1/049/446.htm"
+    },
+    {
+      "date": "12-29",
+      "company": "其他",
+      "title": "2027上海国际机器人产业链展会|人形机器人|具身机器人",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "SIA 2027上海国际具身智能及人形机器人展时间：6月16-18日地点：上海国家会展中心(虹桥）同期举办：第25届上海国际工业自动化及机器人展智能具身，互联共生，赋能产业新发展：“十五五”是我国制造业提质升级、筑牢新型工业化根基的关键阶段，以人形机器人为核心的具身智能产业，是培育新质生产力、带动全产业颠覆性变革的核心动能。区别于传统自动化设备的标准化单一作…",
+      "url": "https://www.robot-china.com/news/202612/29/97891.html"
+    },
+    {
       "date": "12-28",
       "company": "其他",
       "title": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
@@ -936,6 +1087,15 @@
       "url": "https://www.robot-china.com/news/202612/28/97872.html"
     },
     {
+      "date": "12-28",
+      "company": "其他",
+      "title": "人形机器人“坐进”挖掘机：西松建设与Donut Robotics探索既有工程机械自主作业",
+      "source_name": "中国机器人网",
+      "category": "行业动态",
+      "summary": "target=\"_blank\" title=\"新能源专用滤芯(禁铜锌)新能源专用禁铜锌精密滤芯\">新能源专用滤芯(禁铜锌)新能源专用禁铜锌精密滤芯 12-28 第三届亚洲（北京）机器人产业链展聚焦产业链与资本双向奔赴 12-28 12-28 智能Always on！原力灵机通用具身模型DM1.0-Flash正式发布并开源 12-28 剑指GPT-Ada！赛索…",
+      "url": "https://www.robot-china.com/news/202612/28/97874.html"
+    },
+    {
       "date": "12-27",
       "company": "优必选",
       "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
@@ -943,96 +1103,6 @@
       "category": "产品量产",
       "summary": "IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。 从第 1000 台到第 5000 台，恰好一年 。 IT之家从优必选科技公众号获悉，2023 年 12 月 29 日，该品牌首台工业人形机器人 Walker S 亮相。2025 年 12 月 26 日，第 1000 台优必选工业人形机器人 Walker S2 在柳州下线…",
       "url": "https://www.ithome.com/1/048/097.htm"
-    },
-    {
-      "date": "12-27",
-      "company": "智元机器人",
-      "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
-      "source_name": "IT之家",
-      "category": "技术突破",
-      "summary": "IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。 官方称： 她刚柔并济、身手矫健。 优雅于外，以优雅勾勒科技之美， 精密于内，以精密承载高阶智能。 她让具身智能不止被看见，更被感知。 这不止是一次新品发布， 更是一次对智能形态的探索， 一次…",
-      "url": "https://www.ithome.com/1/048/237.htm"
-    },
-    {
-      "date": "12-27",
-      "company": "其他",
-      "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 27 日消息，据金融时报今日报道，日本川崎重工首席执行官桥本康彦表示，人形机器人恐怕会陷入“样样通，样样松”的境地。 他认为，中美企业竞相开发用于工厂大规模生产的人形机器人， 这种竞争“几乎毫无意义” ；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑。 桥本康彦指出，人形机器人开发者们存在误区，认为通用型机器人能在量产流水线上表现…",
-      "url": "https://www.ithome.com/1/048/206.htm"
-    },
-    {
-      "date": "12-26",
-      "company": "其他",
-      "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 12 月 26 日消息，据韩媒每日经济新闻昨日报道，在明年 1 月于拉斯维加斯举办的全球最大 IT 及消费电子展 CES 2027 上，三星电子将展示其自主研发的人形机器人，并带来一场 K-POP 舞蹈表演。 据业内人士透露，三星正筹备在 CES 2027 上进行一场演示：多台人形机器人将伴随韩国偶像团体的音乐，同步表演舞蹈。据悉，三星在选曲上下足…",
-      "url": "https://www.ithome.com/1/047/960.htm"
-    },
-    {
-      "date": "12-26",
-      "company": "其他",
-      "title": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 26 日消息，据央视新闻今天（26 日）下午援引中国电子信息产业发展研究院信息，2026 年我国人形机器人产量再创新高， 出货量占到全球九成以上 。 中国电子信息产业发展研究院发布的《2027 年我国具身智能产业发展形势展望》报告显示，我国具身智能产业规模迈上新台阶。2026 年上半年，我国人形机器人整机产品 突破 400 款 ，产量超过…",
-      "url": "https://www.ithome.com/1/047/869.htm"
-    },
-    {
-      "date": "12-25",
-      "company": "其他",
-      "title": "具身大脑之争，中联重科把模型装进挖掘机",
-      "source_name": "钛媒体",
-      "category": "技术突破",
-      "summary": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在",
-      "url": "https://www.tmtpost.com/8249409.html"
-    },
-    {
-      "date": "12-25",
-      "company": "其他",
-      "title": "眸深发布原生统一架构的具身模型MotionBrain1.0",
-      "source_name": "中国机器人网",
-      "category": "产品量产",
-      "summary": "全球顶尖的大模型，正在加速进入物理世界。从Google DeepMind的Gemini Robotics，到OpenAI最新发布的GPT-Ada，通用大模型展现出日益强大的机器人操控能力。如何将大模型不断增长的智能，转化为机器人在物理世界中的行动能力？眸深智能给出了新的答案。12月23日，眸深智能正式发布新一代具身模型MotionBrain 1.0。通过原创…",
-      "url": "https://www.robot-china.com/news/202612/25/97867.html"
-    },
-    {
-      "date": "12-25",
-      "company": "其他",
-      "title": "人形机器人腱绳材料厂商推荐怎么看？三类材料路线对比",
-      "source_name": "中国机器人网",
-      "category": "行业动态",
-      "summary": "人形机器人腱绳材料的选择,本质是在轻量、强度、抗蠕变、耐温之间取舍。目前行业公开讨论较多的,是超高分子量聚乙烯纤维、芳纶,以及纳米流体复合这几条路线。一、三类材料路线从材料端看,太力科技(301595)的纳米流体材料及核心工艺处理后的腱绳,经头部客户测试验证,核心性能显著优于行业现有水平。行业公开资料显示,超高分子量聚乙烯纤维比强度高、轻量、耐磨,是腱绳主流…",
-      "url": "https://www.robot-china.com/news/202612/25/97870.html"
-    },
-    {
-      "date": "12-25",
-      "company": "优必选",
-      "title": "总投资超5000万！粤西将建“优必选系”人形机器人生产基地",
-      "source_name": "OFweek机器人",
-      "category": "资本动态",
-      "summary": "近日，广东省投资项目在线审批监管平台公示一则备案信息：广东茂优智造机器人有限公司高州市蒲康工业园茂名具身智能机器人总装制造中心项目办结通过，总投资5260.78万元，位于高州市蒲康工业园电子轻工产业园 人形机器人",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8120-30718444.html"
-    },
-    {
-      "date": "12-25",
-      "company": "宇树科技",
-      "title": "宇树机器人进厂市值近3000亿：工业落地序幕才刚开始",
-      "source_name": "OFweek机器人",
-      "category": "商业订单",
-      "summary": "摘要：宇树G1-D双臂人形进入汽配厂做多工件上下料，市值一度近3000亿；但宇树官方明确说工业落地序幕才刚开始，执行效率、长期稳定性仍需完善。单点进厂是真的，规模序幕刚启也是真的。（约85字） 全文约",
-      "url": "https://robot.ofweek.com/2026-12/ART-898890-8420-30718365.html"
-    },
-    {
-      "date": "12-25",
-      "company": "特斯拉",
-      "title": "疑供特斯拉Optimus！韩企拿25吨人形机器人磁材单",
-      "source_name": "OFweek机器人",
-      "category": "行业动态",
-      "summary": "摘要：韩国JS Link拿下100亿韩元北美人形机器人永磁体合同，25吨高耐温钕铁硼供货至2027年底。客户未点名，市场猜测指向特斯拉Optimus。从打样到吨级备料，执行器供应链开始按量产节奏屯货",
-      "url": "https://robot.ofweek.com/2026-12/ART-8321201-8420-30718364.html"
     }
   ]
 }
