@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:21:36.483358+08:00",
+  "updated": "2026-12-31T13:20:30.170426+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -12,9 +12,9 @@
       "error": "",
       "entries": 10,
       "candidates": 4,
-      "core": 2,
+      "core": 3,
       "periphery": 1,
-      "new": 0
+      "new": 1
     },
     {
       "name": "36氪",
@@ -49,10 +49,10 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 3,
-      "core": 1,
+      "candidates": 4,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -62,7 +62,7 @@
       "attempts": 1,
       "error": "",
       "entries": 17,
-      "candidates": 3,
+      "candidates": 2,
       "core": 1,
       "periphery": 0,
       "new": 0
@@ -88,10 +88,10 @@
       "attempts": 1,
       "error": "",
       "entries": 59,
-      "candidates": 32,
-      "core": 5,
+      "candidates": 29,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 3,
-      "new": 15
+      "new": 16
     },
     {
       "name": "甲子光年",
@@ -126,11 +126,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 21,
-      "candidates": 21,
-      "core": 13,
-      "periphery": 1,
-      "new": 6
+      "entries": 22,
+      "candidates": 22,
+      "core": 6,
+      "periphery": 0,
+      "new": 4
     },
     {
       "name": "新战略移动机器人",
@@ -169,7 +169,7 @@
       "candidates": 15,
       "core": 9,
       "periphery": 1,
-      "new": 2
+      "new": 1
     },
     {
       "name": "TechCrunch Robotics",
@@ -194,7 +194,7 @@
       "candidates": 11,
       "core": 8,
       "periphery": 0,
-      "new": 4
+      "new": 3
     },
     {
       "name": "NVIDIA Robotics",
@@ -239,35 +239,35 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2026-12-31T07:21:36.575372+08:00",
+    "generated_at": "2026-12-31T13:20:30.280203+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
       {
         "label": "落地验证集中在工厂、维修、巡检等可验收任务",
-        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式；这是思维AI社的第207篇原创 全文约1386字，阅读时长预计4分钟 几个月前聊智元，关键词还是出货量、工厂和谁更能干活。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
+        "text": "本周最有支撑的落地信号来自边界清楚的作业任务，12月31日苏州穿山甲机器人股份有限公司（AlphaRobotics）第6万台配送机器人正式下线；12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式。这些场景能直接看服务覆盖、连续运行、故障率和人工替代比例，比展示型动作更能验证商业化。",
         "evidence_urls": [
+          "https://www.robot-china.com/news/202612/31/97907.html",
           "https://www.qbitai.com/2026/12/520116.html",
-          "https://robot.ofweek.com/2026-12/ART-898890-8110-30719094.html",
-          "https://www.ithome.com/1/048/292.htm"
-        ]
-      },
-      {
-        "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型；特斯拉官方今日发文，宣布上海超级工厂 2026 年第 100 万辆整车正式下线，距离 2026 全年结束仅差 1 天。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
-        "evidence_urls": [
-          "https://www.ithome.com/1/049/986.htm",
-          "https://www.ithome.com/1/049/985.htm",
           "https://robot.ofweek.com/2026-12/ART-898890-8110-30719094.html"
         ]
       },
       {
-        "label": "资本更看重可定义场景和能力补齐",
-        "text": "融资和并购信号需要和用途一起看，距港股上市敲钟还有不到48小时，优艾智合突然宣布上市延期；微型人形机器人又融近亿元，灵童机器人盯上了年轻人的情绪消费 12月28日，据36氪报道，微型人形机器人企业灵童机器人完成近亿元Pre-A轮融资，投资方为西湖科创投和清智资本。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "label": "模型叙事正在落到真实数据和任务闭环",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果；小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
+          "https://www.qbitai.com/2026/12/520277.html",
+          "https://www.ithome.com/1/049/986.htm",
+          "https://www.ithome.com/1/049/985.htm"
+        ]
+      },
+      {
+        "label": "资本更看重可定义场景和能力补齐",
+        "text": "融资和并购信号需要和用途一起看，日前，国产工业机器人龙头埃斯顿发布公告称，其控股子公司埃斯顿智能科技（江苏）有限公司（简称“埃斯顿江苏智能”）已完成本次股权转让的工商变更登记；距港股上市敲钟还有不到48小时，优艾智合突然宣布上市延期。真正有价值的是资金能否换来数据、客户、工程团队或明确场景，而不是单纯扩大“机器人”叙事。",
+        "evidence_urls": [
+          "https://robot.ofweek.com/2026-12/ART-8321202-8120-30719265.html",
           "https://www.tmtpost.com/8256934.html",
-          "https://robot.ofweek.com/2026-12/ART-898890-12005-30719124.html",
-          "https://robot.ofweek.com/2026-12/ART-8321201-8120-30719066.html"
+          "https://robot.ofweek.com/2026-12/ART-898890-12005-30719124.html"
         ]
       }
     ],
@@ -276,6 +276,13 @@
         "category": "技术突破",
         "summary": "技术侧主线集中在世界模型、VLA、触觉感知和真机评测，判断标准正在从概念发布转向真实任务中的数据闭环和成功率。",
         "items": [
+          {
+            "date": "12-31",
+            "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+            "url": "https://www.qbitai.com/2026/12/520277.html",
+            "company": "其他",
+            "source_name": "量子位"
+          },
           {
             "date": "12-30",
             "title": "特斯拉 Robotaxi 车队累计自动驾驶里程突破 2000 万英里，27 天实现翻倍",
@@ -324,6 +331,13 @@
         "category": "产品量产",
         "summary": "产品侧出现量产、首秀和场景服务信号，重点应继续跟踪真实部署规模、运维能力和客户复购。",
         "items": [
+          {
+            "date": "12-31",
+            "title": "第6万台下线，穿山甲机器人领跑全球末端配送机器人（RoboPod）赛道",
+            "url": "https://www.robot-china.com/news/202612/31/97907.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-30",
             "title": "Counterpoint：2035 年全球物理 AI 设备出货量将超 3500 万台",
@@ -470,13 +484,6 @@
             "url": "https://roboticsandautomationnews.com/2026/12/29/lg-innotek-to-unveil-robotic-hand-and-vision-sensing-technologies-at-ces/109492/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-28",
-            "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-            "url": "https://www.ithome.com/1/048/292.htm",
-            "company": "法拉第未来",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -497,13 +504,6 @@
             "url": "https://www.tmtpost.com/8255718.html",
             "company": "智元机器人",
             "source_name": "钛媒体"
-          },
-          {
-            "date": "12-28",
-            "title": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
-            "url": "https://www.tmtpost.com/8254671.html",
-            "company": "其他",
-            "source_name": "钛媒体"
           }
         ]
       },
@@ -511,6 +511,13 @@
         "category": "资本动态",
         "summary": "资本动态继续围绕具身大脑、数据基础设施和明确场景展开，关键是融资后是否转化为客户、数据和交付能力。",
         "items": [
+          {
+            "date": "12-31",
+            "title": "国内工业机器人龙头，再完成子公司股权收购！",
+            "url": "https://robot.ofweek.com/2026-12/ART-8321202-8120-30719265.html",
+            "company": "其他",
+            "source_name": "OFweek机器人"
+          },
           {
             "date": "12-30",
             "title": "优艾智合上市“急刹停”背后，具身智能正被价值重估",
@@ -648,19 +655,39 @@
             "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-28",
-            "title": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-            "url": "https://www.ithome.com/1/048/335.htm",
-            "company": "其他",
-            "source_name": "IT之家"
           }
         ]
       }
     ]
   },
   "items": [
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "source_name": "量子位",
+      "category": "技术突破",
+      "summary": "现在具身智能圈最关注的「友商」，不是隔壁同行，而是OpenAI和Anthropic。 最近通用大模型的攻势一波接着一波，不少具身圈从业者陷入了深深的自我怀疑： 还要不要继续做具身模型？手头的工作会不会被通用模型吞噬？接下来到底该往哪儿走？ 但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果，比如小米刚刚发布新一代具身基座模型 Xiao…",
+      "url": "https://www.qbitai.com/2026/12/520277.html"
+    },
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "第6万台下线，穿山甲机器人领跑全球末端配送机器人（RoboPod）赛道",
+      "source_name": "中国机器人网",
+      "category": "产品量产",
+      "summary": "12月31日苏州穿山甲机器人股份有限公司（AlphaRobotics）第6万台配送机器人正式下线。这一里程碑，既是公司商用服务机器人规模化制造能力的集中体现，也是穿山甲机器人持续深耕全球市场、推动智能配送落地的重要成果。从餐饮、酒店、写字楼、公寓、园区、医院、学校、政务大厅和零售门店等，穿山甲配送机器人正承担送餐、送物、快递、外卖接驳、跨楼层配送等工作，在真…",
+      "url": "https://www.robot-china.com/news/202612/31/97907.html"
+    },
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "国内工业机器人龙头，再完成子公司股权收购！",
+      "source_name": "OFweek机器人",
+      "category": "资本动态",
+      "summary": "日前，国产工业机器人龙头埃斯顿发布公告称，其控股子公司埃斯顿智能科技（江苏）有限公司（简称“埃斯顿江苏智能”）已完成本次股权转让的工商变更登记。 变更后，埃斯顿直接持有埃斯顿江苏智能 95.0107%",
+      "url": "https://robot.ofweek.com/2026-12/ART-8321202-8120-30719265.html"
+    },
     {
       "date": "12-30",
       "company": "行业",
@@ -1083,33 +1110,6 @@
       "category": "技术突破",
       "summary": "SIA 2027上海国际具身智能及人形机器人展时间：6月16-18日地点：上海国家会展中心(虹桥）同期举办：第25届上海国际工业自动化及机器人展智能具身，互联共生，赋能产业新发展：“十五五”是我国制造业提质升级、筑牢新型工业化根基的关键阶段，以人形机器人为核心的具身智能产业，是培育新质生产力、带动全产业颠覆性变革的核心动能。区别于传统自动化设备的标准化单一作…",
       "url": "https://www.robot-china.com/news/202612/29/97891.html"
-    },
-    {
-      "date": "12-28",
-      "company": "其他",
-      "title": "CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考",
-      "source_name": "钛媒体",
-      "category": "商业订单",
-      "summary": "全球规模最大、影响力最广的消费科技盛会，已经进入了开幕倒计时。 2027年1月6日至9日，CES将在拉斯维加斯迎来创办60周年。据主办方美国消费者技术协会（CTA）公布的信息，本届展会预计有超过4100家展商参展，参会报名人数、赞助商数量及媒体报名人数均高于上届，展览面积约26.7万平方米，同比增长10.4%。 此外，创新奖申报数量接近4000项，同比增长1…",
-      "url": "https://www.tmtpost.com/8254671.html"
-    },
-    {
-      "date": "12-28",
-      "company": "其他",
-      "title": "何小鹏宣布小鹏明年会进入新商业模式，芯片、自驾、机器人等会有大量合作案例",
-      "source_name": "IT之家",
-      "category": "泛具身产业链",
-      "summary": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。 小鹏集团董事长、CEO 何小鹏随后发文补充： 2027 年开始，小鹏会从原来以 2C 硬件为主的商业模式， 积极进入到 2C…",
-      "url": "https://www.ithome.com/1/048/335.htm"
-    },
-    {
-      "date": "12-28",
-      "company": "法拉第未来",
-      "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
-      "source_name": "IT之家",
-      "category": "产品量产",
-      "summary": "IT之家 12 月 28 日消息，贾跃亭今天（12 月 28 日）发布了 FFR 周报第 87 期，预告将于美西时间 2027 年 1 月 4 日下午 2 点举办 FF Robotics CES 2027“四核全智”机器人生态发布会，围绕 2027 年上半年三大核心战略带来三大重磅发布。 贾跃亭表示，打头阵的是 Built in USA 机器人世界 3.0…",
-      "url": "https://www.ithome.com/1/048/292.htm"
     }
   ]
 }
