@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:20:30.170426+08:00",
+  "updated": "2026-12-31T22:09:54.458506+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -14,7 +14,7 @@
       "candidates": 4,
       "core": 3,
       "periphery": 1,
-      "new": 1
+      "new": 0
     },
     {
       "name": "36氪",
@@ -48,11 +48,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 4,
-      "core": 0,
+      "entries": 18,
+      "candidates": 2,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "爱范儿",
@@ -61,9 +61,9 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
-      "candidates": 2,
-      "core": 1,
+      "entries": 18,
+      "candidates": 1,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -75,10 +75,10 @@
       "attempts": 1,
       "error": "",
       "entries": 20,
-      "candidates": 0,
-      "core": 0,
+      "candidates": 1,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "IT之家",
@@ -87,8 +87,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 59,
-      "candidates": 29,
+      "entries": 57,
+      "candidates": 16,
       "core": 1,
       "periphery": 0,
       "new": 1
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 3,
-      "new": 16
+      "new": 18
     },
     {
       "name": "甲子光年",
@@ -114,23 +114,22 @@
       "attempts": 1,
       "error": "",
       "entries": 34,
-      "candidates": 10,
-      "core": 10,
+      "candidates": 8,
+      "core": 6,
       "periphery": 0,
       "new": 0
     },
     {
       "name": "OFweek机器人",
       "type": "html",
-      "fetched": true,
-      "parsed": true,
-      "attempts": 1,
-      "error": "",
-      "entries": 22,
-      "candidates": 22,
-      "core": 6,
+      "fetched": false,
+      "attempts": 3,
+      "error": "URLError: <urlopen error timed out>",
+      "entries": 0,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
-      "new": 4
+      "new": 0
     },
     {
       "name": "新战略移动机器人",
@@ -220,7 +219,7 @@
       "candidates": 30,
       "core": 27,
       "periphery": 2,
-      "new": 2
+      "new": 1
     },
     {
       "name": "RoboHub",
@@ -239,7 +238,7 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2026-12-31T13:20:30.280203+08:00",
+    "generated_at": "2026-12-31T22:09:54.577759+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -254,11 +253,11 @@
       },
       {
         "label": "模型叙事正在落到真实数据和任务闭环",
-        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果；小米今天正式发布新一代通用机器人基座模型 Xiaomi-Robotics-2 ，号称国内首个“真实场景开箱即用”具身模型。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
+        "text": "技术侧更值得看的不是模型名称，而是数据如何回流到机器人能力，文 | 霞光AI实验室，作者｜Vinco，编辑｜李小天 Figure 最近干了一件事：让400台人形机器人，在同一栋楼里，对着几乎一样的厨房工位，24小时不间断地洗碗、装洗碗机；但通用模型距离真正落地还有相当距离，最近具身行业其实也有不少振奋人心的成果。如果数据采集、触觉感知和任务评测不能闭环，模型发布很难转化为稳定部署。",
         "evidence_urls": [
+          "https://www.tmtpost.com/8258722.html",
           "https://www.qbitai.com/2026/12/520277.html",
-          "https://www.ithome.com/1/049/986.htm",
-          "https://www.ithome.com/1/049/985.htm"
+          "https://www.ithome.com/1/049/986.htm"
         ]
       },
       {
@@ -282,6 +281,20 @@
             "url": "https://www.qbitai.com/2026/12/520277.html",
             "company": "其他",
             "source_name": "量子位"
+          },
+          {
+            "date": "12-31",
+            "title": "400台机器人，“洗”出了2027具身智能分水岭",
+            "url": "https://www.tmtpost.com/8258722.html",
+            "company": "其他",
+            "source_name": "钛媒体"
+          },
+          {
+            "date": "12-31",
+            "title": "合十思维入选“2026具身智能独角兽榜TOP20”",
+            "url": "https://www.robot-china.com/news/202612/31/97914.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
           },
           {
             "date": "12-30",
@@ -317,13 +330,6 @@
             "url": "https://www.ithome.com/1/049/428.htm",
             "company": "其他",
             "source_name": "IT之家"
-          },
-          {
-            "date": "12-29",
-            "title": "2027上海国际机器人产业链展会|人形机器人|具身机器人",
-            "url": "https://www.robot-china.com/news/202612/29/97891.html",
-            "company": "其他",
-            "source_name": "中国机器人网"
           }
         ]
       },
@@ -477,13 +483,6 @@
             "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-29",
-            "title": "LG Innotek to unveil robotic hand and vision sensing technologies at CES",
-            "url": "https://roboticsandautomationnews.com/2026/12/29/lg-innotek-to-unveil-robotic-hand-and-vision-sensing-technologies-at-ces/109492/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -491,6 +490,13 @@
         "category": "商业订单",
         "summary": "商业化动态数量不多，优先关注是否有明确客户、订单规模、部署地点和可持续运营指标。",
         "items": [
+          {
+            "date": "12-31",
+            "title": "产业资本集结！智元、擎天租、觅蜂、西藏好运联合入股智行墨佐，加码具身智能场景落地",
+            "url": "https://www.robot-china.com/news/202612/31/97908.html",
+            "company": "智元机器人",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-30",
             "title": "宇树机器人汽配产线多工种落地实践",
@@ -545,13 +551,6 @@
             "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
             "company": "其他",
             "source_name": "The Robot Report"
-          },
-          {
-            "date": "12-29",
-            "title": "Robbyant raises $840 million to develop embodied AI foundation models",
-            "url": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       },
@@ -559,6 +558,27 @@
         "category": "行业动态",
         "summary": "行业讨论的重点不是是否看好具身智能，而是数据、感知、执行、成本和场景验证哪一环会成为下一阶段瓶颈。",
         "items": [
+          {
+            "date": "12-31",
+            "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+            "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+            "company": "OpenAI",
+            "source_name": "InfoQ"
+          },
+          {
+            "date": "12-31",
+            "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+            "url": "https://www.ithome.com/1/050/595.htm",
+            "company": "特斯拉",
+            "source_name": "IT之家"
+          },
+          {
+            "date": "12-31",
+            "title": "“全栈派”走向产线——国内人形机器人厂商的两条路线",
+            "url": "https://www.robot-china.com/news/202612/31/97911.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-30",
             "title": "特斯拉Optimus机器人年底压力测试：产能不等于良率",
@@ -607,27 +627,6 @@
             "url": "https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-29",
-            "title": "Schaeffler to demonstrate solid-state batteries powering Noble Machines’ Moby humanoid",
-            "url": "https://roboticsandautomationnews.com/2026/12/29/schaeffler-to-demonstrate-solid-state-batteries-powering-noble-machines-moby-humanoid/109432/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-29",
-            "title": "Humanoid reports more than 222,000 task runs in wheeled robot development",
-            "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-reports-more-than-222000-task-runs-in-wheeled-robot-development/109431/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-29",
-            "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
-            "url": "https://www.ithome.com/1/049/446.htm",
-            "company": "其他",
-            "source_name": "IT之家"
           }
         ]
       },
@@ -635,6 +634,13 @@
         "category": "泛具身产业链",
         "summary": "产业链机会需要绑定具体性能瓶颈，传感、减速器、电池和数据采集等环节只有进入量产方案才算强信号。",
         "items": [
+          {
+            "date": "12-31",
+            "title": "为机器人而生，萝博动力以全链路自研发布 ROMOMO 高性能行星关节模组",
+            "url": "https://www.robot-china.com/news/202612/31/97912.html",
+            "company": "其他",
+            "source_name": "中国机器人网"
+          },
           {
             "date": "12-30",
             "title": "谐波减速器量产卡在哪？机器人传动的紧缺环节在机床",
@@ -648,13 +654,6 @@
             "url": "https://www.qbitai.com/2026/12/520106.html",
             "company": "其他",
             "source_name": "量子位"
-          },
-          {
-            "date": "12-29",
-            "title": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
-            "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
           }
         ]
       }
@@ -687,6 +686,69 @@
       "category": "资本动态",
       "summary": "日前，国产工业机器人龙头埃斯顿发布公告称，其控股子公司埃斯顿智能科技（江苏）有限公司（简称“埃斯顿江苏智能”）已完成本次股权转让的工商变更登记。 变更后，埃斯顿直接持有埃斯顿江苏智能 95.0107%",
       "url": "https://robot.ofweek.com/2026-12/ART-8321202-8120-30719265.html"
+    },
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "400台机器人，“洗”出了2027具身智能分水岭",
+      "source_name": "钛媒体",
+      "category": "技术突破",
+      "summary": "文 | 霞光AI实验室，作者｜Vinco，编辑｜李小天 Figure 最近干了一件事：让400台人形机器人，在同一栋楼里，对着几乎一样的厨房工位，24小时不间断地洗碗、装洗碗机。 因为每约 5 分钟，这400台机器人会把成功和失败的经验统一上传到系统；中心端基于这些经验微调模型后，再通过远程升级把更新后的策略发回全队。 你可以把它理解成：400个学生同时做同…",
+      "url": "https://www.tmtpost.com/8258722.html"
+    },
+    {
+      "date": "12-31",
+      "company": "OpenAI",
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "source_name": "InfoQ",
+      "category": "行业动态",
+      "summary": "Coding Agent 开始把具身智能的难题当编程题来解了",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article"
+    },
+    {
+      "date": "12-31",
+      "company": "特斯拉",
+      "title": "特斯拉申请扩建德国柏林超级工厂，拟投 30 亿欧元建百万辆级 Cybercab 车间",
+      "source_name": "IT之家",
+      "category": "行业动态",
+      "summary": "IT之家 12 月 31 日消息，特斯拉已于当地时间 2026 年 12 月 30 日下午向德国勃兰登堡州环境局提交了格伦海德（Grünheide）柏林超级工厂扩建项目的第二份分项许可申请，并同步申请了提前开工许可。 此次扩建的核心是一座投资约 30 亿欧元 （IT之家注：现汇率约合 212.37 亿元人民币） 的新生产车间，专门用于生产特斯拉无方向盘、无踏…",
+      "url": "https://www.ithome.com/1/050/595.htm"
+    },
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "合十思维入选“2026具身智能独角兽榜TOP20”",
+      "source_name": "中国机器人网",
+      "category": "技术突破",
+      "summary": "赵普：把类脑架构做成机器人能干活的大脑在“合流·2026极新具身智能创新论坛”上，合十思维创始人赵普分享SNN+BTS类脑物理AI路径与通用轮臂机器人清洁场景商业化实践；公司过去三年累计营收约2.85亿元。12月29日，在“合流·2026极新具身智能创新论坛”下午场开篇，合十思维创始人赵普发表题为《重塑：类脑架构如何打通虚拟和真实物理世界》的主旨演讲。同日…",
+      "url": "https://www.robot-china.com/news/202612/31/97914.html"
+    },
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "为机器人而生，萝博动力以全链路自研发布 ROMOMO 高性能行星关节模组",
+      "source_name": "中国机器人网",
+      "category": "泛具身产业链",
+      "summary": "图注:ROMOMO高性能系列:小体积、高扭矩上海萝博动力科技有限公司(RomoDynamics,以下简称“萝博动力”)正式面向机器人整机厂商、高校实验室与独立开发者推出 8 款行星关节模组,涵盖 ROMOMO 高性能系列与 EDU 教育科研系列各 4 款,均由萝博动力独立对外供应。ROMOMO 高性能系列坚持从电机、减速器到驱动器的全链路自主研发,面向人形机…",
+      "url": "https://www.robot-china.com/news/202612/31/97912.html"
+    },
+    {
+      "date": "12-31",
+      "company": "其他",
+      "title": "“全栈派”走向产线——国内人形机器人厂商的两条路线",
+      "source_name": "中国机器人网",
+      "category": "行业动态",
+      "summary": "最新数据显示，国内人形机器人整机产品已达 400 余款，超过全球半数；今年上半年，人形机器人领域新设企业 11.6 万户，同比增长 9.5%。供给端的密度上来了，产业内部的分野也跟着清晰。一条路是从大脑做到本体，一条路是把单个环节做透。在物流集散中心走一圈，这种分野看得比较直观。包裹堆在传送带上，形状、软硬、朝向都不固定，机器人要抓起来、翻个面、让面单朝上…",
+      "url": "https://www.robot-china.com/news/202612/31/97911.html"
+    },
+    {
+      "date": "12-31",
+      "company": "智元机器人",
+      "title": "产业资本集结！智元、擎天租、觅蜂、西藏好运联合入股智行墨佐，加码具身智能场景落地",
+      "source_name": "中国机器人网",
+      "category": "商业订单",
+      "summary": "具身智能产业化进程持续提速，场景定制、二次开发、本地化部署运营以及渠道招商拓展能力，正成为行业竞争的核心主线。近日，杭州智行墨佐科技有限公司完成工商股权变更，迎来多家产业方及机构新股东入局，引发具身智能产业圈关注。据天眼查公开工商信息，本次新增投资方包括：• 智元创新（上海）科技股份有限公司（智元机器人关联主体）• 擎天租（上海）科技有限公司• 上海觅蜂具身…",
+      "url": "https://www.robot-china.com/news/202612/31/97908.html"
     },
     {
       "date": "12-30",
@@ -1047,69 +1109,6 @@
       "category": "行业动态",
       "summary": "Anyware Robotics and Saddle Creek Logistics Services are using two identical mobile robots to carry out different tasks at a warehouse in Modesto, California, demonstrating an alte…",
       "url": "https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
-      "source_name": "Robotics & Automation News",
-      "category": "泛具身产业链",
-      "summary": "Archon Robotics will introduce two technologies for humanoid robot development at CES 2027 – Horizon, a whole-body teleoperation system, and Capture, a wearable system for collecti…",
-      "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "LG Innotek to unveil robotic hand and vision sensing technologies at CES",
-      "source_name": "Robotics & Automation News",
-      "category": "产品量产",
-      "summary": "LG Innotek will introduce a range of technologies for robotic manipulation and perception at CES 2027, including camera modules for humanoid hands and an intelligent robotic hand i…",
-      "url": "https://roboticsandautomationnews.com/2026/12/29/lg-innotek-to-unveil-robotic-hand-and-vision-sensing-technologies-at-ces/109492/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "Robbyant raises $840 million to develop embodied AI foundation models",
-      "source_name": "Robotics & Automation News",
-      "category": "资本动态",
-      "summary": "Robbyant has closed a RMB 6 billion (approximately $840 million) Series A financing round to fund the development of artificial intelligence foundation models for robots and expand…",
-      "url": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "Schaeffler to demonstrate solid-state batteries powering Noble Machines’ Moby humanoid",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Schaeffler will demonstrate its proprietary all-solid-state battery technology powering Noble Machines’ Moby humanoid robot at CES 2027, taking its energy storage development from…",
-      "url": "https://roboticsandautomationnews.com/2026/12/29/schaeffler-to-demonstrate-solid-state-batteries-powering-noble-machines-moby-humanoid/109432/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "Humanoid reports more than 222,000 task runs in wheeled robot development",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "British robotics company Humanoid says its Alpha Wheeled research fleet has carried out more than 222,000 task runs in real-world settings as it prepares to introduce a new generat…",
-      "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-reports-more-than-222000-task-runs-in-wheeled-robot-development/109431/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
-      "source_name": "IT之家",
-      "category": "行业动态",
-      "summary": "IT之家 12 月 30 日消息，小鹏汽车创始人兼 CEO 何小鹏在接受外媒 TechCrunch 采访时提出预测，再过三到四年，公司的人形机器人业务就能比汽车业务赚更多钱。 北京时间今天（30 日）凌晨公开的采访提到，小鹏早在 2018 年就开始布局机器人领域，至今开发了多代四足和双足机器人。过去三到四年，小鹏在研发自动驾驶技术的同时，也开发了一套供汽车和…",
-      "url": "https://www.ithome.com/1/049/446.htm"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "2027上海国际机器人产业链展会|人形机器人|具身机器人",
-      "source_name": "中国机器人网",
-      "category": "技术突破",
-      "summary": "SIA 2027上海国际具身智能及人形机器人展时间：6月16-18日地点：上海国家会展中心(虹桥）同期举办：第25届上海国际工业自动化及机器人展智能具身，互联共生，赋能产业新发展：“十五五”是我国制造业提质升级、筑牢新型工业化根基的关键阶段，以人形机器人为核心的具身智能产业，是培育新质生产力、带动全产业颠覆性变革的核心动能。区别于传统自动化设备的标准化单一作…",
-      "url": "https://www.robot-china.com/news/202612/29/97891.html"
     }
   ]
 }
