@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:09:54.458506+08:00",
+  "updated": "2027-01-01T07:15:29.024052+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -52,7 +52,7 @@
       "candidates": 2,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "爱范儿",
@@ -78,7 +78,7 @@
       "candidates": 1,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "IT之家",
@@ -87,11 +87,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 57,
-      "candidates": 16,
+      "entries": 56,
+      "candidates": 12,
       "core": 1,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 3,
-      "new": 18
+      "new": 14
     },
     {
       "name": "甲子光年",
@@ -122,14 +122,15 @@
     {
       "name": "OFweek机器人",
       "type": "html",
-      "fetched": false,
-      "attempts": 3,
-      "error": "URLError: <urlopen error timed out>",
-      "entries": 0,
-      "candidates": 0,
-      "core": 0,
+      "fetched": true,
+      "parsed": true,
+      "attempts": 1,
+      "error": "",
+      "entries": 22,
+      "candidates": 22,
+      "core": 6,
       "periphery": 0,
-      "new": 0
+      "new": 4
     },
     {
       "name": "新战略移动机器人",
@@ -193,7 +194,7 @@
       "candidates": 11,
       "core": 8,
       "periphery": 0,
-      "new": 3
+      "new": 5
     },
     {
       "name": "NVIDIA Robotics",
@@ -238,7 +239,7 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2026-12-31T22:09:54.577759+08:00",
+    "generated_at": "2027-01-01T07:15:29.110604+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
@@ -498,6 +499,13 @@
             "source_name": "中国机器人网"
           },
           {
+            "date": "12-31",
+            "title": "超2.44亿！人形机器人第一股「优必选」中标大单",
+            "url": "https://robot.ofweek.com/2026-12/ART-898890-8460-30719365.html",
+            "company": "优必选",
+            "source_name": "OFweek机器人"
+          },
+          {
             "date": "12-30",
             "title": "宇树机器人汽配产线多工种落地实践",
             "url": "https://www.robot-china.com/news/202612/30/97900.html",
@@ -618,13 +626,6 @@
             "date": "12-29",
             "title": "Humanoid or Purpose-Built? A Task-By-Task Test for Factory Managers",
             "url": "https://roboticsandautomationnews.com/2026/12/29/humanoid-or-purpose-built-a-task-by-task-test-for-factory-managers/109456/",
-            "company": "其他",
-            "source_name": "Robotics & Automation News"
-          },
-          {
-            "date": "12-29",
-            "title": "Anyware Robotics and Saddle Creek introduce multi-purpose warehouse robot fleet",
-            "url": "https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/",
             "company": "其他",
             "source_name": "Robotics & Automation News"
           }
@@ -749,6 +750,15 @@
       "category": "商业订单",
       "summary": "具身智能产业化进程持续提速，场景定制、二次开发、本地化部署运营以及渠道招商拓展能力，正成为行业竞争的核心主线。近日，杭州智行墨佐科技有限公司完成工商股权变更，迎来多家产业方及机构新股东入局，引发具身智能产业圈关注。据天眼查公开工商信息，本次新增投资方包括：• 智元创新（上海）科技股份有限公司（智元机器人关联主体）• 擎天租（上海）科技有限公司• 上海觅蜂具身…",
       "url": "https://www.robot-china.com/news/202612/31/97908.html"
+    },
+    {
+      "date": "12-31",
+      "company": "优必选",
+      "title": "超2.44亿！人形机器人第一股「优必选」中标大单",
+      "source_name": "OFweek机器人",
+      "category": "商业订单",
+      "summary": "具身涌现讯，盐城市公共资源交易平台近日披露，优必选中标盐城海数智能科技有限公司群体智能场景智造基地项目，投标总报价244237100元，工期365天。项目落在盐南高新区，属长三角群体智能场景创新应用协",
+      "url": "https://robot.ofweek.com/2026-12/ART-898890-8460-30719365.html"
     },
     {
       "date": "12-30",
@@ -1100,15 +1110,6 @@
       "category": "产品量产",
       "summary": "FF EAI Robotics Ecosystem (FFR) says it has begun pilot production at its new robotics factory in San Bernardino, California, as it prepares to expand domestic robot manufacturing.…",
       "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/"
-    },
-    {
-      "date": "12-29",
-      "company": "其他",
-      "title": "Anyware Robotics and Saddle Creek introduce multi-purpose warehouse robot fleet",
-      "source_name": "Robotics & Automation News",
-      "category": "行业动态",
-      "summary": "Anyware Robotics and Saddle Creek Logistics Services are using two identical mobile robots to carry out different tasks at a warehouse in Modesto, California, demonstrating an alte…",
-      "url": "https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/"
     }
   ]
 }
