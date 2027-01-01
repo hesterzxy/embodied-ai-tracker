@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:44:00.387052+08:00",
+  "updated": "2027-01-01T22:39:54.996394+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -49,7 +49,7 @@
       "attempts": 1,
       "error": "",
       "entries": 16,
-      "candidates": 1,
+      "candidates": 0,
       "core": 0,
       "periphery": 0,
       "new": 0
@@ -87,8 +87,8 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 59,
-      "candidates": 11,
+      "entries": 60,
+      "candidates": 21,
       "core": 2,
       "periphery": 0,
       "new": 2
@@ -239,7 +239,7 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2027-01-01T13:44:00.526347+08:00",
+    "generated_at": "2027-01-01T22:39:55.129357+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
