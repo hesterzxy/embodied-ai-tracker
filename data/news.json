@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:39:54.996394+08:00",
+  "updated": "2027-01-02T07:20:24.122102+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -61,7 +61,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 17,
+      "entries": 18,
       "candidates": 1,
       "core": 0,
       "periphery": 0,
@@ -88,10 +88,10 @@
       "attempts": 1,
       "error": "",
       "entries": 60,
-      "candidates": 21,
-      "core": 2,
+      "candidates": 16,
+      "core": 1,
       "periphery": 0,
-      "new": 2
+      "new": 1
     },
     {
       "name": "中国机器人网",
@@ -220,7 +220,7 @@
       "candidates": 30,
       "core": 27,
       "periphery": 2,
-      "new": 1
+      "new": 0
     },
     {
       "name": "RoboHub",
@@ -239,7 +239,7 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2027-01-01T22:39:55.129357+08:00",
+    "generated_at": "2027-01-02T07:20:24.185220+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
