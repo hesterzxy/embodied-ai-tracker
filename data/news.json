@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:15:29.024052+08:00",
+  "updated": "2027-01-01T13:44:00.387052+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,9 +11,9 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 4,
-      "core": 3,
-      "periphery": 1,
+      "candidates": 1,
+      "core": 1,
+      "periphery": 0,
       "new": 0
     },
     {
@@ -48,9 +48,9 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
-      "candidates": 2,
-      "core": 1,
+      "entries": 16,
+      "candidates": 1,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -61,7 +61,7 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 18,
+      "entries": 17,
       "candidates": 1,
       "core": 0,
       "periphery": 0,
@@ -87,11 +87,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 56,
-      "candidates": 12,
-      "core": 1,
+      "entries": 59,
+      "candidates": 11,
+      "core": 2,
       "periphery": 0,
-      "new": 0
+      "new": 2
     },
     {
       "name": "中国机器人网",
@@ -104,7 +104,7 @@
       "candidates": 80,
       "core": 55,
       "periphery": 3,
-      "new": 14
+      "new": 13
     },
     {
       "name": "甲子光年",
@@ -128,7 +128,7 @@
       "error": "",
       "entries": 22,
       "candidates": 22,
-      "core": 6,
+      "core": 7,
       "periphery": 0,
       "new": 4
     },
@@ -156,7 +156,7 @@
       "candidates": 26,
       "core": 13,
       "periphery": 6,
-      "new": 12
+      "new": 8
     },
     {
       "name": "The Robot Report",
@@ -192,9 +192,9 @@
       "error": "",
       "entries": 15,
       "candidates": 11,
-      "core": 8,
+      "core": 9,
       "periphery": 0,
-      "new": 5
+      "new": 7
     },
     {
       "name": "NVIDIA Robotics",
@@ -239,7 +239,7 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2027-01-01T07:15:29.110604+08:00",
+    "generated_at": "2027-01-01T13:44:00.526347+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
