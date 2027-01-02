@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:20:24.122102+08:00",
+  "updated": "2027-01-02T13:08:03.178832+08:00",
   "source": "RSS自动抓取",
   "source_count": 18,
   "source_stats": [
@@ -11,8 +11,8 @@
       "attempts": 1,
       "error": "",
       "entries": 10,
-      "candidates": 1,
-      "core": 1,
+      "candidates": 0,
+      "core": 0,
       "periphery": 0,
       "new": 0
     },
@@ -49,10 +49,10 @@
       "attempts": 1,
       "error": "",
       "entries": 16,
-      "candidates": 0,
-      "core": 0,
+      "candidates": 1,
+      "core": 1,
       "periphery": 0,
-      "new": 0
+      "new": 1
     },
     {
       "name": "爱范儿",
@@ -87,11 +87,11 @@
       "parsed": true,
       "attempts": 1,
       "error": "",
-      "entries": 60,
-      "candidates": 16,
-      "core": 1,
+      "entries": 59,
+      "candidates": 12,
+      "core": 0,
       "periphery": 0,
-      "new": 1
+      "new": 0
     },
     {
       "name": "中国机器人网",
@@ -156,7 +156,7 @@
       "candidates": 26,
       "core": 13,
       "periphery": 6,
-      "new": 8
+      "new": 6
     },
     {
       "name": "The Robot Report",
@@ -239,7 +239,7 @@
   "weekly_report": {
     "start": "12-28",
     "end": "01-03",
-    "generated_at": "2027-01-02T07:20:24.185220+08:00",
+    "generated_at": "2027-01-02T13:08:03.248846+08:00",
     "mode": "local",
     "item_count": 50,
     "insights": [
